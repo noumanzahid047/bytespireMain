@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "dev": "node --env-file-if-exists=.env.local scripts/dev-server.mjs",
-    "test": "node --test"
+    "test": "node --test",
+    "check:liuk": "node scripts/check-liuk.mjs"
   },
   "dependencies": {
     "pdf-lib": "^1.17.1",
