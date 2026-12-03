@@ -569,6 +569,7 @@ const listeningTask = (t) => `<section class="card lt" id="${t.id}" aria-labelle
   <h3 id="${t.id}-h">${t.level}: ${esc(t.title)}</h3>
   <p class="small muted">${esc(t.situation)}</p>
   <audio controls preload="none" src="/english/audio/${t.id}.mp3"></audio>
+  <div class="lt-player" hidden><button type="button" class="btn lt-play">Play recording</button><span class="lt-bar" aria-hidden="true"><i></i></span><span class="lt-plays small muted" role="status">You can listen 2 times.</span></div>
   <ol class="lt-qs">${t.questions.map((q, qi) => `<li class="lt-q" data-a="${q.correct}"><p>${esc(q.q)}</p>${q.options.map((o, oi) => `<label class="check"><input type="radio" name="${t.id}-${qi}" value="${oi}"><span>${esc(o)}</span></label>`).join('')}</li>`).join('')}</ol>
   <p><button type="button" class="btn pri lt-check">Check my answers</button> <span class="lt-score" role="status"></span></p>
   <details class="lt-transcript"><summary>Show the transcript</summary>${t.lines.map(([who, text]) => `<p>${Object.keys(t.speakers).length > 1 ? `<strong>${who === 'A' ? 'Speaker 1' : 'Speaker 2'}:</strong> ` : ''}${esc(text)}</p>`).join('')}</details>
@@ -580,7 +581,8 @@ const listeningPage = () => {
     desc: 'Free B1 and B2 English listening practice for ILR and citizenship: everyday UK conversations and announcements, with questions and transcripts.',
     h1: 'Free B1 and B2 English listening practice', crumbs: [HUB, ENGLISH_CRUMB], js: ['/liuk/listening.js'],
     body: `<p>Practise understanding everyday spoken English: phone calls, announcements and conversations like the ones in UK English speaking and listening tests. Listen, answer the questions, then check your answers and read the transcript.</p>
-<p class="small muted">Tip: listen once without pausing, answer the questions, then listen again to check. The recordings use AI-generated voices with British accents. These are practice tasks written by us, not real test questions.</p>
+<p><strong>Works like a test:</strong> read the questions first, then play the recording. You can hear each recording 2 times, with no pausing or skipping. The answers are locked while it plays, and only one recording plays at a time. The transcript opens after you check your answers.</p>
+<p class="small muted">The recordings use AI-generated voices with British accents. These are practice tasks written by us, not real test questions.</p>
 <h2>B1 practice</h2>
 ${free.filter((t) => t.level === 'B1').map(listeningTask).join('\n')}
 <h2>B2 practice</h2>
