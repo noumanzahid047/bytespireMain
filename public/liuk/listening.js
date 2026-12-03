@@ -1,6 +1,6 @@
 // Free listening tasks, run like a test: read the questions, then play the recording up to
-// 2 times with no pausing or seeking. Answers are locked while audio plays, and only one
-// recording plays on the page at a time. Answers are checked in the browser (these tasks
+// 2 times with no pausing or seeking, answering while you listen. Only one recording plays
+// on the page at a time. Answers are checked in the browser (these tasks
 // are public), then the transcript is revealed. Without JS the plain audio player remains.
 (() => {
   const MAX = 2;
@@ -16,13 +16,12 @@
     let plays = 0;
     audio.removeAttribute('controls'); audio.preload = 'none'; player.hidden = false;
     transcript.hidden = true;
-    const lock = (on) => inputs.forEach((i) => { i.disabled = on; });
 
     play.addEventListener('click', () => {
       if (playing || plays >= MAX) return;
       plays++; playing = box; audio.currentTime = 0;
-      lock(true); lockOthers(true); play.disabled = true;
-      play.textContent = 'Playing…'; note.textContent = `Listen ${plays} of ${MAX}. Answers unlock when it ends.`;
+      lockOthers(true); play.disabled = true;
+      play.textContent = 'Playing…'; note.textContent = `Listen ${plays} of ${MAX}. You can answer while you listen.`;
       audio.play().catch(() => { plays--; done(); note.textContent = 'The recording could not play. Please try again.'; });
     });
     // No seeking: jump back if someone scrubs with media keys or the OS media panel.
@@ -33,7 +32,7 @@
     });
     audio.addEventListener('pause', () => { if (playing === box && !audio.ended) audio.play().catch(() => {}); });
     const done = () => {
-      playing = null; last = 0; lock(btn.hidden); lockOthers(false);
+      playing = null; last = 0; lockOthers(false);
       const left = MAX - plays;
       play.disabled = left <= 0; play.textContent = left > 0 ? 'Play again' : 'No listens left';
       note.textContent = left > 0 ? `You can listen ${left} more time.` : 'You have used both listens.';
@@ -41,7 +40,7 @@
     audio.addEventListener('ended', () => { bar.style.width = '100%'; done(); });
 
     btn.addEventListener('click', () => {
-      if (playing === box) return;
+      if (playing === box) { out.textContent = 'Check your answers when the recording ends.'; return; }
       const qs = [...box.querySelectorAll('.lt-q')];
       if (!plays) { out.textContent = 'Play the recording first.'; return; }
       let right = 0, answered = 0;
@@ -54,7 +53,7 @@
       }
       out.textContent = `You got ${right} out of ${qs.length}.`;
       transcript.hidden = false; transcript.open = true;
-      lock(true); btn.hidden = true;
+      inputs.forEach((i) => { i.disabled = true; }); btn.hidden = true;
       window.bsTrack?.('quiz_finish', `listening-${box.id}`);
     });
   }

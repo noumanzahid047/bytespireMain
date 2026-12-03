@@ -581,7 +581,7 @@ const listeningPage = () => {
     desc: 'Free B1 and B2 English listening practice for ILR and citizenship: everyday UK conversations and announcements, with questions and transcripts.',
     h1: 'Free B1 and B2 English listening practice', crumbs: [HUB, ENGLISH_CRUMB], js: ['/liuk/listening.js'],
     body: `<p>Practise understanding everyday spoken English: phone calls, announcements and conversations like the ones in UK English speaking and listening tests. Listen, answer the questions, then check your answers and read the transcript.</p>
-<p><strong>Works like a test:</strong> read the questions first, then play the recording. You can hear each recording 2 times, with no pausing or skipping. The answers are locked while it plays, and only one recording plays at a time. The transcript opens after you check your answers.</p>
+<p><strong>Works like a test:</strong> read the questions first, then play the recording. You can hear each recording 2 times, with no pausing or skipping, and answer while you listen. Only one recording plays at a time. The transcript opens after you check your answers.</p>
 <p class="small muted">The recordings use AI-generated voices with British accents. These are practice tasks written by us, not real test questions.</p>
 <h2>B1 practice</h2>
 ${free.filter((t) => t.level === 'B1').map(listeningTask).join('\n')}
