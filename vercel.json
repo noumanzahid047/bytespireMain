@@ -159,6 +159,10 @@
       "destination": "/life-in-the-uk-test/questions/:topic"
     },
     {
+      "source": "/english/:page",
+      "destination": "/life-in-the-uk-test/english/:page"
+    },
+    {
       "source": "/:page",
       "destination": "/life-in-the-uk-test/:page"
     }

@@ -7,6 +7,7 @@ import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { LIUK_PLANS } from '../lib/liuk.js';
 import { TOPICS, topicSamples } from './liuk-topics.mjs';
+import { ENGLISH_PAGES, ENGLISH_HUB_PAGE, ENGLISH_HUB } from './liuk-english.mjs';
 import { isLiukPath, liukify, bytespirify, publicUrl, LIUK, LIUK_NAME } from './liuk-domain.mjs';
 
 const SITE = 'https://bytespire.store';
@@ -40,6 +41,7 @@ const guideLinks = () => `<nav class="card guides" aria-labelledby="more-h"><h2 
   <li><a href="/life-in-the-uk-test/format-and-pass-mark">Life in the UK test format, pass mark and cost</a></li>
   <li><a href="/life-in-the-uk-test/how-to-pass">How to pass the Life in the UK test</a></li>
   <li><a href="/life-in-the-uk-test/questions">Life in the UK test questions by topic</a></li>
+  <li><a href="/life-in-the-uk-test/english">English test for ILR and citizenship (B1 and B2)</a></li>
   ${CHAPTER_PAGES.map((c) => `<li><a href="/life-in-the-uk-test/${c.slug}">${esc(c.name)}: guide and free quiz</a></li>`).join('\n  ')}
   <li><a href="/life-in-the-uk-test/how-we-write-questions">How we write our questions</a></li>
 </ul></nav>`;
@@ -111,7 +113,7 @@ ${faqs.length ? faqHtml(faqs) : ''}
   <p class="disclaimer"><strong>Bytespire is an independent practice resource. Not affiliated with or endorsed by the Home Office or the UK Government.</strong> Book the official test at ${GOVUK}. We do not give immigration advice.</p>
   <div class="cols">
     <div><a class="brand" href="/" style="color:var(--ink)">Bytespire</a><p class="small" style="margin-top:6px">Online assessments and practice tests. One-off prices, no subscriptions.</p></div>
-    <div><strong style="color:var(--ink)">Life in the UK</strong><a href="/life-in-the-uk-test/free-practice-test">Free practice test</a><a href="/life-in-the-uk-test/format-and-pass-mark">Format and pass mark</a><a href="/life-in-the-uk-test/how-to-pass">How to pass</a><a href="/life-in-the-uk-test/questions">Questions by topic</a><a href="/life-in-the-uk-test/how-we-write-questions">How we write questions</a></div>
+    <div><strong style="color:var(--ink)">Life in the UK</strong><a href="/life-in-the-uk-test/free-practice-test">Free practice test</a><a href="/life-in-the-uk-test/format-and-pass-mark">Format and pass mark</a><a href="/life-in-the-uk-test/how-to-pass">How to pass</a><a href="/life-in-the-uk-test/questions">Questions by topic</a><a href="/life-in-the-uk-test/english">English test (B1/B2)</a><a href="/life-in-the-uk-test/how-we-write-questions">How we write questions</a></div>
     <div><strong style="color:var(--ink)">Company</strong><a href="/about">About Bytespire</a><a href="/terms">Terms &amp; conditions</a><a href="/privacy">Privacy policy</a><a href="/refunds">Refund policy</a></div>
   </div>
   <p class="legal">Bytespire is a trading name of Bytespire Ltd, registered in England and Wales, company number 17453521. Registered office: Office 21156, 182–184 High Street North, London E6 2JA. VAT number GB 532 2910 17. © 2026 Bytespire Ltd.</p>
@@ -549,6 +551,23 @@ ${cta()}
 ${guideLinks()}`,
 });
 
+// ---------- English test guides ----------
+const ENGLISH_CRUMB = { name: 'English test for ILR and citizenship', path: ENGLISH_HUB };
+const englishNext = (current) => `<nav class="card guides" aria-labelledby="eng-h"><h2 id="eng-h">English test guides</h2><ul>
+${[{ slug: '', name: 'Which English test do I need? (overview)' }, ...ENGLISH_PAGES].filter((x) => x.slug !== current)
+  .map((x) => `  <li><a href="${x.slug ? `${ENGLISH_HUB}/${x.slug}` : ENGLISH_HUB}">${esc(x.name)}</a></li>`).join('\n')}
+</ul></nav>`;
+const liukCard = `<div class="card"><h2>Also taking the Life in the UK test?</h2>
+<p>Most people who need English for settlement or citizenship also need to pass the Life in the UK test. Try our <a href="/life-in-the-uk-test/free-practice-test">free 24-question mock test</a> or <a href="/life-in-the-uk-test/questions">practice questions by topic</a>.</p></div>`;
+const englishPage = (e) => page({
+  path: `${ENGLISH_HUB}/${e.slug}`, title: e.title, desc: e.desc, h1: e.h1, crumbs: [HUB, ENGLISH_CRUMB], faqs: e.faqs,
+  body: `${e.body}\n${e.sources}\n${liukCard}\n${englishNext(e.slug)}`,
+});
+const englishHub = () => page({
+  path: ENGLISH_HUB, title: ENGLISH_HUB_PAGE.title, desc: ENGLISH_HUB_PAGE.desc, h1: ENGLISH_HUB_PAGE.h1, crumbs: [HUB], faqs: ENGLISH_HUB_PAGE.faqs,
+  body: `${ENGLISH_HUB_PAGE.body}\n${ENGLISH_HUB_PAGE.sources}\n${liukCard}\n${englishNext('')}`,
+});
+
 // ---------- write ----------
 const out = [
   ['life-in-the-uk-test/format-and-pass-mark.html', formatPage()],
@@ -558,6 +577,8 @@ const out = [
   ...CHAPTER_PAGES.map((c) => [`life-in-the-uk-test/${c.slug}.html`, chapterPage(c)]),
   ['life-in-the-uk-test/questions.html', topicsHub()],
   ...TOPICS.map((t) => [`life-in-the-uk-test/questions/${t.slug}.html`, topicPage(t)]),
+  ['life-in-the-uk-test/english.html', englishHub()],
+  ...ENGLISH_PAGES.map((e) => [`life-in-the-uk-test/english/${e.slug}.html`, englishPage(e)]),
 ];
 for (const [file, html] of out) {
   mkdirSync(dirname(join(pub, file)), { recursive: true });
@@ -574,6 +595,8 @@ const PUBLIC = [
   ...CHAPTER_PAGES.map((c) => [`/life-in-the-uk-test/${c.slug}`, `${c.name}: what this Life in the UK chapter covers, with a free quiz.`]),
   ['/life-in-the-uk-test/questions', 'Free Life in the UK test practice questions grouped by topic, with answers and explanations.'],
   ...TOPICS.map((t) => [`/life-in-the-uk-test/questions/${t.slug}`, `Free practice questions with answers: ${t.name}.`]),
+  [ENGLISH_HUB, 'Which English test you need for UK settlement (ILR) or citizenship, B1 and B2, with the approved tests compared.'],
+  ...ENGLISH_PAGES.map((e) => [`${ENGLISH_HUB}/${e.slug}`, e.desc]),
   ['/life-in-the-uk-test/how-we-write-questions', 'How Bytespire writes and checks its Life in the UK practice questions.'],
   ['/fitness-age', 'Free fitness age test with an optional detailed report.'],
   ['/about', 'About Bytespire Ltd, a UK company, with contact details.'],
