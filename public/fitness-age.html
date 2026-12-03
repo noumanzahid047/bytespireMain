@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fitness Age test – Bytespire</title>
+<meta name="description" content="Find your estimated fitness age in about five minutes. Free headline result, full report for £3.99 one-off.">
+<link rel="canonical" href="https://bytespire.store/fitness-age">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/test.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="Bytespire home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#101418"/><path d="M9 22h4V14H9zm5 0h4V9h-4zm5 0h4v-5h-4z" fill="#ffd84a"/></svg>
+    Bytespire
+  </a>
+  <nav aria-label="Main">
+    <a href="/#reports">Reports &amp; prices</a>
+    <a href="/#faq">FAQ</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+</div></header>
+
+<main class="band"><div class="quiz">
+
+  <p class="eyebrow">Fitness Age Report</p>
+  <div class="progress" aria-hidden="true"><span id="bar"></span></div>
+
+  <form id="quiz" novalidate>
+
+  <!-- Step 0: consent -->
+  <section class="step-card" data-step="0">
+    <h1>What is your fitness age?</h1>
+    <p class="lead">Answer a few questions about your body and activity, and try two optional one-minute tests at home. You will see your estimated fitness age free. The full report costs £3.99, once.</p>
+    <ul class="ticks">
+      <li>Takes about five minutes. No account needed.</li>
+      <li>Results are estimates for general wellbeing, not medical advice.</li>
+      <li>We do not save your answers unless you buy the report.</li>
+    </ul>
+    <div class="consent">
+      <label class="check"><input type="checkbox" id="c-health" required>
+        <span>I give my explicit consent for Bytespire Ltd to process the health and fitness information I enter (such as my waist size, heart rate and fitness test results) to calculate my result and, if I buy it, produce and email my report. I can withdraw consent at any time. See the <a href="/privacy" target="_blank">privacy policy</a>.</span></label>
+      <label class="check"><input type="checkbox" id="c-adult" required>
+        <span>I am 18 or over, and I understand this is not a medical assessment.</span></label>
+    </div>
+    <p class="err" role="alert"></p>
+    <div class="nav"><button type="button" class="btn pri" data-next>Start the test</button></div>
+  </section>
+
+  <!-- Step 1: about you -->
+  <section class="step-card" data-step="1" hidden>
+    <h2>About you</h2>
+    <div class="fields">
+      <label class="field"><span>Age</span><input type="number" id="age" inputmode="numeric" min="18" max="90" required></label>
+      <fieldset class="field"><legend>Sex <small>(used to choose the right reference data)</small></legend>
+        <div class="seg"><label><input type="radio" name="sex" value="m" required><span>Male</span></label><label><input type="radio" name="sex" value="f"><span>Female</span></label></div>
+      </fieldset>
+      <div class="field">
+        <span class="lbl-row"><span>Height</span><span class="units" data-units="h"><button type="button" data-u="cm" aria-pressed="true">cm</button><button type="button" data-u="ft" aria-pressed="false">ft/in</button></span></span>
+        <div data-show="h-cm"><input type="number" id="h-cm" inputmode="numeric" placeholder="e.g. 175" aria-label="Height in centimetres"></div>
+        <div data-show="h-ft" class="pair" hidden><input type="number" id="h-ft" inputmode="numeric" placeholder="ft" aria-label="Height feet"><input type="number" id="h-in" inputmode="numeric" placeholder="in" aria-label="Height inches"></div>
+      </div>
+      <div class="field">
+        <span class="lbl-row"><span>Waist</span><span class="units" data-units="w"><button type="button" data-u="cm" aria-pressed="true">cm</button><button type="button" data-u="in" aria-pressed="false">inches</button></span></span>
+        <input type="number" id="waist" inputmode="decimal" placeholder="e.g. 86" aria-label="Waist">
+        <small class="hint">Measure around your belly button, relaxed, after breathing out. Not your trouser size.</small>
+      </div>
+    </div>
+    <p class="err" role="alert"></p>
+    <div class="nav"><button type="button" class="btn" data-back>Back</button><button type="button" class="btn pri" data-next>Continue</button></div>
+  </section>
+
+  <!-- Step 2: heart rate -->
+  <section class="step-card" data-step="2" hidden>
+    <h2>Resting heart rate</h2>
+    <p>Sit quietly for five minutes. Find your pulse on your wrist or neck, count the beats for 30 seconds and double it. A smartwatch reading taken at rest also works.</p>
+    <div class="fields">
+      <label class="field"><span>Beats per minute</span><input type="number" id="rhr" inputmode="numeric" min="35" max="120" placeholder="e.g. 68"></label>
+      <label class="check"><input type="checkbox" id="rhr-skip"><span>I don't know. Use a typical value (less accurate).</span></label>
+    </div>
+    <p class="err" role="alert"></p>
+    <div class="nav"><button type="button" class="btn" data-back>Back</button><button type="button" class="btn pri" data-next>Continue</button></div>
+  </section>
+
+  <!-- Step 3: activity -->
+  <section class="step-card" data-step="3" hidden>
+    <h2>Your exercise</h2>
+    <p class="muted">Think about exercise that makes you warm or out of breath, such as brisk walking, running, cycling, swimming, sport or gym classes.</p>
+    <fieldset class="field"><legend>How often do you exercise?</legend>
+      <div class="opts">
+        <label><input type="radio" name="freq" value="0" required><span>Less than once a week</span></label>
+        <label><input type="radio" name="freq" value="1"><span>Once a week</span></label>
+        <label><input type="radio" name="freq" value="2"><span>2 or 3 times a week</span></label>
+        <label><input type="radio" name="freq" value="3"><span>4 or more times a week</span></label>
+      </div>
+    </fieldset>
+    <div id="act-more">
+      <fieldset class="field"><legend>How long is a typical session?</legend>
+        <div class="opts">
+          <label><input type="radio" name="dur" value="0"><span>Under 15 minutes</span></label>
+          <label><input type="radio" name="dur" value="1"><span>15 to 29 minutes</span></label>
+          <label><input type="radio" name="dur" value="2"><span>30 to 60 minutes</span></label>
+          <label><input type="radio" name="dur" value="3"><span>Over an hour</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="field"><legend>How hard do you usually push?</legend>
+        <div class="opts">
+          <label><input type="radio" name="int" value="0"><span>I take it easy, without getting out of breath or sweating</span></label>
+          <label><input type="radio" name="int" value="1"><span>I push myself until I'm out of breath and sweating</span></label>
+          <label><input type="radio" name="int" value="2"><span>I push myself to near exhaustion</span></label>
+        </div>
+      </fieldset>
+    </div>
+    <p class="err" role="alert"></p>
+    <div class="nav"><button type="button" class="btn" data-back>Back</button><button type="button" class="btn pri" data-next>Continue</button></div>
+  </section>
+
+  <!-- Step 4: home tests -->
+  <section class="step-card" data-step="4" hidden>
+    <h2>Two optional home tests</h2>
+    <p class="note"><strong>Safety first.</strong> Skip these if you have a heart condition, chest pain, dizziness, high blood pressure, a back, shoulder or wrist injury, or are pregnant, or if a doctor has told you to avoid exercise. Stop if anything hurts.</p>
+
+    <fieldset class="field"><legend>Push-ups: how many can you do in a row with good form?</legend>
+      <div class="seg"><label><input type="radio" name="pt" value="f" checked><span>Full push-ups</span></label><label><input type="radio" name="pt" value="k"><span>From the knees</span></label></div>
+      <input type="number" id="pushups" inputmode="numeric" min="0" max="150" placeholder="Number in a row" aria-label="Number of push-ups">
+      <label class="check"><input type="checkbox" id="push-skip"><span>Skip this test</span></label>
+    </fieldset>
+
+    <fieldset class="field"><legend>Toe touch: stand with straight knees and reach down slowly. How far can you reach?</legend>
+      <div class="opts">
+        <label><input type="radio" name="flex" value="0"><span>Only to my knees or mid-shin</span></label>
+        <label><input type="radio" name="flex" value="1"><span>To my ankles</span></label>
+        <label><input type="radio" name="flex" value="2"><span>Fingertips touch my toes</span></label>
+        <label><input type="radio" name="flex" value="3"><span>Fingertips touch the floor</span></label>
+        <label><input type="radio" name="flex" value="4"><span>Palms flat on the floor</span></label>
+        <label><input type="radio" name="flex" value="-1"><span>Skip this test</span></label>
+      </div>
+    </fieldset>
+    <p class="err" role="alert"></p>
+    <div class="nav"><button type="button" class="btn" data-back>Back</button><button type="submit" class="btn pri">See my fitness age</button></div>
+  </section>
+
+  <!-- Step 5: free result -->
+  <section class="step-card" data-step="5" hidden>
+    <div class="result">
+      <div class="ring big">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="45" fill="none" stroke="var(--line)" stroke-width="8"/>
+          <circle class="arc" cx="50" cy="50" r="45" fill="none" stroke="var(--ink)" stroke-width="8" stroke-linecap="round"/>
+        </svg>
+        <div class="val"><b id="r-fa">–</b><span>fitness age</span></div>
+      </div>
+      <div>
+        <h2 id="r-head">Your estimated fitness age</h2>
+        <p id="r-line" class="lead"></p>
+      </div>
+    </div>
+
+    <div class="unlock">
+      <h3>Unlock your full report for £3.99</h3>
+      <ul class="ticks">
+        <li>Breakdown of cardio, strength and flexibility</li>
+        <li>Estimated VO2max and your percentile against people of your age and sex</li>
+        <li>Waist-to-height ratio and what it means</li>
+        <li>A four-week improvement plan built around your weakest area</li>
+        <li>On screen straight away, plus a PDF copy by email</li>
+      </ul>
+      <p class="small muted">One-off payment including VAT. No subscription. Secure card payment by Stripe. At checkout you will be asked to agree to immediate delivery, which ends your 14-day right to cancel. Faulty reports are always fixed or refunded (<a href="/refunds">refund policy</a>).</p>
+      <p class="err" role="alert"></p>
+      <div class="nav"><button type="button" class="btn pri" id="buy">Get my full report – £3.99</button><button type="button" class="btn" id="restart">Start again</button></div>
+    </div>
+    <p class="small muted">General wellbeing guidance only, not medical advice.</p>
+  </section>
+
+  </form>
+</div></main>
+
+<footer class="band"><div class="wrap">
+  <div class="cols">
+    <div>
+      <a class="brand" href="/" style="color:var(--ink)">Bytespire</a>
+      <p class="small" style="margin-top:6px">Personalised online assessment reports. One-off prices, no subscriptions.</p>
+    </div>
+    <div><strong style="color:var(--ink)">Company</strong><a href="/#reports">Reports &amp; prices</a><a href="/#contact">Contact</a></div>
+    <div><strong style="color:var(--ink)">Legal</strong><a href="/terms">Terms &amp; conditions</a><a href="/privacy">Privacy policy</a><a href="/refunds">Refund policy</a></div>
+  </div>
+  <p class="legal">Bytespire is a trading name of Bytespire Ltd, registered in England and Wales, company number 17453521. Registered office: Office 21156, 182–184 High Street North, London E6 2JA. VAT number GB 532 2910 17. © 2026 Bytespire Ltd.</p>
+</div></footer>
+<script src="/fitness-age.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Your Fitness Age Report – Bytespire</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/test.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="Bytespire home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#101418"/><path d="M9 22h4V14H9zm5 0h4V9h-4zm5 0h4v-5h-4z" fill="#ffd84a"/></svg>
+    Bytespire
+  </a>
+  <nav aria-label="Main"><a href="/#reports">Reports &amp; prices</a><a href="/#contact">Contact</a></nav>
+</div></header>
+
+<main class="band"><div class="rep">
+  <div id="loading" class="state"><h1>Preparing your report…</h1><p class="muted" style="margin:0 auto">This only takes a moment.</p></div>
+  <div id="failed" class="state" hidden><h1>We couldn't load your report</h1><p id="fail-msg" class="muted" style="margin:0 auto 16px"></p><p style="margin:0 auto">If you have paid, email <a href="mailto:info@bytespire.store">info@bytespire.store</a> and we will send it to you.</p></div>
+
+  <article id="rep" hidden>
+    <p class="eyebrow">Fitness Age Report</p>
+    <h1>Your results</h1>
+    <p class="meta" id="meta"></p>
+
+    <figure class="report" style="margin-left:0;margin-right:0">
+      <div class="rhead"><strong>Estimated fitness age</strong><span class="muted" id="ref"></span></div>
+      <div class="rbody">
+        <div class="ring">
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="45" fill="none" stroke="var(--line)" stroke-width="8"/>
+            <circle class="arc" cx="50" cy="50" r="45" fill="none" stroke="var(--ink)" stroke-width="8" stroke-linecap="round"/>
+          </svg>
+          <div class="val"><b id="fa"></b><span>fitness age</span></div>
+        </div>
+        <div>
+          <p id="summary" style="font-weight:700"></p>
+          <div class="small"><strong>Cardio fitness compared with others your age and sex</strong></div>
+          <div class="scale"><div class="bar"><span class="pin" id="pin"></span></div><div class="lbl"><span>Lower</span><span>Average</span><span>Higher</span></div></div>
+        </div>
+      </div>
+    </figure>
+
+    <div class="btns no-print" style="margin:0 0 30px">
+      <a class="btn pri" id="pdf" href="#">Download PDF</a>
+      <button class="btn" type="button" onclick="window.print()">Print</button>
+    </div>
+    <p class="small muted no-print" id="emailed"></p>
+
+    <h2>Your breakdown</h2>
+    <div class="bd" id="bd"></div>
+
+    <h2>Your four-week plan</h2>
+    <p class="note">Start gently and stop if you feel pain, dizziness or chest discomfort. If you have a health condition, are pregnant or have not exercised for a long time, speak to a GP before starting.</p>
+    <div class="weeks" id="weeks"></div>
+
+    <div id="notes-wrap" hidden><h2>Notes on your result</h2><ul id="notes"></ul></div>
+
+    <h2>How we worked this out</h2>
+    <p>Your cardio fitness (VO2max) was estimated from your age, sex, waist, resting heart rate and how much vigorous activity you do, using a published non-exercise equation from the HUNT Fitness Study in Norway. Your fitness age is the age at which that level of fitness is typical, adjusted by up to two years each for the strength and flexibility tests you completed.</p>
+    <p><strong>This report is an estimate for general wellbeing and interest. It is not a medical assessment or diagnosis and is not medical advice.</strong> A laboratory exercise test is the only way to measure VO2max directly.</p>
+  </article>
+</div></main>
+
+<footer class="band"><div class="wrap">
+  <p class="legal" style="margin-top:0;border-top:0;padding-top:0">Bytespire is a trading name of Bytespire Ltd, registered in England and Wales, company number 17453521. Registered office: Office 21156, 182–184 High Street North, London E6 2JA. VAT number GB 532 2910 17. <a href="/terms" style="display:inline">Terms</a> · <a href="/privacy" style="display:inline">Privacy</a> · <a href="/refunds" style="display:inline">Refunds</a></p>
+</div></footer>
+<script src="/fitness-age-report.js" defer></script>
+</body>
+</html>

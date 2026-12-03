@@ -1,0 +1,13 @@
+{
+  "name": "bytespire",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env.local scripts/dev-server.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "stripe": "^23.2.0"
+  }
+}
