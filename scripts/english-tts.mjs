@@ -4,6 +4,7 @@
 // only to buyers). Existing files are skipped, so re-running only spends credits on new tasks.
 // Usage: node --env-file=.env.local scripts/english-tts.mjs [taskId ...]
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { joinMp3 } from './mp3-join.mjs';
 
 const KEY = process.env.ELEVENLABS_API_KEY;
 if (!KEY) { console.error('Set ELEVENLABS_API_KEY in .env.local'); process.exit(1); }
@@ -45,7 +46,7 @@ for (const [i, t] of tasks.entries()) {
     if (!r.ok) { console.error(`${t.id} line ${li + 1}: ${r.status} ${await r.text()}`); process.exit(1); }
     parts.push(Buffer.from(await r.arrayBuffer()));
   }
-  writeFileSync(file, Buffer.concat(parts));
+  writeFileSync(file, joinMp3(parts));
   log[t.id] = Object.fromEntries(Object.entries(cast).map(([k, v]) => [k, v.name]));
   console.log(`wrote ${t.id} (${t.lines.length} lines, ${Object.values(cast).map((v) => v.name).join(' + ')})`);
   n++;

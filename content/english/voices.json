@@ -1,0 +1,48 @@
+{
+  "b1-01": {
+    "A": "Alice - Clear, Engaging Educator",
+    "B": "Lily - Velvety Actress"
+  },
+  "b1-02": {
+    "A": "Daniel - Steady Broadcaster"
+  },
+  "b1-03": {
+    "A": "George - Warm, Captivating Storyteller",
+    "B": "Alice - Clear, Engaging Educator"
+  },
+  "b1-04": {
+    "A": "Lily - Velvety Actress",
+    "B": "Daniel - Steady Broadcaster"
+  },
+  "b1-05": {
+    "A": "Alice - Clear, Engaging Educator",
+    "B": "George - Warm, Captivating Storyteller"
+  },
+  "b1-06": {
+    "A": "Lily - Velvety Actress",
+    "B": "Daniel - Steady Broadcaster"
+  },
+  "b2-01": {
+    "A": "Alice - Clear, Engaging Educator",
+    "B": "George - Warm, Captivating Storyteller"
+  },
+  "b2-02": {
+    "A": "Lily - Velvety Actress",
+    "B": "Daniel - Steady Broadcaster"
+  },
+  "b2-03": {
+    "A": "George - Warm, Captivating Storyteller",
+    "B": "Alice - Clear, Engaging Educator"
+  },
+  "b2-04": {
+    "A": "Lily - Velvety Actress",
+    "B": "Daniel - Steady Broadcaster"
+  },
+  "b2-05": {
+    "A": "Alice - Clear, Engaging Educator"
+  },
+  "b2-06": {
+    "A": "Lily - Velvety Actress",
+    "B": "Alice - Clear, Engaging Educator"
+  }
+}
