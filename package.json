@@ -5,7 +5,10 @@
   "scripts": {
     "dev": "node --env-file-if-exists=.env.local scripts/dev-server.mjs",
     "test": "node --test",
-    "check:liuk": "node scripts/check-liuk.mjs"
+    "check:liuk": "node scripts/check-liuk.mjs",
+    "build:pages": "node scripts/build-pages.mjs",
+    "check:pages": "node scripts/check-pages.mjs",
+    "build": "npm run check:liuk && npm run check:pages && node scripts/indexnow.mjs"
   },
   "dependencies": {
     "pdf-lib": "^1.17.1",

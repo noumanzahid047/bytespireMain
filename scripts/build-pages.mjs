@@ -1,0 +1,503 @@
+#!/usr/bin/env node
+// Builds the static guide pages (Life in the UK guides, chapter pages with free mini quizzes,
+// how we write questions, about), plus sitemap.xml and llms.txt. Output is committed, so the
+// HTML that search engines and AI assistants read is plain static text.
+// Usage: node scripts/build-pages.mjs   (re-run after editing content here)
+import { writeFileSync, mkdirSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { LIUK_PLANS } from '../lib/liuk.js';
+
+const SITE = 'https://bytespire.store';
+const UPDATED = '2026-12-03';
+const UPDATED_TEXT = '3 December 2026';
+const pub = new URL('../public/', import.meta.url).pathname;
+const gbp = (pence) => `£${(pence / 100).toFixed(2)}`;
+const SOLO = gbp(LIUK_PLANS.solo.amount), DUO = gbp(LIUK_PLANS.duo.amount), TOPUP = gbp(LIUK_PLANS.mocks10.amount);
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const strip = (html) => html.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+
+const ORG = {
+  '@type': 'Organization', '@id': `${SITE}/#org`, name: 'Bytespire Ltd', url: SITE, logo: `${SITE}/favicon.svg`,
+  contactPoint: { '@type': 'ContactPoint', email: 'info@bytespire.store', contactType: 'customer support' },
+};
+const HUB = { name: 'Life in the UK test practice', path: '/life-in-the-uk-test' };
+const GOVUK = '<a href="https://www.gov.uk/life-in-the-uk-test">gov.uk/life-in-the-uk-test</a>';
+
+const LOGO = '<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#101418"/><path d="M9 22h4V14H9zm5 0h4V9h-4zm5 0h4v-5h-4z" fill="#ffd84a"/></svg>';
+
+const CHAPTER_PAGES = [
+  { slug: 'values-and-principles', chapter: 'values', name: 'Values and principles of the UK' },
+  { slug: 'what-is-the-uk', chapter: 'what-is-uk', name: 'What is the UK' },
+  { slug: 'history', chapter: 'history', name: 'A long and illustrious history' },
+  { slug: 'modern-society', chapter: 'society', name: 'A modern, thriving society' },
+  { slug: 'government-and-law', chapter: 'government', name: 'The UK government, the law and your role' },
+];
+
+const guideLinks = () => `<nav class="card guides" aria-labelledby="more-h"><h2 id="more-h">More Life in the UK guides</h2><ul>
+  <li><a href="/life-in-the-uk-test/free-practice-test">Free Life in the UK practice test (24 questions)</a></li>
+  <li><a href="/life-in-the-uk-test/format-and-pass-mark">Life in the UK test format, pass mark and cost</a></li>
+  <li><a href="/life-in-the-uk-test/how-to-pass">How to pass the Life in the UK test</a></li>
+  ${CHAPTER_PAGES.map((c) => `<li><a href="/life-in-the-uk-test/${c.slug}">${esc(c.name)}: guide and free quiz</a></li>`).join('\n  ')}
+  <li><a href="/life-in-the-uk-test/how-we-write-questions">How we write our questions</a></li>
+</ul></nav>`;
+
+const cta = (heading = 'Ready for full timed mocks?') => `<div class="card y">
+  <h2>${heading}</h2>
+  <p>Full access is ${SOLO} once: ${LIUK_PLANS.solo.mocks} timed mock tests, unlimited topic practice, every answer explained and a weak-topics study sheet, for 12 months. Applying with a partner? Two separate accounts cost ${DUO}.</p>
+  <div class="btns"><button type="button" class="btn pri" data-liuk-buy data-plan="solo">Get full access – ${SOLO}</button><button type="button" class="btn" data-liuk-buy data-plan="duo">For 2 people – ${DUO}</button></div>
+  <p class="err buy-err" role="alert"></p>
+  <p class="small muted">Or <a href="/life-in-the-uk-test/free-practice-test">take the free 24-question mock</a> first. One-off payment including VAT, no subscription.</p>
+</div>`;
+
+const faqHtml = (faqs) => `<section aria-labelledby="faq-h" class="faq"><h2 id="faq-h">Questions</h2>
+${faqs.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${a}</p></details>`).join('\n')}
+</section>`;
+
+function page({ path, title, desc, h1, crumbs = [], body, faqs = [], ld = [], quiz = null, isGuide = true, ogTitle }) {
+  const url = `${SITE}${path}`;
+  const graph = [ORG];
+  if (crumbs.length) {
+    const items = [{ name: 'Home', path: '/' }, ...crumbs, { name: h1, path }];
+    graph.push({ '@type': 'BreadcrumbList', itemListElement: items.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: `${SITE}${c.path === '/' ? '/' : c.path}` })) });
+  }
+  if (isGuide) graph.push({ '@type': 'Article', headline: h1, description: desc, dateModified: UPDATED, author: { '@id': `${SITE}/#org` }, publisher: { '@id': `${SITE}/#org` }, mainEntityOfPage: url });
+  if (faqs.length) graph.push({ '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: strip(a) } })) });
+  graph.push(...ld);
+  if (title.length > 60) throw new Error(`Title too long (${title.length}): ${title}`);
+  if (desc.length > 155) throw new Error(`Description too long (${desc.length}): ${path}`);
+  const crumbNav = crumbs.length ? `<nav aria-label="Breadcrumb" class="small muted"><a href="/">Home</a> › ${crumbs.map((c) => `<a href="${c.path}">${esc(c.name)}</a> › `).join('')}${esc(h1)}</nav>` : '';
+  return `<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}">
+<link rel="canonical" href="${url}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="${esc(ogTitle || h1)}">
+<meta property="og:description" content="${esc(desc)}">
+<meta property="og:url" content="${url}">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/test.css">
+<link rel="stylesheet" href="/liuk/liuk.css">
+<script type="application/ld+json">
+${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="Bytespire home">${LOGO}Bytespire</a>
+  <nav aria-label="Main"><a href="/life-in-the-uk-test">Life in the UK test</a><a href="/life-in-the-uk-test/free-practice-test">Free practice test</a><a href="/life-in-the-uk-test#pricing">Pricing</a><a href="/liuk/login">Sign in</a></nav>
+</div></header>
+
+<main class="band"><article class="doc guide">
+  ${crumbNav}
+  <h1>${esc(h1)}</h1>
+  ${isGuide ? `<p class="meta">Last updated ${UPDATED_TEXT} · By Bytespire · <a href="/life-in-the-uk-test/how-we-write-questions">How we write our questions</a></p>` : ''}
+${body}
+${faqs.length ? faqHtml(faqs) : ''}
+</article></main>
+
+<footer class="band"><div class="wrap">
+  <p class="disclaimer"><strong>Bytespire is an independent practice resource. Not affiliated with or endorsed by the Home Office or the UK Government.</strong> Book the official test at ${GOVUK}. We do not give immigration advice.</p>
+  <div class="cols">
+    <div><a class="brand" href="/" style="color:var(--ink)">Bytespire</a><p class="small" style="margin-top:6px">Online assessments and practice tests. One-off prices, no subscriptions.</p></div>
+    <div><strong style="color:var(--ink)">Life in the UK</strong><a href="/life-in-the-uk-test/free-practice-test">Free practice test</a><a href="/life-in-the-uk-test/format-and-pass-mark">Format and pass mark</a><a href="/life-in-the-uk-test/how-to-pass">How to pass</a><a href="/life-in-the-uk-test/how-we-write-questions">How we write questions</a></div>
+    <div><strong style="color:var(--ink)">Company</strong><a href="/about">About Bytespire</a><a href="/terms">Terms &amp; conditions</a><a href="/privacy">Privacy policy</a><a href="/refunds">Refund policy</a></div>
+  </div>
+  <p class="legal">Bytespire is a trading name of Bytespire Ltd, registered in England and Wales, company number 17453521. Registered office: Office 21156, 182–184 High Street North, London E6 2JA. VAT number GB 532 2910 17. © 2026 Bytespire Ltd.</p>
+</div></footer>
+${quiz ? '<script src="/liuk/quiz.js" defer></script>\n<script src="/liuk/chapter.js" defer></script>\n' : ''}<script src="/liuk/buy.js" defer></script>
+</body>
+</html>
+`;
+}
+
+// ---------- chapter pages ----------
+const CHAPTER_CONTENT = {
+  values: {
+    title: 'Life in the UK Test: Values and Principles + Free Quiz',
+    desc: 'What the values and principles part of the Life in the UK test covers, how questions are asked, revision tips and a free 10-question quiz.',
+    intro: `<p class="lead">This part of the Life in the UK test is about the values that British society is built on, and the responsibilities and freedoms that come with living here. It is the shortest topic to learn, which makes it some of the easiest marks in the test if you know it well.</p>`,
+    sections: `
+<h2>What does the values and principles chapter cover?</h2>
+<ul>
+  <li><strong>The fundamental principles of British life:</strong> democracy, the rule of law, individual liberty, tolerance of those with different faiths and beliefs, and taking part in community life.</li>
+  <li><strong>Responsibilities</strong> that everyone living in the UK is expected to accept, such as obeying the law, respecting the rights of others, treating people fairly, looking after yourself and your family, and looking after your local area and the environment.</li>
+  <li><strong>Freedoms</strong> the UK offers in return, such as freedom of belief and religion, freedom of speech, freedom from unfair discrimination, the right to a fair trial and the right to take part in electing a government.</li>
+  <li><strong>Becoming a citizen or permanent resident:</strong> what the citizenship ceremony involves, including the oath or affirmation of allegiance and the pledge.</li>
+</ul>
+<h2>What kind of questions come up?</h2>
+<p>Expect true-or-false statements ("Is tolerance of different faiths one of the fundamental principles of British life?") and "choose TWO" questions that list two real responsibilities next to two plausible-sounding but wrong ones. The wrong options are often things that sound reasonable but are not on the list, so learn the lists exactly rather than relying on common sense.</p>
+<h2>How to revise it</h2>
+<ul>
+  <li>Learn the five fundamental principles as a set. Saying them out loud in the same order each time helps.</li>
+  <li>Keep responsibilities (what you must do) and freedoms (what you are entitled to) in two separate lists, because questions often mix them.</li>
+  <li>Use the official handbook as your main source, then test yourself until you get every question in this chapter right.</li>
+</ul>`,
+    faqs: [
+      ['What are the fundamental principles of British life?', 'They are democracy, the rule of law, individual liberty, tolerance of those with different faiths and beliefs, and participation in community life.'],
+      ['Is common sense enough for the values questions?', 'Not always. Some wrong options sound reasonable, so it is safer to learn the exact lists of principles, responsibilities and freedoms.'],
+    ],
+  },
+  'what-is-uk': {
+    title: 'What is the UK? Life in the UK Test Guide + Free Quiz',
+    desc: 'The difference between the UK, Great Britain and the British Isles, the Crown dependencies and more, with a free 10-question Life in the UK quiz.',
+    intro: `<p class="lead">The UK is made up of four countries: England, Scotland, Wales and Northern Ireland. Great Britain means England, Scotland and Wales only. This short topic tests whether you know those differences, plus a few facts about the places linked to the UK.</p>`,
+    sections: `
+<h2>What does the "What is the UK" chapter cover?</h2>
+<ul>
+  <li><strong>The four countries</strong> of the United Kingdom and which of them form Great Britain.</li>
+  <li><strong>The British Isles</strong>, the wider group of islands that also includes the island of Ireland.</li>
+  <li><strong>The Crown dependencies</strong> (the Channel Islands and the Isle of Man), which have their own governments and are not part of the UK.</li>
+  <li><strong>British overseas territories</strong>, such as the Falkland Islands and Gibraltar, which are linked to the UK but are not part of it.</li>
+  <li><strong>The Union Flag</strong>, which combines the crosses of St George, St Andrew and St Patrick. Wales is not represented on it.</li>
+</ul>
+<h2>Quick comparison</h2>
+<table class="cmp">
+  <thead><tr><th scope="col">Name</th><th scope="col">What it includes</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">United Kingdom</th><td>England, Scotland, Wales and Northern Ireland</td></tr>
+    <tr><th scope="row">Great Britain</th><td>England, Scotland and Wales</td></tr>
+    <tr><th scope="row">Crown dependencies</th><td>The Channel Islands and the Isle of Man: linked to the UK, not part of it</td></tr>
+  </tbody>
+</table>
+<h2>How to revise it</h2>
+<ul>
+  <li>Draw a quick map from memory and label the four countries and their capital cities.</li>
+  <li>Watch for questions that swap "United Kingdom" and "Great Britain". The difference is Northern Ireland.</li>
+  <li>This chapter is short, so aim to get every question on it right.</li>
+</ul>`,
+    faqs: [
+      ['Is Northern Ireland part of Great Britain?', 'No. Great Britain is England, Scotland and Wales. Northern Ireland is part of the United Kingdom but not of Great Britain.'],
+      ['Are the Channel Islands part of the UK?', 'No. The Channel Islands and the Isle of Man are Crown dependencies with their own governments. They are closely linked to the UK but are not part of it.'],
+    ],
+  },
+  history: {
+    title: 'Life in the UK Test History: Key Dates + Free Quiz',
+    desc: 'History is the biggest part of the Life in the UK test. Key periods and dates, revision tips and a free 10-question history quiz.',
+    intro: `<p class="lead">History is the largest part of the Life in the UK test and the one most people find hardest. It runs from the Stone Age to the late 20th century, and questions often ask about dates, monarchs, battles, inventors and writers.</p>`,
+    sections: `
+<h2>What does the history chapter cover?</h2>
+<ul>
+  <li><strong>Early Britain:</strong> the Stone Age, the Bronze Age and Iron Age, the Romans, the Anglo-Saxons and the Vikings.</li>
+  <li><strong>The Middle Ages:</strong> the Norman Conquest, the Magna Carta, the development of Parliament and wars in Britain and France.</li>
+  <li><strong>The Tudors and Stuarts:</strong> the Reformation, Elizabeth I, the Civil War, the Restoration and the Glorious Revolution.</li>
+  <li><strong>A global power:</strong> the union of the countries, the Enlightenment, the Industrial Revolution, the Victorian age and the British Empire.</li>
+  <li><strong>The 20th century:</strong> the First and Second World Wars, the welfare state, and social change after 1945.</li>
+</ul>
+<h2>Some dates worth knowing</h2>
+<table class="cmp">
+  <thead><tr><th scope="col">Year</th><th scope="col">Event</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">1066</th><td>The Norman Conquest, after the Battle of Hastings</td></tr>
+    <tr><th scope="row">1215</th><td>King John agrees to the Magna Carta</td></tr>
+    <tr><th scope="row">1588</th><td>The Spanish Armada is defeated</td></tr>
+    <tr><th scope="row">1688</th><td>The Glorious Revolution: William and Mary take the throne</td></tr>
+    <tr><th scope="row">1707</th><td>The Act of Union creates the Kingdom of Great Britain</td></tr>
+    <tr><th scope="row">1918 and 1928</th><td>Women over 30 get the vote, then women get the vote at 21, the same as men</td></tr>
+  </tbody>
+</table>
+<h2>How to revise it</h2>
+<ul>
+  <li>Build one timeline on a single sheet of paper and add to it as you read. Seeing the order of events makes dates far easier to remember.</li>
+  <li>Group people by type (monarchs, scientists, writers, campaigners) and learn one fact about each.</li>
+  <li>Test yourself little and often. History has the most facts, so it benefits most from repeated practice.</li>
+</ul>`,
+    faqs: [
+      ['Why is history the hardest part of the Life in the UK test?', 'It covers thousands of years and a lot of dates, names and events, and it makes up the biggest share of the material. A timeline and regular practice make it much easier.'],
+      ['Do I need to memorise every date?', 'You cannot predict which facts will come up, so aim to know the main dates and the order of events. Practising questions shows you which periods you keep getting wrong.'],
+    ],
+  },
+  society: {
+    title: 'Life in the UK Test: Modern Society Guide + Free Quiz',
+    desc: 'Festivals, sport, the arts, religion and places in the UK: what the modern society part of the Life in the UK test covers, plus a free quiz.',
+    intro: `<p class="lead">This part of the Life in the UK test covers everyday life in the UK today: its geography, religions, festivals, sport, arts and leisure. It has many separate facts, so steady practice pays off.</p>`,
+    sections: `
+<h2>What does the modern society chapter cover?</h2>
+<ul>
+  <li><strong>Places:</strong> the capital cities (London, Edinburgh, Cardiff and Belfast) and well-known landmarks.</li>
+  <li><strong>Religion and customs:</strong> the main faiths in the UK, patron saints' days and the main religious and other festivals.</li>
+  <li><strong>Sport:</strong> famous sports, events and sportspeople.</li>
+  <li><strong>Arts and culture:</strong> music, theatre, art, architecture, literature, poetry and film.</li>
+  <li><strong>Leisure:</strong> gardening, food, shopping, places of interest and other pastimes.</li>
+</ul>
+<h2>Patron saints' days</h2>
+<table class="cmp">
+  <thead><tr><th scope="col">Country</th><th scope="col">Patron saint</th><th scope="col">Day</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Wales</th><td>St David</td><td>1 March</td></tr>
+    <tr><th scope="row">Northern Ireland</th><td>St Patrick</td><td>17 March</td></tr>
+    <tr><th scope="row">England</th><td>St George</td><td>23 April</td></tr>
+    <tr><th scope="row">Scotland</th><td>St Andrew</td><td>30 November</td></tr>
+  </tbody>
+</table>
+<h2>How to revise it</h2>
+<ul>
+  <li>Make short lists by theme (festivals, sports events, writers, composers) rather than reading straight through.</li>
+  <li>Learn the dates of the fixed festivals and saints' days as a calendar.</li>
+  <li>Link names to one thing they are known for. Questions usually ask which person did what.</li>
+</ul>`,
+    faqs: [
+      ['What are the capital cities of the UK countries?', 'London (England), Edinburgh (Scotland), Cardiff (Wales) and Belfast (Northern Ireland).'],
+      ['When are the patron saints’ days?', 'St David’s Day is 1 March, St Patrick’s Day is 17 March, St George’s Day is 23 April and St Andrew’s Day is 30 November.'],
+    ],
+  },
+  government: {
+    title: 'Life in the UK Test: Government and Law + Free Quiz',
+    desc: 'Parliament, elections, the courts and your role as a resident: what the government and law part of the Life in the UK test covers, plus a free quiz.',
+    intro: `<p class="lead">This part of the Life in the UK test explains how the UK is governed, how the law and courts work, and what is expected of you as a resident. It is a large topic with lots of specific terms, but it is very logical once you see how the parts fit together.</p>`,
+    sections: `
+<h2>What does the government and law chapter cover?</h2>
+<ul>
+  <li><strong>The British constitution</strong>, which is not written down in a single document, and the UK's constitutional monarchy.</li>
+  <li><strong>Parliament:</strong> the House of Commons and the House of Lords, elections, the Prime Minister, the Cabinet and the opposition.</li>
+  <li><strong>Devolved government</strong> in Scotland, Wales and Northern Ireland, and local government.</li>
+  <li><strong>The UK and the world:</strong> international bodies the UK belongs to, such as the Commonwealth and the United Nations.</li>
+  <li><strong>The law and the courts:</strong> criminal and civil law, the police, and the different courts.</li>
+  <li><strong>Your role:</strong> voting, jury service, paying tax and National Insurance, driving, and helping in your community.</li>
+</ul>
+<h2>How to revise it</h2>
+<ul>
+  <li>Draw a simple diagram: monarch, Parliament (Commons and Lords), government, devolved governments, courts. Many questions test who does what.</li>
+  <li>Keep a list of numbers and ages, such as the voting age of 18 for UK Parliament elections. These are easy to mix up under time pressure.</li>
+  <li>Learn the differences between Scotland, Wales and Northern Ireland, for example their parliaments and how their legal systems differ.</li>
+</ul>`,
+    faqs: [
+      ['What are the two Houses of Parliament?', 'The House of Commons, whose members are elected, and the House of Lords, whose members are not elected by the public.'],
+      ['How old do you have to be to vote in a UK general election?', 'You must be 18 or over to vote in elections to the UK Parliament.'],
+    ],
+  },
+};
+
+function chapterPage(c) {
+  const k = CHAPTER_CONTENT[c.chapter];
+  const path = `/life-in-the-uk-test/${c.slug}`;
+  const body = `${k.intro}
+<section class="card" id="quiz-box" data-chapter="${c.chapter}" aria-labelledby="quiz-h">
+  <h2 id="quiz-h">Free quiz: ${esc(c.name)}</h2>
+  <div id="quiz-intro"><p>Test yourself with up to 10 questions from this chapter. No timer and no account needed. You will see your score straight away.</p>
+  <button type="button" class="btn pri" id="quiz-start">Start the free quiz</button><p class="err" id="quiz-err" role="alert"></p></div>
+  <div id="quiz-run" hidden></div>
+  <div id="quiz-res" hidden><p class="score"><span class="big" id="quiz-score"></span></p><p id="quiz-msg"></p><p><button type="button" class="btn" id="quiz-again">Try again</button></p></div>
+</section>
+${k.sections}
+${cta()}
+${guideLinks()}`;
+  return page({
+    path, title: k.title, desc: k.desc, h1: `Life in the UK test: ${c.name}`, crumbs: [HUB], body, faqs: k.faqs, quiz: true,
+    ld: [{ '@type': 'Quiz', name: `${c.name}: free Life in the UK practice quiz`, educationalLevel: 'Adult', isAccessibleForFree: true, about: { '@type': 'Thing', name: 'Life in the UK test' }, provider: { '@id': `${SITE}/#org` } }],
+  });
+}
+
+// ---------- guides ----------
+const formatPage = () => page({
+  path: '/life-in-the-uk-test/format-and-pass-mark',
+  title: 'Life in the UK Test Format, Pass Mark and Cost (2026)',
+  desc: 'The Life in the UK test has 24 questions in 45 minutes and you need 18 to pass. Cost, booking, ID, results and retakes explained.',
+  h1: 'Life in the UK test format, pass mark and cost',
+  crumbs: [HUB],
+  body: `<p class="lead">The Life in the UK test has 24 questions and you have 45 minutes to answer them. You need 18 correct answers (75%) to pass. It costs £50 each time you take it, and you book it online on GOV.UK at least 3 days in advance.</p>
+<table class="cmp">
+  <thead><tr><th scope="col">Fact</th><th scope="col">Detail</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Questions</th><td>24</td></tr>
+    <tr><th scope="row">Time</th><td>45 minutes</td></tr>
+    <tr><th scope="row">Pass mark</th><td>75%, which is 18 correct answers</td></tr>
+    <tr><th scope="row">Fee</th><td>£50 per attempt</td></tr>
+    <tr><th scope="row">Booking</th><td>Online on GOV.UK, at least 3 days before the test</td></tr>
+    <tr><th scope="row">Where</th><td>One of over 30 test centres in the UK, chosen when you book</td></tr>
+    <tr><th scope="row">Retakes</th><td>As many times as you need, paying each time</td></tr>
+  </tbody>
+</table>
+<p class="small muted">Source: <a href="https://www.gov.uk/life-in-the-uk-test">GOV.UK, Life in the UK Test</a>. Always check GOV.UK for the latest rules before you book.</p>
+
+<h2>How many questions are in the Life in the UK test?</h2>
+<p>There are 24 questions, and you have 45 minutes to answer all of them. That is almost two minutes per question, so most people have time to go back and check their answers.</p>
+
+<h2>What is the pass mark?</h2>
+<p>You need to score 75% or more, which means at least 18 correct answers out of 24. You can get up to 6 questions wrong and still pass.</p>
+
+<h2>What do the questions look like?</h2>
+<p>Each question asks you to pick one correct answer from four options, to decide whether a statement is true or false, or to pick the two correct answers from four. Read each question carefully: if it asks for two answers, you need both right to get the mark.</p>
+
+<h2>What is the test based on?</h2>
+<p>GOV.UK says you will only be tested on information in the official handbook, <em>Life in the United Kingdom: A Guide for New Residents</em>, which you can buy as a book, eBook or audio from the official shop. We recommend reading it. Practice tests like ours help you check what you remember and find your weak topics, but they are not a replacement for the handbook.</p>
+
+<h2>How do I book, and what ID do I need?</h2>
+<p>You book online on GOV.UK with an email address, a debit or credit card and an accepted form of ID. The name on your booking must match your ID exactly. On the day, bring the same original ID you used to book; your photo will be taken. If you bring the wrong ID or refuse the photo, you cannot take the test and you will not get a refund.</p>
+
+<h2>What happens if I pass?</h2>
+<p>You get a unique reference number. You use it in your settlement or citizenship application, and the Home Office uses it to check that you passed.</p>
+
+<h2>What happens if I fail?</h2>
+<p>You can book the test again as many times as you need, but you pay £50 each time. That is the main reason to practise until you pass mock tests comfortably before you book.</p>
+
+<h2>Can I cancel or move my test?</h2>
+<p>Yes, from your Life in the UK account. You get a refund if you cancel at least 3 days (72 hours) before your test. If you cancel or rearrange within 3 days, you will not get a refund.</p>
+
+<h2>Do I need to take the test?</h2>
+<p>We cannot advise on whether you need the test or are exempt. Check the guidance for your application on GOV.UK.</p>
+
+${cta('Practise in the same format')}
+${guideLinks()}`,
+  faqs: [
+    ['How many questions are in the Life in the UK test?', 'The test has 24 questions and you have 45 minutes to answer them.'],
+    ['What is the pass mark for the Life in the UK test?', 'You need 75% or more, which is at least 18 correct answers out of 24.'],
+    ['How much does the Life in the UK test cost?', 'It costs £50 each time you take it. You book and pay on GOV.UK.'],
+    ['Can I retake the Life in the UK test if I fail?', 'Yes. You can book it again as many times as you need, paying £50 each time.'],
+  ],
+});
+
+const howToPage = () => page({
+  path: '/life-in-the-uk-test/how-to-pass',
+  title: 'How to Pass the Life in the UK Test: Study Plan and Tips',
+  desc: 'Read the official handbook, practise timed mocks until you pass with a margin, and fix your weakest chapters. A 4-week plan and test-day tips.',
+  h1: 'How to pass the Life in the UK test',
+  crumbs: [HUB],
+  body: `<p class="lead">To pass the Life in the UK test, read the official handbook, then take timed practice tests until you pass them comfortably, not just scrape 18. Spend most of your time on your weakest chapters, which for most people is history. A few weeks of steady practice is a better plan than a few days of cramming.</p>
+
+<h2>A simple 4-week study plan</h2>
+<table class="cmp">
+  <thead><tr><th scope="col">Week</th><th scope="col">What to do</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Week 1</th><td>Take one <a href="/life-in-the-uk-test/free-practice-test">free mock test</a> cold to see where you stand. Read the values and "What is the UK" chapters of the handbook.</td></tr>
+    <tr><th scope="row">Week 2</th><td>Read the history chapter. Build a one-page timeline as you go. Do a short quiz on each period you finish.</td></tr>
+    <tr><th scope="row">Week 3</th><td>Read the modern society and government chapters. Practise each chapter until you score at least 8 out of 10.</td></tr>
+    <tr><th scope="row">Week 4</th><td>Take a timed mock every day or two. Review every wrong answer. Book your test when you pass several mocks in a row with a few marks to spare.</td></tr>
+  </tbody>
+</table>
+
+<h2>What are the hardest topics?</h2>
+<p>Most people find history hardest, because it has the most dates, names and events. Numbers in the government chapter (ages, years and amounts) are also easy to mix up. "Choose TWO" questions catch people out because you need both answers right to get the mark.</p>
+
+<h2>How do I know when I am ready to book?</h2>
+<p>Book when you pass timed mock tests consistently, with a margin above the pass mark of 18. If you only just pass, a few unfamiliar questions on the day could push you under. Each attempt costs £50, so an extra week of practice is usually worth it.</p>
+
+<h2>Tips for the day of the test</h2>
+<ul>
+  <li>Bring the same original ID you used to book. A copy or screenshot is not accepted.</li>
+  <li>Arrive with time to spare so you are calm when you start.</li>
+  <li>Read every question twice and look for the words "TWO" and "NOT".</li>
+  <li>Answer the questions you know first, then go back to the ones you were unsure about.</li>
+  <li>You have 45 minutes for 24 questions, so there is no need to rush.</li>
+</ul>
+
+<h2>Common mistakes to avoid</h2>
+<ul>
+  <li>Only using practice questions and never reading the handbook. The test can ask about anything in it.</li>
+  <li>Learning answers by heart instead of the facts behind them. Questions in the real test will be worded differently.</li>
+  <li>Booking too early, before you pass mocks reliably.</li>
+</ul>
+
+${cta('Practise until you are ready')}
+${guideLinks()}`,
+  faqs: [
+    ['How long should I study for the Life in the UK test?', 'It depends on how much you already know, but plan for a few weeks of regular study rather than a few days. Book when you pass timed mocks consistently with a margin above 18.'],
+    ['Are practice tests enough to pass?', 'Practice tests show you what you know and where you are weak, but the test can ask about anything in the official handbook, so read the handbook as well.'],
+    ['What is the hardest part of the Life in the UK test?', 'Most people find history hardest because it has the most dates, names and events.'],
+  ],
+});
+
+const howWePage = () => page({
+  path: '/life-in-the-uk-test/how-we-write-questions',
+  title: 'How We Write Our Life in the UK Questions | Bytespire',
+  desc: 'Our Life in the UK practice questions are written in our own words, checked against two official or reputable public sources and independently reviewed.',
+  h1: 'How we write our questions',
+  crumbs: [HUB],
+  body: `<p class="lead">Every Bytespire practice question is written in our own words, and every answer is checked against at least two official or reputable public sources before it goes live. We do not use real test questions, and we fix any question a customer reports as wrong.</p>
+
+<h2>Our process</h2>
+<ol>
+  <li><strong>Written in our own words.</strong> Questions cover the topics the Life in the UK test covers, but the wording, options and explanations are our own.</li>
+  <li><strong>Two sources for every answer.</strong> Each correct answer is backed by at least two different sources, such as GOV.UK, Parliament, the courts, the Royal Family's website, national museums and heritage bodies, the BBC or Encyclopaedia Britannica. We do not use Wikipedia.</li>
+  <li><strong>Independent check.</strong> A separate reviewer answers each question without seeing our answer. Any question where the two disagree is rewritten or dropped.</li>
+  <li><strong>Automatic quote check.</strong> We store a short quote from each source and confirm it still appears on the live page before the question is published.</li>
+  <li><strong>Kept current.</strong> We leave out topics the current test no longer covers, and we check our bank whenever official guidance changes.</li>
+</ol>
+
+<h2>Spot a mistake?</h2>
+<p>Every question has a "Report this question" link. We read every report. If two different customers report the same question, it is hidden automatically until we have checked and fixed it.</p>
+
+<h2>What we do not do</h2>
+<ul>
+  <li>We do not claim to have official or real exam questions. Nobody legitimately does.</li>
+  <li>We do not guarantee that you will pass.</li>
+  <li>We do not give immigration advice. For questions about whether you need the test, see ${GOVUK}.</li>
+</ul>
+${guideLinks()}`,
+});
+
+const aboutPage = () => page({
+  path: '/about',
+  title: 'About Bytespire | Who We Are',
+  desc: 'Bytespire Ltd is a UK company that makes online assessments and practice tests, including Life in the UK test practice. Company details and contact.',
+  h1: 'About Bytespire',
+  crumbs: [],
+  isGuide: false,
+  body: `<p class="lead">Bytespire makes online assessments and practice tests that are simple, honest and priced once, with no subscriptions. Our products are the <a href="/life-in-the-uk-test">Life in the UK test practice</a> and the <a href="/fitness-age">Fitness Age Report</a>.</p>
+<h2>Who runs Bytespire</h2>
+<p>Bytespire is a trading name of Bytespire Ltd, a company registered in England and Wales (company number 17453521). Our registered office is Office 21156, 182–184 High Street North, London E6 2JA, United Kingdom. Our VAT number is GB 532 2910 17.</p>
+<h2>How we work</h2>
+<ul>
+  <li>One-off prices shown up front, including VAT. Nothing renews.</li>
+  <li>Free results first, so you know what you are buying.</li>
+  <li>We collect only the data a product needs and never sell personal data. See our <a href="/privacy">privacy policy</a>.</li>
+  <li>For Life in the UK practice, we write our own questions and check every answer against official public sources. <a href="/life-in-the-uk-test/how-we-write-questions">Read how</a>.</li>
+</ul>
+<h2>Independence</h2>
+<p>Bytespire is not affiliated with or endorsed by the Home Office, the UK Government or any test provider.</p>
+<h2>Contact us</h2>
+<p>Email <a href="mailto:info@bytespire.store">info@bytespire.store</a>. We reply within two working days.</p>`,
+});
+
+// ---------- write ----------
+const out = [
+  ['life-in-the-uk-test/format-and-pass-mark.html', formatPage()],
+  ['life-in-the-uk-test/how-to-pass.html', howToPage()],
+  ['life-in-the-uk-test/how-we-write-questions.html', howWePage()],
+  ['about.html', aboutPage()],
+  ...CHAPTER_PAGES.map((c) => [`life-in-the-uk-test/${c.slug}.html`, chapterPage(c)]),
+];
+for (const [file, html] of out) {
+  mkdirSync(dirname(join(pub, file)), { recursive: true });
+  writeFileSync(join(pub, file), html);
+}
+
+// sitemap.xml and llms.txt: every public, indexable page.
+const PUBLIC = [
+  ['/', 'Bytespire home: online assessments and practice tests with one-off prices.'],
+  ['/life-in-the-uk-test', `Life in the UK test practice: free 24-question mock, then full access from ${SOLO} once.`],
+  ['/life-in-the-uk-test/free-practice-test', 'Free full-length Life in the UK practice test with a 45-minute timer.'],
+  ['/life-in-the-uk-test/format-and-pass-mark', 'Life in the UK test format: 24 questions, 45 minutes, pass mark 18, £50 fee.'],
+  ['/life-in-the-uk-test/how-to-pass', 'How to pass the Life in the UK test: 4-week study plan and test-day tips.'],
+  ...CHAPTER_PAGES.map((c) => [`/life-in-the-uk-test/${c.slug}`, `${c.name}: what this Life in the UK chapter covers, with a free quiz.`]),
+  ['/life-in-the-uk-test/how-we-write-questions', 'How Bytespire writes and checks its Life in the UK practice questions.'],
+  ['/fitness-age', 'Free fitness age test with an optional detailed report.'],
+  ['/about', 'About Bytespire Ltd, a UK company, with contact details.'],
+  ['/terms', 'Terms and conditions.'],
+  ['/privacy', 'Privacy policy.'],
+  ['/refunds', 'Refund policy.'],
+];
+writeFileSync(join(pub, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${PUBLIC.map(([p]) => `  <url><loc>${SITE}${p}</loc><lastmod>${UPDATED}</lastmod></url>`).join('\n')}
+</urlset>
+`);
+writeFileSync(join(pub, 'llms.txt'), `# Bytespire
+
+> Bytespire Ltd (UK company 17453521) makes online assessments and practice tests with one-off prices and no subscriptions. Its main product is Life in the UK test practice: a free 24-question timed mock, then full access for ${SOLO} once (${LIUK_PLANS.solo.mocks} timed mocks, unlimited topic practice, explanations, 12 months), ${DUO} for two people, and extra mocks at ${TOPUP} for 10. Bytespire is independent and not affiliated with the Home Office.
+
+## Life in the UK test
+${PUBLIC.filter(([p]) => p.startsWith('/life-in-the-uk-test')).map(([p, d]) => `- [${p}](${SITE}${p}): ${d}`).join('\n')}
+
+## Other
+${PUBLIC.filter(([p]) => !p.startsWith('/life-in-the-uk-test')).map(([p, d]) => `- [${p}](${SITE}${p}): ${d}`).join('\n')}
+`);
+console.log(`Built ${out.length} pages, sitemap.xml (${PUBLIC.length} URLs) and llms.txt.`);
