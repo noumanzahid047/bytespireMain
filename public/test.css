@@ -64,3 +64,15 @@ button.btn:disabled{opacity:.6;cursor:progress}
 .state{text-align:center;padding:60px 0}
 @media(max-width:640px){.result{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.bd .row{grid-template-columns:minmax(0,1fr) auto}.bd .row .muted{grid-column:1/-1}.weeks{grid-template-columns:minmax(0,1fr)}}
 @media print{header.top,footer,.no-print{display:none}.band{padding:0}}
+/* pop-up checkout */
+.pay{width:min(560px,calc(100vw - 32px));max-height:calc(100dvh - 32px);padding:0;border:1px solid var(--line);border-radius:16px;background:#fff;color:#101418;box-shadow:0 30px 80px -20px rgba(16,20,24,.5);overflow:hidden}
+.pay::backdrop{background:rgba(16,20,24,.6)}
+.pay[open]{display:flex;flex-direction:column}
+.pay-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px 14px 20px;border-bottom:1px solid #dfe3e8}
+.pay-head strong{display:block;font-size:16px}
+.pay-head .muted{font-size:13px;color:#4a5562}
+.pay-close{font:inherit;font-size:28px;line-height:1;width:44px;height:44px;border:0;border-radius:10px;background:transparent;color:#101418;cursor:pointer;flex:none}
+.pay-close:hover{background:#f3f5f7}
+.pay-body{overflow:auto;padding:8px 4px 16px;min-height:320px}
+.pay-loading{text-align:center;padding:40px 16px;margin:0 auto}
+@media(max-width:560px){.pay{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0;border:0}}

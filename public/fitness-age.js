@@ -141,21 +141,52 @@
     }
   });
 
+  // Pop-up checkout: Stripe's embedded checkout inside a dialog on this page.
+  // Falls back to the full Stripe page if the pop-up isn't available.
+  const dialog = $('pay');
+  let embedded = null;
+  const loadStripeJs = () => new Promise((ok, no) => {
+    if (window.Stripe) return ok();
+    const sc = document.createElement('script');
+    sc.src = 'https://js.stripe.com/v3/';
+    sc.onload = ok; sc.onerror = () => no(new Error('Could not load Stripe.'));
+    document.head.append(sc);
+  });
+  function closePay() {
+    if (embedded) { try { embedded.destroy(); } catch {} embedded = null; }
+    if (dialog.open) dialog.close();
+    $('pay-loading').hidden = false;
+  }
+  $('pay-close').addEventListener('click', closePay);
+  dialog.addEventListener('cancel', (e) => { e.preventDefault(); closePay(); });
+  dialog.addEventListener('click', (e) => { if (e.target === dialog) closePay(); });
+
   $('buy').addEventListener('click', async () => {
     const saved = store.get();
     if (!saved?.token) return err('Your answers have expired. Please start again.');
     const btn = $('buy');
     btn.disabled = true; btn.textContent = 'Opening secure checkout…';
     try {
+      const canEmbed = typeof dialog.showModal === 'function';
       const res = await fetch('/api/checkout', {
         method: 'POST', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ token: saved.token }),
+        body: JSON.stringify({ token: saved.token, embedded: canEmbed }),
       });
       const data = await res.json();
-      if (!res.ok || !data.url) throw new Error(data.error || 'Could not start checkout.');
-      window.location.href = data.url;
+      if (!res.ok) throw new Error(data.error || 'Could not start checkout.');
+      if (data.url) { window.location.href = data.url; return; }
+      dialog.showModal();
+      await loadStripeJs();
+      const stripe = window.Stripe(data.publishableKey);
+      const create = stripe.createEmbeddedCheckoutPage || stripe.initEmbeddedCheckout;
+      embedded = await create.call(stripe, { fetchClientSecret: async () => data.clientSecret });
+      $('pay-loading').hidden = true;
+      embedded.mount('#pay-mount');
+      err();
     } catch (ex) {
-      err(ex.message);
+      closePay();
+      err(ex.message || 'Could not start checkout.');
+    } finally {
       btn.disabled = false; btn.textContent = 'Get my full report – £3.99';
     }
   });

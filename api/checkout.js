@@ -11,16 +11,24 @@ const CONSENT =
 export default {
   async fetch(request) {
     if (request.method !== 'POST') return json({ error: 'Method not allowed' }, 405);
-    let token;
+    let token, embedded;
     try {
-      token = (await readJson(request)).token;
+      ({ token, embedded } = await readJson(request));
       normaliseAnswers(open(token)); // proves the token is ours and the answers are valid
     } catch {
       return json({ error: 'Your answers could not be read. Please retake the test.' }, 400);
     }
     const origin = originOf(request);
+    const publishableKey = process.env.STRIPE_PUBLISHABLE_KEY;
+    // Pop-up (embedded) checkout when the browser asks for it and a publishable key is configured;
+    // otherwise fall back to Stripe's full hosted page.
+    const useEmbedded = Boolean(embedded && publishableKey);
+    const returnUrl = `${origin}/fitness-age-report?session_id={CHECKOUT_SESSION_ID}`;
     try {
       const session = await stripe().checkout.sessions.create({
+        ...(useEmbedded
+          ? { ui_mode: 'embedded_page', return_url: returnUrl }
+          : { success_url: returnUrl, cancel_url: `${origin}/fitness-age?cancelled=1` }),
         mode: 'payment',
         locale: 'en-GB',
         submit_type: 'pay',
@@ -42,9 +50,8 @@ export default {
           description: PRODUCT.name,
           metadata: { product: PRODUCT.id, answers: token },
         },
-        success_url: `${origin}/fitness-age-report?session_id={CHECKOUT_SESSION_ID}`,
-        cancel_url: `${origin}/fitness-age?cancelled=1`,
       });
+      if (useEmbedded) return json({ clientSecret: session.client_secret, publishableKey });
       return json({ url: session.url });
     } catch (e) {
       console.error('[checkout]', e?.message);

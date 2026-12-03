@@ -179,6 +179,14 @@
   </form>
 </div></main>
 
+<dialog id="pay" class="pay" aria-labelledby="pay-title">
+  <div class="pay-head">
+    <div><strong id="pay-title">Fitness Age Report</strong><span class="muted">£3.99 one-off · secure payment by Stripe</span></div>
+    <button type="button" class="pay-close" id="pay-close" aria-label="Close payment">&times;</button>
+  </div>
+  <div class="pay-body"><p class="pay-loading muted" id="pay-loading">Loading secure checkout…</p><div id="pay-mount"></div></div>
+</dialog>
+
 <footer class="band"><div class="wrap">
   <div class="cols">
     <div>
