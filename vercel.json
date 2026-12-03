@@ -4,6 +4,9 @@
   "buildCommand": "npm run build",
   "outputDirectory": "public",
   "cleanUrls": true,
+  "regions": [
+    "lhr1"
+  ],
   "crons": [
     {
       "path": "/api/cron/purge",
