@@ -25,4 +25,21 @@ export function cleanMp3(buf) {
   }
   return Buffer.concat(out);
 }
-export const joinMp3 = (parts) => cleanMp3(Buffer.concat(parts));
+const frameLen = (b) => Math.floor((144000 * RATES[b[2] >> 4]) / SR[(b[2] >> 2) & 3]);
+// A frame with an all-zero body decodes as silence (no CRC, no padding, same format as the clips).
+function silence(like, sec) {
+  const head = Buffer.from(like.subarray(0, 4)); head[1] |= 1; head[2] &= ~2;
+  const len = Math.floor((144000 * RATES[head[2] >> 4]) / SR[(head[2] >> 2) & 3]);
+  const frame = Buffer.alloc(len); head.copy(frame);
+  return Buffer.concat(Array(Math.round((sec * SR[(head[2] >> 2) & 3]) / 1152)).fill(frame));
+}
+// Clips joined with `gap` seconds of real silence between them. Pauses are added here rather
+// than with ElevenLabs <break> tags, which sometimes render a short burst of noise.
+export function joinMp3(parts, gap = 0) {
+  // Each clip ends with encoder padding that players normally trim using the Info header we
+  // drop; left in, it can sound like a click or burst. The last 4 frames (0.1s) are silence, so cut them.
+  const clean = parts.map((p) => { const c = cleanMp3(p), n = frameLen(c); return c.subarray(0, Math.max(n, c.length - 4 * n)); });
+  if (!gap) return Buffer.concat(clean);
+  const pause = silence(clean[0], gap);
+  return Buffer.concat(clean.flatMap((c, i) => (i ? [pause, c] : [c])));
+}

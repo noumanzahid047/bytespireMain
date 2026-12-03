@@ -41,12 +41,12 @@ for (const [i, t] of tasks.entries()) {
   for (const [li, [who, text]] of t.lines.entries()) {
     const r = await api(`/v1/text-to-speech/${cast[who].voice_id}?output_format=mp3_44100_128`, {
       method: 'POST',
-      body: JSON.stringify({ text: `${text} <break time="0.6s" />`, model_id: MODEL, previous_text: t.lines[li - 1]?.[1], next_text: t.lines[li + 1]?.[1] }),
+      body: JSON.stringify({ text, model_id: MODEL, previous_text: t.lines[li - 1]?.[1], next_text: t.lines[li + 1]?.[1] }),
     });
     if (!r.ok) { console.error(`${t.id} line ${li + 1}: ${r.status} ${await r.text()}`); process.exit(1); }
     parts.push(Buffer.from(await r.arrayBuffer()));
   }
-  writeFileSync(file, joinMp3(parts));
+  writeFileSync(file, joinMp3(parts, 0.7));
   log[t.id] = Object.fromEntries(Object.entries(cast).map(([k, v]) => [k, v.name]));
   console.log(`wrote ${t.id} (${t.lines.length} lines, ${Object.values(cast).map((v) => v.name).join(' + ')})`);
   n++;
