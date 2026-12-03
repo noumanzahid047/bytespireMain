@@ -1,0 +1,15 @@
+{
+  "name": "Life in UK Ready",
+  "short_name": "UK Ready",
+  "description": "Life in the UK test practice: timed mock tests, topic questions and English practice.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    { "src": "/liuk/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/liuk/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/liuk/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

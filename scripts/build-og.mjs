@@ -10,7 +10,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { TOPICS } from './liuk-topics.mjs';
 import { ENGLISH_PAGES, ENGLISH_HUB } from './liuk-english.mjs';
-import { isLiukPath, publicUrl, LIUK, LIUK_NAME } from './liuk-domain.mjs';
+import { isLiukPath, publicUrl, LIUK, LIUK_NAME, LIUK_MARK } from './liuk-domain.mjs';
 
 const SITE = 'https://bytespire.store';
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
@@ -67,7 +67,14 @@ const ART = {
   </div>`,
 };
 
-const html = (im) => `<!DOCTYPE html><html><head><meta charset="utf-8">
+const LIUK_LOGO = `<svg viewBox="0 0 32 32">${LIUK_MARK}</svg>`;
+const html = (im) => isLiukPath(im.path) ? baseHtml(im)
+  .replace(LOGO, LIUK_LOGO)
+  .replace('rgba(255,216,74,.16),rgba(255,216,74,0)', 'rgba(59,108,245,.22),rgba(59,108,245,0)')
+  .replace('.eyebrow{margin-top:auto;align-self:flex-start;background:#ffd84a;color:#101418', '.eyebrow{margin-top:auto;align-self:flex-start;background:#3b6cf5;color:#fff')
+  .replace('.bar b{display:block;height:100%;background:#ffd84a', '.bar b{display:block;height:100%;background:#6b9bff')
+  .replace('fill="#ffd84a"/></svg>', 'fill="#6b9bff"/></svg>') : baseHtml(im);
+const baseHtml = (im) => `<!DOCTYPE html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=block" rel="stylesheet">
 <style>
 *{box-sizing:border-box}html,body{margin:0;width:1200px;height:630px;overflow:hidden}
@@ -112,6 +119,13 @@ for (const im of IMAGES) {
   writeFileSync(src, html(im));
   execFileSync(CHROME, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=1',
     '--window-size=1200,630', '--virtual-time-budget=4000', `--screenshot=${join(pub, 'og', `${ogName(im.path)}.png`)}`, `file://${src}`], { stdio: 'ignore' });
+}
+// Life in UK Ready app icons (full-bleed square: iOS and Android round the corners themselves).
+for (const size of [180, 192, 512]) {
+  const src = join(tmp, `icon-${size}.html`);
+  writeFileSync(src, `<html><body style="margin:0"><svg width="${size}" height="${size}" viewBox="0 0 32 32">${LIUK_MARK.replace('rx="8"', 'rx="0"')}</svg></body></html>`);
+  execFileSync(CHROME, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=1', `--window-size=${size},${size}`,
+    `--screenshot=${join(pub, 'liuk', size === 180 ? 'apple-touch-icon.png' : `icon-${size}.png`)}`, `file://${src}`], { stdio: 'ignore' });
 }
 rmSync(tmp, { recursive: true, force: true });
 

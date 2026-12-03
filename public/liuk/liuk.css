@@ -116,3 +116,16 @@ nav[aria-label=Breadcrumb] a{padding:0;text-decoration:underline;text-underline-
 .lt-bar{flex:1 1 160px;height:8px;border-radius:4px;background:var(--line);overflow:hidden}.lt-bar i{display:block;height:100%;width:0;background:var(--ink);transition:width .25s linear}
 .lt-plays{flex-basis:100%}
 .lt-qs input:disabled+span{opacity:.6}
+/* Life in UK Ready brand accent (blue). Yellow stays as the score highlight. */
+:root{--a:light-dark(#1d4ed8,#6b9bff);--aink:light-dark(#fff,#0b1016);--at:light-dark(#eef3ff,#13203d)}
+.btn.pri,button.btn.pri{background:var(--a);border-color:var(--a);color:var(--aink)}
+a.btn:not(.pri),button.btn:not(.pri){border-color:var(--a);color:var(--a)}
+.eyebrow{color:var(--a)}
+.ticks li::before{color:var(--a)}
+main p a:not(.btn),main li a:not(.btn),main td a{color:var(--a)}
+.band.soft{background:var(--at)}
+.report{border-top:4px solid var(--a)}
+.meter>span,.chaps .meter span,.lt-bar i,.chart i{background:var(--a)}
+.lq-dots button[aria-current=step]{border-color:var(--a)}
+input[type=radio],input[type=checkbox]{accent-color:var(--a)}
+.field input[type=email]:focus,.btn:focus-visible,select.btn:focus-visible{outline-color:var(--a)}

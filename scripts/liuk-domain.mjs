@@ -11,12 +11,19 @@ export const isLiukPath = (path) => path === P || path.startsWith(`${P}/`) || pa
 /** Public URL for a site path written in Bytespire form. */
 export const publicUrl = (path) => (isLiukPath(path) ? `${LIUK}/${path.slice(P.length).replace(/^\//, '')}` : `${BYTESPIRE}${path === '/' ? '/' : path}`);
 
+// Brand mark: a yellow tick on a blue rounded square ("ready / passed").
+export const LIUK_MARK = '<rect width="32" height="32" rx="8" fill="#1d4ed8"/><path d="M9 16.5l4.6 4.6L23.5 11" fill="none" stroke="#ffd84a" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>';
+const OLD_MARK = '<rect width="32" height="32" rx="8" fill="#101418"/><path d="M9 22h4V14H9zm5 0h4V9h-4zm5 0h4v-5h-4z" fill="#ffd84a"/>';
+const HEAD_ICONS = '<link rel="icon" href="/liuk/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/liuk/apple-touch-icon.png"><link rel="manifest" href="/liuk/site.webmanifest"><meta name="theme-color" content="#1d4ed8">';
+
 /** A Life in the UK page: short links, new domain, Life in UK Ready branding. Idempotent. */
 export function liukify(html) {
   return html
     .replaceAll(`${BYTESPIRE}${P}/`, `${LIUK}/`).replaceAll(`${BYTESPIRE}${P}`, `${LIUK}/`)
     .replaceAll(`${BYTESPIRE}/og/`, `${LIUK}/og/`)
     .replaceAll(`"${P}/`, '"/').replaceAll(`"${P}#`, '"/#').replaceAll(`"${P}?`, '"/?').replaceAll(`"${P}"`, '"/"')
+    .replace(/<link rel="icon" href="\/(?:liuk\/)?favicon\.svg" type="image\/svg\+xml">(?!<link rel="apple)/g, HEAD_ICONS)
+    .replaceAll(OLD_MARK, LIUK_MARK)
     .replace(/aria-label="Bytespire home"/g, `aria-label="${LIUK_NAME} home"`)
     .replace(/(<a class="brand" href="\/"[^>]*>(?:<svg[\s\S]*?<\/svg>)?)Bytespire<\/a>/g, `$1${LIUK_NAME}</a>`)
     .replace(/(<title>[^<]*?)\s[|–]\sBytespire<\/title>/, `$1 | ${LIUK_NAME}</title>`)
