@@ -1,0 +1,6 @@
+# Never upload these to Vercel, even from a manual CLI deploy.
+content/liuk/reference/
+content/liuk/review/
+*.pdf
+docs/
+.env*
