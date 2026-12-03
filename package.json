@@ -6,7 +6,7 @@
     "dev": "node --env-file-if-exists=.env.local scripts/dev-server.mjs",
     "test": "node --test",
     "check:liuk": "node scripts/check-liuk.mjs",
-    "build:pages": "node scripts/build-pages.mjs",
+    "build:pages": "node scripts/build-pages.mjs && node scripts/build-og.mjs",
     "check:pages": "node scripts/check-pages.mjs",
     "build": "npm run check:liuk && npm run check:pages && node scripts/indexnow.mjs"
   },
