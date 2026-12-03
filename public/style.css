@@ -99,6 +99,7 @@ details p{margin:10px 0 0}
 footer{border-top:1px solid var(--line);font-size:14px;color:var(--slate)}
 footer .cols{display:grid;grid-template-columns:minmax(0,2fr) repeat(2,minmax(0,1fr));gap:24px}
 footer a{display:block;padding:4px 0}
+footer p a{display:inline;padding:0}
 footer .legal{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:13px}
 
 @media(max-width:900px){.prods,.promise .grid{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
