@@ -39,6 +39,14 @@
     $('r-verdict').textContent = res.pass ? 'Pass' : 'Not a pass yet';
     $('r-meta').textContent = `Pass mark 18/24.${res.seconds != null ? ` Time taken ${Q.fmt(res.seconds)}.` : ''}${res.timeUp ? ' Time ran out.' : ''}`;
     $('r-chaps').innerHTML = Q.chaptersHtml(res.byChapter);
+    const short = 18 - res.right;
+    $('up-h').textContent = res.pass
+      ? 'You passed this one. Make sure it wasn’t luck'
+      : `You needed ${short} more correct answer${short === 1 ? '' : 's'} to pass`;
+    $('up-p').textContent = (res.pass
+      ? 'One pass can be luck. Try 10 more timed mocks with new questions, '
+      : 'See which answers you got wrong and why, then try 10 more timed mocks with new questions, ')
+      + 'practise your weakest chapters without limits and get a weak-topics study sheet. 12 months of access, no subscription.';
     $('r-topics').textContent = res.topicsToReview?.length ? `Topics to review: ${res.topicsToReview.join(', ')}.` : 'You got every question right.';
     const text = `I scored ${res.right}/${res.total} on a Life in the UK practice test`;
     $('share-text').textContent = `“${text}”`;

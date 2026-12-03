@@ -30,11 +30,24 @@
     $('s-seen').textContent = `${me.seenCount}`;
     $('s-seen-l').textContent = `Questions seen in mocks, out of ${me.bankSize}`;
     $('chart').innerHTML = chart(me.history);
-    $('chaps').innerHTML = Q.chaptersHtml(me.chapters.filter((c) => c.total).map((c) => ({ name: c.name + (me.weak.includes(c.chapter) ? ' (weak topic)' : ''), right: c.right, total: c.total })))
-      || '<p class="small muted">Take a mock or practise a topic to see your chapter scores.</p>';
+    const scored = me.chapters.filter((c) => c.total);
+    $('chaps').innerHTML = scored.length
+      ? Q.chaptersHtml(scored.map((c) => ({ name: c.name + (me.weak.includes(c.chapter) ? ' (weak topic)' : ''), right: c.right, total: c.total })))
+      : '<p class="small muted">Take a mock or practise a topic to see your chapter scores.</p>';
     $('topic').innerHTML = `<option value="weak">My weak topics${me.weak[0] ? ` (${CH[me.weak[0]]})` : ''}</option>` + Object.entries(CH).map(([k, v]) => `<option value="${k}">${v}</option>`).join('');
     $('mist-l').textContent = me.mistakesCount ? `${me.mistakesCount} question${me.mistakesCount === 1 ? '' : 's'} you got wrong last time you saw ${me.mistakesCount === 1 ? 'it' : 'them'}.` : 'No mistakes to review yet.';
     $('go-mist').disabled = !me.mistakesCount;
+    const left = Math.max(0, me.mocksAllowed - me.mocksUsed);
+    $('mocks-left').textContent = left ? `${left} of ${me.mocksAllowed} mock tests left.` : `You have used all ${me.mocksAllowed} of your mock tests.`;
+    $('go-mock').hidden = !left;
+    // Offer more mocks once they are running low, and always when none are left.
+    $('topup').hidden = left > 2;
+    $('topup-btn').textContent = `Add ${me.topup.mocks} more mock tests – £${(me.topup.amount / 100).toFixed(2)}`;
+    $('partner').hidden = !me.partner;
+    if (me.partner) {
+      $('partner-f').hidden = Boolean(me.partner.email);
+      if (me.partner.email) $('partner-l').textContent = `You have shared your order with ${me.partner.email}. They sign in with their own email.`;
+    }
     show('dash');
     $('dash-h').focus();
   }
@@ -60,7 +73,7 @@
           } catch (e) { fail(e); }
         },
       });
-    } catch (e) { fail(e); }
+    } catch (e) { if (e.code === 'nomocks') { keep.set(null); await dashboard().catch(fail); flash(e.message); } else fail(e); }
   }
 
   function results(r, mode, seconds, timeUp) {
@@ -85,9 +98,36 @@
     catch (ex) { $('sheet-msg').textContent = ex.message; }
     finally { e.target.disabled = false; }
   });
+  $('partner').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const btn = e.target.querySelector('button[type=submit]');
+    $('partner-err').textContent = '';
+    btn.disabled = true;
+    try {
+      const r = await S.api('partner', { method: 'POST', body: { email: $('partner-email').value } });
+      flash(`Done. We have emailed ${r.email} their sign-in link.`);
+      await dashboard();
+    } catch (ex) { $('partner-err').textContent = ex.message; }
+    finally { btn.disabled = false; }
+  });
+  function flash(msg) { $('flash').textContent = msg; $('flash').hidden = !msg; }
+
   $('signout').addEventListener('click', async () => { await S.signOut(); location.href = '/life-in-the-uk-test'; });
 
   // After a refresh mid-test, carry on with the same questions and timer.
+  // Back from buying extra mocks: confirm the payment, then show the new total.
+  async function afterTopup(id) {
+    history.replaceState(null, '', '/liuk/app');
+    for (let i = 0; i < 6; i++) {
+      const r = await fetch(`/api/liuk?a=session-status&session_id=${encodeURIComponent(id)}`).then((x) => x.json()).catch(() => ({}));
+      if (r.paid) { flash('Thank you. Your extra mock tests have been added.'); return; }
+      await new Promise((ok) => setTimeout(ok, 1500));
+    }
+    flash('Your payment is still being confirmed. Refresh in a minute to see your extra mock tests.');
+  }
+
+  const topupId = new URLSearchParams(location.search).get('topup');
   const current = keep.get();
-  if (current) startRun(current.mode, null, '', current.data); else dashboard().catch(fail);
+  if (topupId) afterTopup(topupId).then(dashboard).catch(fail);
+  else if (current) startRun(current.mode, null, '', current.data); else dashboard().catch(fail);
 })();

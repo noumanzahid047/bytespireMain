@@ -1,11 +1,17 @@
-// £6.99 pop-up checkout (Stripe embedded checkout inside a dialog), with a fallback to
-// Stripe's full page. Any element with data-liuk-buy opens it.
+// Pop-up checkout (Stripe embedded checkout inside a dialog), with a fallback to Stripe's
+// full page. Any element with data-liuk-buy opens it; data-plan picks solo (default), duo
+// or mocks10 (extra mocks, signed-in customers only).
+const LIUK_PLAN_TEXT = {
+  solo: ['Life in the UK test practice', '£6.99 one-off · 12 months access · secure payment by Stripe'],
+  duo: ['Life in the UK test practice for 2 people', '£9.99 one-off · two accounts · 12 months access · secure payment by Stripe'],
+  mocks10: ['10 extra mock tests', '£2.99 one-off · added to your account · secure payment by Stripe'],
+};
 (() => {
   let dialog, embedded = null;
   const ensureDialog = () => {
     if (dialog) return dialog;
     document.body.insertAdjacentHTML('beforeend', `<dialog id="liuk-pay" class="pay" aria-labelledby="liuk-pay-title">
-      <div class="pay-head"><div><strong id="liuk-pay-title">Life in the UK test practice</strong><span class="muted">£6.99 one-off · 12 months access · secure payment by Stripe</span></div>
+      <div class="pay-head"><div><strong id="liuk-pay-title"></strong><span class="muted" id="liuk-pay-sub"></span></div>
       <button type="button" class="pay-close" aria-label="Close payment">&times;</button></div>
       <div class="pay-body"><p class="pay-loading muted">Loading secure checkout…</p><div id="liuk-pay-mount"></div></div></dialog>`);
     dialog = document.getElementById('liuk-pay');
@@ -27,8 +33,11 @@
     btn.disabled = true; btn.textContent = 'Opening secure checkout…';
     try {
       const d = ensureDialog();
+      const plan = LIUK_PLAN_TEXT[btn.dataset.plan] ? btn.dataset.plan : 'solo';
+      [d.querySelector('#liuk-pay-title').textContent, d.querySelector('#liuk-pay-sub').textContent] = LIUK_PLAN_TEXT[plan];
       const canEmbed = typeof d.showModal === 'function';
-      const res = await fetch('/api/liuk?a=checkout', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ embedded: canEmbed }) });
+      const auth = plan === 'mocks10' && window.LiukSession ? await window.LiukSession.authHeaders() : {};
+      const res = await fetch('/api/liuk?a=checkout', { method: 'POST', headers: { 'content-type': 'application/json', ...auth }, body: JSON.stringify({ embedded: canEmbed, plan }) });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || 'Could not start checkout.');
       if (data.url) { location.href = data.url; return; }

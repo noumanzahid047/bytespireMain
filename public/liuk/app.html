@@ -25,6 +25,7 @@
     <p class="eyebrow">Life in the UK test practice</p>
     <h1 id="dash-h" tabindex="-1">Your practice</h1>
     <p class="muted small" id="who"></p>
+    <p class="ok-msg" id="flash" role="status" hidden></p>
     <div class="dash">
       <div class="stat"><b id="s-ready">–</b><span>Readiness: share of your last 3 mocks you passed</span></div>
       <div class="stat"><b id="s-mocks">0</b><span>Mock tests taken</span></div>
@@ -35,7 +36,8 @@
       <div id="chart"></div>
     </div>
     <div class="modes">
-      <div class="card y"><h2 style="font-size:20px">Start a mock test</h2><p class="small">24 questions, 45-minute timer, pass mark 18. New questions first until you have seen them all.</p><button type="button" class="btn pri" id="go-mock">Start mock</button></div>
+      <div class="card y"><h2 style="font-size:20px">Start a mock test</h2><p class="small">24 questions, 45-minute timer, pass mark 18. New questions first until you have seen them all.</p><p class="small"><strong id="mocks-left"></strong></p><button type="button" class="btn pri" id="go-mock">Start mock</button>
+        <div id="topup" hidden><button type="button" class="btn" data-liuk-buy data-plan="mocks10" id="topup-btn">Add 10 more mock tests – £2.99</button><p class="err buy-err" role="alert"></p></div></div>
       <div class="card"><h2 style="font-size:20px">Practise a topic</h2><label class="small" for="topic">Chapter</label><select id="topic" class="btn"></select><button type="button" class="btn" id="go-topic">Practise</button></div>
       <div class="card"><h2 style="font-size:20px">Review mistakes</h2><p class="small" id="mist-l">Questions you got wrong last time you saw them.</p><button type="button" class="btn" id="go-mist">Review mistakes</button></div>
     </div>
@@ -44,6 +46,12 @@
       <div id="chaps"></div>
       <div class="row"><button type="button" class="btn" id="sheet">Email me my weak-topics study sheet (PDF)</button><span id="sheet-msg" class="small muted" role="status"></span></div>
     </div>
+    <form class="card" id="partner" hidden novalidate>
+      <h2 style="font-size:20px">Add the second person on your order</h2>
+      <p class="small" id="partner-l">Your order includes a place for one more person. They get their own account, their own progress and 10 mock tests. Enter their email and we will send them a sign-in link. You can't change this later.</p>
+      <div id="partner-f" class="row"><label class="sr" for="partner-email">Their email address</label><input type="email" id="partner-email" autocomplete="off" placeholder="Their email address" required><button type="submit" class="btn pri">Send their access</button></div>
+      <p class="err" id="partner-err" role="alert"></p>
+    </form>
     <p class="note-line">Questions are written by Bytespire and checked against official public sources. Spot a mistake? Report it and we'll fix it.</p>
   </section>
 
@@ -61,5 +69,6 @@
 <footer class="band"><div class="wrap"><p class="disclaimer"><strong>Bytespire is an independent practice resource. Not affiliated with or endorsed by the Home Office or the UK Government.</strong> Book the official test at <a href="https://www.gov.uk/life-in-the-uk-test">gov.uk/life-in-the-uk-test</a>. We do not give immigration advice.</p><p class="legal">Bytespire Ltd, company number 17453521. <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a> · <a href="/refunds">Refunds</a> · <a href="mailto:info@bytespire.store">info@bytespire.store</a></p></div></footer>
 <script src="/liuk/session.js"></script>
 <script src="/liuk/quiz.js"></script>
+<script src="/liuk/buy.js"></script>
 <script src="/liuk/app.js"></script>
 </body></html>

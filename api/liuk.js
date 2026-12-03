@@ -3,11 +3,11 @@
 import { json, readJson, originOf, siteUrl } from '../lib/http.js';
 import { stripe } from '../lib/stripe.js';
 import {
-  PRODUCT_LIUK, MOCK, CHAPTERS, freeMock, paidMock, chapterQuiz, topicPractice, score, progress,
+  LIUK_PLANS, MOCK, CHAPTERS, freeMock, paidMock, chapterQuiz, topicPractice, score, progress,
   publicQ, answerQ, getQuestion, bankSize,
 } from '../lib/liuk.js';
-import { db, enc, authUser, customerForUser, activeEntitlement, findCustomerByEmail, magicLink } from '../lib/supa.js';
-import { grantAccess, AccessError } from '../lib/liuk-access.js';
+import { db, enc, authUser, customerForUser, activeEntitlements, findCustomerByEmail, magicLink } from '../lib/supa.js';
+import { grantAccess, addPartner, accessEntitlement, AccessError } from '../lib/liuk-access.js';
 import { sendAccessLink, sendStudySheet, sendReportNotice, sendResultAndPlan } from '../lib/liuk-email.js';
 import { buildStudySheet } from '../lib/liuk-pdf.js';
 
@@ -26,10 +26,17 @@ async function requireAccess(request) {
   const user = await authUser(request);
   if (!user) return { error: json({ error: 'Please sign in again.', code: 'signin' }, 401) };
   const customer = await customerForUser(user);
-  const ent = customer && await activeEntitlement(customer.id, PRODUCT_LIUK.id);
+  const ents = customer ? await activeEntitlements(customer.id) : [];
+  const ent = accessEntitlement(ents);
   if (!ent) return { error: json({ error: 'No active access found for this email.', code: 'noaccess' }, 403) };
-  return { user, customer, ent };
+  const since = ents.reduce((m, e) => (e.created_at < m ? e.created_at : m), ent.created_at);
+  return { user, customer, ent, ents, since, mocksAllowed: ents.reduce((n, e) => n + (e.mocks || 0), 0) };
 }
+
+/** Mocks taken since the customer's current access began. */
+const mocksUsed = (attempts, since) => attempts.filter((t) => t.mode === 'mock' && t.created_at >= since).length;
+const noMocksLeft = () => json({ error: 'You have used all your mock tests. Add 10 more from your dashboard.', code: 'nomocks' }, 402);
+const planInfo = ({ id, amount, mocks, seats }) => ({ id, amount, mocks, seats });
 
 const attemptsOf = (customerId, limit = 200) =>
   db(`liuk_attempts?customer_id=eq.${enc(customerId)}&order=created_at.desc&limit=${limit}&select=mode,question_ids,answers,score,total,created_at`);
@@ -47,7 +54,8 @@ const ACTIONS = {
   // ---------- public ----------
   'GET config': () => json({
     supabaseUrl: process.env.SUPABASE_URL, supabaseKey: process.env.SUPABASE_PUBLISHABLE_KEY,
-    stripeKey: process.env.STRIPE_PUBLISHABLE_KEY || null, price: PRODUCT_LIUK.amount, mock: MOCK,
+    stripeKey: process.env.STRIPE_PUBLISHABLE_KEY || null, mock: MOCK,
+    plans: Object.fromEntries(Object.entries(LIUK_PLANS).map(([k, v]) => [k, planInfo(v)])),
   }, 200, { 'cache-control': 'public, max-age=300' }),
 
   async 'GET free-mock'() {
@@ -76,24 +84,37 @@ const ACTIONS = {
     });
   },
 
+  // plan: solo | duo (anyone) or mocks10 (signed-in customers with access).
   async 'POST checkout'(req) {
-    const { embedded } = await readJson(req);
+    const { embedded, plan: planKey = 'solo' } = await readJson(req);
+    const plan = LIUK_PLANS[planKey];
+    if (!plan) return json({ error: 'Unknown option.' }, 400);
     const origin = originOf(req);
+    let returnUrl = `${origin}/liuk/welcome?session_id={CHECKOUT_SESSION_ID}`;
+    let cancelUrl = `${origin}/life-in-the-uk-test?cancelled=1`;
+    const metadata = { product: plan.id };
+    let customerEmail;
+    if (plan.topup) {
+      const a = await requireAccess(req); if (a.error) return a.error;
+      metadata.customer_id = a.customer.id;
+      customerEmail = a.customer.email;
+      returnUrl = `${origin}/liuk/app?topup={CHECKOUT_SESSION_ID}`;
+      cancelUrl = `${origin}/liuk/app`;
+    }
     const pk = process.env.STRIPE_PUBLISHABLE_KEY;
     const useEmbedded = Boolean(embedded && pk);
-    const returnUrl = `${origin}/liuk/welcome?session_id={CHECKOUT_SESSION_ID}`;
     const session = await stripe().checkout.sessions.create({
-      ...(useEmbedded ? { ui_mode: 'embedded_page', return_url: returnUrl }
-        : { success_url: returnUrl, cancel_url: `${origin}/life-in-the-uk-test?cancelled=1` }),
+      ...(useEmbedded ? { ui_mode: 'embedded_page', return_url: returnUrl } : { success_url: returnUrl, cancel_url: cancelUrl }),
       mode: 'payment', locale: 'en-GB', submit_type: 'pay',
+      ...(customerEmail ? { customer_email: customerEmail } : {}),
       line_items: [{ quantity: 1, price_data: {
-        currency: PRODUCT_LIUK.currency, unit_amount: PRODUCT_LIUK.amount, tax_behavior: 'inclusive',
-        product_data: { name: PRODUCT_LIUK.name, description: '12 months of access: 30+ timed mock tests, topic practice, explanations and a weak-topics study sheet. One-off payment, no subscription.' },
+        currency: 'gbp', unit_amount: plan.amount, tax_behavior: 'inclusive',
+        product_data: { name: plan.name, description: plan.desc },
       } }],
       consent_collection: { terms_of_service: 'required' },
       custom_text: { terms_of_service_acceptance: { message: CONSENT } },
-      metadata: { product: PRODUCT_LIUK.id },
-      payment_intent_data: { description: PRODUCT_LIUK.name, metadata: { product: PRODUCT_LIUK.id } },
+      metadata,
+      payment_intent_data: { description: plan.name, metadata },
     });
     return useEmbedded ? json({ clientSecret: session.client_secret, publishableKey: pk }) : json({ url: session.url });
   },
@@ -104,7 +125,8 @@ const ACTIONS = {
     if (!/^cs_[A-Za-z0-9_]{10,200}$/.test(id)) return json({ error: 'Invalid session.' }, 400);
     try {
       const origin = originOf(req);
-      const { session, email, expiresAt } = await grantAccess(id, { origin });
+      const { session, email, expiresAt, topup } = await grantAccess(id, { origin });
+      if (topup) return json({ paid: true, topup: true });
       let link = null;
       if (session.metadata?.instant !== '1' && Date.now() / 1000 - session.created < 3600) {
         link = await magicLink(email, `${origin}/auth/callback`);
@@ -123,7 +145,7 @@ const ACTIONS = {
     const clean = String(email || '').trim().toLowerCase();
     if (!EMAIL_RE.test(clean)) return json({ error: 'Please enter a valid email address.' }, 400);
     const c = await findCustomerByEmail(clean);
-    const ent = c && await activeEntitlement(c.id, PRODUCT_LIUK.id);
+    const ent = c && accessEntitlement(await activeEntitlements(c.id));
     if (ent) {
       const link = await magicLink(clean, `${originOf(req)}/auth/callback`);
       await sendAccessLink({ to: clean, link, expiresAt: ent.expires_at, purchase: false });
@@ -187,14 +209,26 @@ const ACTIONS = {
   // ---------- signed-in, paid ----------
   async 'GET me'(req) {
     const a = await requireAccess(req); if (a.error) return a.error;
-    const p = progress(await attemptsOf(a.customer.id));
-    const { seenInMocks, mistakes, ...rest } = p;
-    return json({ email: a.customer.email, expiresAt: a.ent.expires_at, bankSize: bankSize(), mistakesCount: mistakes.length, seenCount: seenInMocks.length, ...rest });
+    const attempts = await attemptsOf(a.customer.id);
+    const { seenInMocks, mistakes, ...rest } = progress(attempts);
+    // 2-person order: who has the second place (if anyone yet).
+    const duo = a.ents.find((e) => e.product === LIUK_PLANS.duo.id && e.seats > 1);
+    let partner;
+    if (duo) {
+      const [row] = await db(`entitlements?granted_by=eq.${enc(duo.id)}&select=customers(email)`);
+      partner = { email: row?.customers?.email || null };
+    }
+    return json({
+      email: a.customer.email, expiresAt: a.ent.expires_at, bankSize: bankSize(), mistakesCount: mistakes.length, seenCount: seenInMocks.length,
+      mocksAllowed: a.mocksAllowed, mocksUsed: mocksUsed(attempts, a.since), topup: planInfo(LIUK_PLANS.mocks10), partner, ...rest,
+    });
   },
 
   async 'GET mock'(req) {
     const a = await requireAccess(req); if (a.error) return a.error;
-    const p = progress(await attemptsOf(a.customer.id));
+    const attempts = await attemptsOf(a.customer.id);
+    if (mocksUsed(attempts, a.since) >= a.mocksAllowed) return noMocksLeft();
+    const p = progress(attempts);
     return json({ questions: paidMock(p.seenInMocks, await hiddenIds()).map(publicQ), minutes: MOCK.minutes, pass: MOCK.pass });
   },
 
@@ -220,6 +254,7 @@ const ACTIONS = {
     const valid = [...new Set(ids.map(String))].filter((id) => getQuestion(id));
     const given = cleanAnswers(valid, answers);
     const r = score(valid, given);
+    if (mode === 'mock' && mocksUsed(await attemptsOf(a.customer.id), a.since) >= a.mocksAllowed) return noMocksLeft();
     await db('liuk_attempts', {
       method: 'POST', headers: { prefer: 'return=minimal' },
       body: { customer_id: a.customer.id, mode, question_ids: valid, answers: given, score: r.right, total: r.total, duration_seconds: Number.isFinite(seconds) ? Math.round(seconds) : null },
@@ -229,6 +264,21 @@ const ACTIONS = {
       byChapter: r.byChapter,
       items: r.items.map((i) => ({ ...answerQ(i.q), given: i.given, right: i.right })),
     });
+  },
+
+  async 'POST partner'(req) {
+    const a = await requireAccess(req); if (a.error) return a.error;
+    const { email } = await readJson(req);
+    const clean = String(email || '').trim().toLowerCase();
+    if (!EMAIL_RE.test(clean)) return json({ error: 'Please enter a valid email address.' }, 400);
+    const duo = a.ents.find((e) => e.product === LIUK_PLANS.duo.id);
+    if (!duo) return json({ error: 'Your order does not include a second person.' }, 400);
+    try {
+      return json(await addPartner(duo, a.customer, clean, { origin: originOf(req) }));
+    } catch (e) {
+      if (e instanceof AccessError) return json({ error: e.message }, 400);
+      throw e;
+    }
   },
 
   async 'POST study-sheet'(req) {

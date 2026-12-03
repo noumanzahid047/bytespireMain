@@ -3,7 +3,7 @@ import { stripe } from '../lib/stripe.js';
 import { loadOrder, ensureEmailed, OrderError } from '../lib/orders.js';
 import { json } from '../lib/http.js';
 import { grantAccess, AccessError } from '../lib/liuk-access.js';
-import { PRODUCT_LIUK } from '../lib/liuk.js';
+import { isLiukProduct } from '../lib/liuk.js';
 
 export default {
   async fetch(request) {
@@ -19,7 +19,7 @@ export default {
     }
     if (event.type === 'checkout.session.completed' || event.type === 'checkout.session.async_payment_succeeded') {
       const s = event.data.object;
-      if (s.metadata?.product === PRODUCT_LIUK.id && s.payment_status === 'paid') {
+      if (isLiukProduct(s.metadata?.product) && s.payment_status === 'paid') {
         try {
           await grantAccess(s.id);
         } catch (e) {

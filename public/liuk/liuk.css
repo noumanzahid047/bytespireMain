@@ -54,6 +54,7 @@
 .modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .modes .card{margin:0;display:flex;flex-direction:column;gap:8px}
 .modes .card .btn{margin-top:auto;align-self:flex-start}
+.modes .card select.btn{margin-top:0;align-self:stretch;width:100%;max-width:100%;min-width:0;text-overflow:ellipsis;font-weight:600;background:var(--bg);color:var(--ink)}
 select.btn{font:inherit;font-weight:600;background:var(--bg);color:var(--ink)}
 
 .faq details{border-bottom:1px solid var(--line);padding:14px 0}
@@ -64,3 +65,11 @@ select.btn{font:inherit;font-weight:600;background:var(--bg);color:var(--ink)}
 .cmp thead th{background:var(--soft)}
 .disclaimer{font-size:14px;color:var(--slate)}
 @media(max-width:760px){.dash,.modes{grid-template-columns:minmax(0,1fr)}.cmp{font-size:14px}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ok-msg{background:var(--soft);border-left:4px solid var(--y);padding:10px 14px;border-radius:8px;font-size:15px}
+#partner input{flex:1 1 240px;min-height:46px;border:2px solid var(--line);border-radius:10px;padding:0 12px;font:inherit;background:var(--bg);color:var(--ink)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:20px 0 6px}
+.plans .card{margin:0;display:flex;flex-direction:column}
+.plans .card .btns{margin-top:auto}
+.plan-price{font-size:30px;font-weight:800;margin:2px 0 6px}
+.plan-price small{font-size:14px;font-weight:600;color:var(--slate)}
