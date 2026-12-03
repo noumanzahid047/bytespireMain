@@ -3,10 +3,11 @@
 // how we write questions, about), plus sitemap.xml and llms.txt. Output is committed, so the
 // HTML that search engines and AI assistants read is plain static text.
 // Usage: node scripts/build-pages.mjs   (re-run after editing content here)
-import { writeFileSync, mkdirSync } from 'node:fs';
+import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { LIUK_PLANS } from '../lib/liuk.js';
 import { TOPICS, topicSamples } from './liuk-topics.mjs';
+import { isLiukPath, liukify, bytespirify, publicUrl, LIUK, LIUK_NAME } from './liuk-domain.mjs';
 
 const SITE = 'https://bytespire.store';
 const UPDATED = '2026-12-03';
@@ -59,15 +60,15 @@ function page({ path, title, desc, h1, crumbs = [], body, faqs = [], ld = [], qu
   const url = `${SITE}${path}`;
   const graph = [ORG];
   if (crumbs.length) {
-    const items = [{ name: 'Home', path: '/' }, ...crumbs, { name: h1, path }];
-    graph.push({ '@type': 'BreadcrumbList', itemListElement: items.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: `${SITE}${c.path === '/' ? '/' : c.path}` })) });
+    const items = [isLiukPath(path) ? { name: LIUK_NAME, path: HUB.path } : { name: 'Home', path: '/' }, ...crumbs.filter((c) => c !== HUB), { name: h1, path }];
+    graph.push({ '@type': 'BreadcrumbList', itemListElement: items.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: publicUrl(c.path) })) });
   }
   if (isGuide) graph.push({ '@type': 'Article', headline: h1, description: desc, dateModified: UPDATED, author: { '@id': `${SITE}/#org` }, publisher: { '@id': `${SITE}/#org` }, mainEntityOfPage: url });
   if (faqs.length) graph.push({ '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: strip(a) } })) });
   graph.push(...ld);
   if (title.length > 60) throw new Error(`Title too long (${title.length}): ${title}`);
   if (desc.length > 155) throw new Error(`Description too long (${desc.length}): ${path}`);
-  const crumbNav = crumbs.length ? `<nav aria-label="Breadcrumb" class="small muted"><a href="/">Home</a> › ${crumbs.map((c) => `<a href="${c.path}">${esc(c.name)}</a> › `).join('')}${esc(h1)}</nav>` : '';
+  const crumbNav = crumbs.length ? `<nav aria-label="Breadcrumb" class="small muted"><a href="${isLiukPath(path) ? HUB.path : '/'}">Home</a> › ${crumbs.filter((c) => !isLiukPath(path) || c !== HUB).map((c) => `<a href="${c.path}">${esc(c.name)}</a> › `).join('')}${esc(h1)}</nav>` : '';
   return `<!DOCTYPE html>
 <html lang="en-GB">
 <head>
@@ -560,7 +561,7 @@ const out = [
 ];
 for (const [file, html] of out) {
   mkdirSync(dirname(join(pub, file)), { recursive: true });
-  writeFileSync(join(pub, file), html);
+  writeFileSync(join(pub, file), file.startsWith('life-in-the-uk-test') ? liukify(html) : bytespirify(html));
 }
 
 // sitemap.xml and llms.txt: every public, indexable page.
@@ -580,19 +581,38 @@ const PUBLIC = [
   ['/privacy', 'Privacy policy.'],
   ['/refunds', 'Refund policy.'],
 ];
-writeFileSync(join(pub, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+// Per-domain sitemap.xml, robots.txt and llms.txt in public/seo/; vercel.json serves them by host.
+const ROBOTS_BODY = readFileSync(new URL('./robots-body.txt', import.meta.url), 'utf8');
+mkdirSync(join(pub, 'seo'), { recursive: true });
+const sitemap = (list) => `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${PUBLIC.map(([p]) => `  <url><loc>${SITE}${p}</loc><lastmod>${UPDATED}</lastmod></url>`).join('\n')}
+${list.map(([p]) => `  <url><loc>${publicUrl(p)}</loc><lastmod>${UPDATED}</lastmod></url>`).join('\n')}
 </urlset>
+`;
+const llmsLine = ([p, d]) => `- [${publicUrl(p)}](${publicUrl(p)}): ${d}`;
+const liukList = PUBLIC.filter(([p]) => isLiukPath(p)), byteList = PUBLIC.filter(([p]) => !isLiukPath(p));
+for (const [name, list, site] of [['liuk', liukList, LIUK], ['bytespire', byteList, SITE]]) {
+  writeFileSync(join(pub, `seo/${name}-sitemap.xml`), sitemap(list));
+  writeFileSync(join(pub, `seo/${name}-robots.txt`), `${ROBOTS_BODY.trim()}\n\nSitemap: ${site}/sitemap.xml\n`);
+}
+writeFileSync(join(pub, 'seo/liuk-llms.txt'), `# ${LIUK_NAME}
+
+> ${LIUK_NAME} (run by Bytespire Ltd, UK company 17453521) is Life in the UK test practice: a free 24-question timed mock, free topic questions with answers, then full access for ${SOLO} once (${LIUK_PLANS.solo.mocks} timed mocks, unlimited topic practice, explanations, 12 months), ${DUO} for two people, and extra mocks at ${TOPUP} for 10. It is independent and not affiliated with the Home Office.
+
+## Pages
+${liukList.map(llmsLine).join('\n')}
+
+## Company
+- [${SITE}/about](${SITE}/about): About Bytespire Ltd.
+- [${SITE}/terms](${SITE}/terms): Terms and conditions.
+- [${SITE}/privacy](${SITE}/privacy): Privacy policy.
 `);
-writeFileSync(join(pub, 'llms.txt'), `# Bytespire
+writeFileSync(join(pub, 'seo/bytespire-llms.txt'), `# Bytespire
 
-> Bytespire Ltd (UK company 17453521) makes online assessments and practice tests with one-off prices and no subscriptions. Its main product is Life in the UK test practice: a free 24-question timed mock, then full access for ${SOLO} once (${LIUK_PLANS.solo.mocks} timed mocks, unlimited topic practice, explanations, 12 months), ${DUO} for two people, and extra mocks at ${TOPUP} for 10. Bytespire is independent and not affiliated with the Home Office.
+> Bytespire Ltd (UK company 17453521) makes online assessments and practice tests with one-off prices and no subscriptions. Its Life in the UK test practice runs at ${LIUK} as ${LIUK_NAME}.
 
-## Life in the UK test
-${PUBLIC.filter(([p]) => p.startsWith('/life-in-the-uk-test')).map(([p, d]) => `- [${p}](${SITE}${p}): ${d}`).join('\n')}
-
-## Other
-${PUBLIC.filter(([p]) => !p.startsWith('/life-in-the-uk-test')).map(([p, d]) => `- [${p}](${SITE}${p}): ${d}`).join('\n')}
+## Pages
+${byteList.map(llmsLine).join('\n')}
+- [${LIUK}/](${LIUK}/): ${LIUK_NAME}: Life in the UK test practice.
 `);
-console.log(`Built ${out.length} pages, sitemap.xml (${PUBLIC.length} URLs) and llms.txt.`);
+console.log(`Built ${out.length} pages; sitemaps: ${liukList.length} Life in the UK URLs, ${byteList.length} Bytespire URLs.`);

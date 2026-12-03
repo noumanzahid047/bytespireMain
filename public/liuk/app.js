@@ -11,7 +11,7 @@
     $('loading').hidden = true;
     $('fatal').hidden = false;
     $('fatal').innerHTML = e.code === 'noaccess'
-      ? 'We could not find active access for this email. If you have just paid, wait a minute and refresh. Otherwise <a href="/life-in-the-uk-test#pricing">get access</a> or write to <a href="mailto:info@bytespire.store">info@bytespire.store</a>.'
+      ? 'We could not find active access for this email. If you have just paid, wait a minute and refresh. Otherwise <a href="/#pricing">get access</a> or write to <a href="mailto:info@bytespire.store">info@bytespire.store</a>.'
       : Q.esc(e.message || 'Something went wrong. Please refresh.');
   }
 
@@ -112,7 +112,7 @@
   });
   function flash(msg) { $('flash').textContent = msg; $('flash').hidden = !msg; }
 
-  $('signout').addEventListener('click', async () => { await S.signOut(); location.href = '/life-in-the-uk-test'; });
+  $('signout').addEventListener('click', async () => { await S.signOut(); location.href = '/'; });
 
   // After a refresh mid-test, carry on with the same questions and timer.
   // Back from buying extra mocks: confirm the payment, then show the new total.

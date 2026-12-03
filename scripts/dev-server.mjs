@@ -1,4 +1,4 @@
-// Local dev server: serves public/ with clean URLs and routes /api/* to the handlers.
+// Local dev server: serves public/ with clean URLs, the vercel.json rewrites, and /api/* handlers.
 import http from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
 import { join, extname } from 'node:path';
@@ -19,10 +19,13 @@ http.createServer(async (req, res) => {
       res.writeHead(r.status, Object.fromEntries(r.headers));
       return res.end(Buffer.from(await r.arrayBuffer()));
     }
-    let p = url.pathname === '/' ? '/index.html' : url.pathname;
+    // Mirrors the vercel.json rewrites. Open http://liuk.localhost:PORT to act as lifeinukready.co.uk.
+    const liuk = (req.headers.host || '').startsWith('liuk.');
+    const seo = { '/robots.txt': 'robots.txt', '/sitemap.xml': 'sitemap.xml', '/llms.txt': 'llms.txt' }[url.pathname];
+    let p = url.pathname === '/' ? (liuk ? '/life-in-the-uk-test' : '/bytespire-home') : seo ? `/seo/${liuk ? 'liuk' : 'bytespire'}-${seo}` : url.pathname;
     if (!extname(p)) p += '.html';
-    const file = join(root, 'public', p);
-    await stat(file);
+    let file = join(root, 'public', p);
+    try { await stat(file); } catch { file = join(root, 'public', '/life-in-the-uk-test', p); await stat(file); }
     res.writeHead(200, { 'content-type': types[extname(file)] || 'application/octet-stream' });
     res.end(await readFile(file));
   } catch (e) {

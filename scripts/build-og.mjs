@@ -9,6 +9,7 @@ import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { TOPICS } from './liuk-topics.mjs';
+import { isLiukPath, publicUrl, LIUK, LIUK_NAME } from './liuk-domain.mjs';
 
 const SITE = 'https://bytespire.store';
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
@@ -88,7 +89,7 @@ p{margin:20px 0 0;font-size:26px;line-height:1.4;color:#a9b3be;font-weight:500}
 .mark{width:260px;height:260px;opacity:.95}
 </style></head><body>
 <div class="main">
-  <div class="brand">${LOGO}Bytespire</div>
+  <div class="brand">${LOGO}${isLiukPath(im.path) ? LIUK_NAME : 'Bytespire'}</div>
   <div class="eyebrow">${esc(im.eyebrow)}</div>
   <h1>${esc(im.title)}</h1>
   <p>${esc(im.sub)}</p>
@@ -111,19 +112,19 @@ for (const im of IMAGES) {
 rmSync(tmp, { recursive: true, force: true });
 
 // Tag every page. npm run build:pages runs this after regenerating pages, so tags survive.
-const fileFor = (path) => join(pub, path === '/' ? 'index.html' : `${path.slice(1)}.html`);
+const fileFor = (path) => join(pub, path === '/' ? 'bytespire-home.html' : `${path.slice(1)}.html`);
 const tags = (im, path, page) => {
-  const url = `${SITE}${path === '/' ? '/' : path}`;
+  const url = publicUrl(path), liuk = isLiukPath(path);
   const title = page.match(/<meta property="og:title" content="([^"]*)"/)?.[1] || page.match(/<title>([^<]*)<\/title>/)[1];
   const desc = page.match(/<meta property="og:description" content="([^"]*)"/)?.[1] || page.match(/<meta name="description" content="([^"]*)"/)[1];
   const type = page.match(/<meta property="og:type" content="([^"]*)"/)?.[1] || 'website';
   return [
     `<meta property="og:type" content="${type}">`,
-    `<meta property="og:site_name" content="Bytespire">`,
+    `<meta property="og:site_name" content="${liuk ? LIUK_NAME : 'Bytespire'}">`,
     `<meta property="og:title" content="${title}">`,
     `<meta property="og:description" content="${desc}">`,
     `<meta property="og:url" content="${url}">`,
-    `<meta property="og:image" content="${SITE}/og/${ogName(im.path)}.png">`,
+    `<meta property="og:image" content="${liuk ? LIUK : SITE}/og/${ogName(im.path)}.png">`,
     `<meta property="og:image:width" content="1200">`,
     `<meta property="og:image:height" content="630">`,
     `<meta property="og:image:alt" content="${esc(im.title)}">`,

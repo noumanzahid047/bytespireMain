@@ -1,0 +1,12 @@
+# Bytespire
+
+> Bytespire Ltd (UK company 17453521) makes online assessments and practice tests with one-off prices and no subscriptions. Its Life in the UK test practice runs at https://lifeinukready.co.uk as Life in UK Ready.
+
+## Pages
+- [https://bytespire.store/](https://bytespire.store/): Bytespire home: online assessments and practice tests with one-off prices.
+- [https://bytespire.store/fitness-age](https://bytespire.store/fitness-age): Free fitness age test with an optional detailed report.
+- [https://bytespire.store/about](https://bytespire.store/about): About Bytespire Ltd, a UK company, with contact details.
+- [https://bytespire.store/terms](https://bytespire.store/terms): Terms and conditions.
+- [https://bytespire.store/privacy](https://bytespire.store/privacy): Privacy policy.
+- [https://bytespire.store/refunds](https://bytespire.store/refunds): Refund policy.
+- [https://lifeinukready.co.uk/](https://lifeinukready.co.uk/): Life in UK Ready: Life in the UK test practice.

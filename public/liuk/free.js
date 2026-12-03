@@ -58,7 +58,7 @@
     $('res-title').focus();
   }
 
-  const shareUrl = 'https://bytespire.store/life-in-the-uk-test/free-practice-test';
+  const shareUrl = 'https://lifeinukready.co.uk/free-practice-test';
   $('share').addEventListener('click', async () => {
     const text = `I scored ${lastResult.right}/${lastResult.total} on a Life in the UK practice test`;
     if (navigator.share) { try { await navigator.share({ title: 'Life in the UK practice test', text, url: shareUrl }); } catch {} }

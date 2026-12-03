@@ -13,6 +13,156 @@
       "schedule": "0 4 * * 1"
     }
   ],
+  "redirects": [
+    {
+      "source": "/life-in-the-uk-test",
+      "has": [
+        {
+          "type": "host",
+          "value": "bytespire.store"
+        }
+      ],
+      "destination": "https://lifeinukready.co.uk/",
+      "permanent": true
+    },
+    {
+      "source": "/life-in-the-uk-test/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "bytespire.store"
+        }
+      ],
+      "destination": "https://lifeinukready.co.uk/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/liuk/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "bytespire.store"
+        }
+      ],
+      "destination": "https://lifeinukready.co.uk/liuk/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/life-in-the-uk-test",
+      "has": [
+        {
+          "type": "host",
+          "value": "lifeinukready.co.uk"
+        }
+      ],
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/life-in-the-uk-test/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "lifeinukready.co.uk"
+        }
+      ],
+      "destination": "/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/(fitness-age|fitness-age-report|admin)",
+      "has": [
+        {
+          "type": "host",
+          "value": "lifeinukready.co.uk"
+        }
+      ],
+      "destination": "https://bytespire.store/$1",
+      "permanent": false
+    },
+    {
+      "source": "/bytespire-home",
+      "has": [
+        {
+          "type": "host",
+          "value": "lifeinukready.co.uk"
+        }
+      ],
+      "destination": "https://bytespire.store/",
+      "permanent": true
+    },
+    {
+      "source": "/bytespire-home",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "lifeinukready.co.uk"
+        }
+      ],
+      "destination": "/life-in-the-uk-test"
+    },
+    {
+      "source": "/",
+      "destination": "/bytespire-home"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "lifeinukready.co.uk"
+        }
+      ],
+      "destination": "/seo/liuk-robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "lifeinukready.co.uk"
+        }
+      ],
+      "destination": "/seo/liuk-sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "lifeinukready.co.uk"
+        }
+      ],
+      "destination": "/seo/liuk-llms.txt"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "/seo/bytespire-robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/seo/bytespire-sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "destination": "/seo/bytespire-llms.txt"
+    },
+    {
+      "source": "/questions/:topic",
+      "destination": "/life-in-the-uk-test/questions/:topic"
+    },
+    {
+      "source": "/:page",
+      "destination": "/life-in-the-uk-test/:page"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

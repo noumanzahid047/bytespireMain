@@ -1,4 +1,4 @@
-# Bytespire robots.txt
+# robots.txt
 # Public pages are open to search engines and AI search/answer assistants.
 
 User-agent: *
@@ -38,4 +38,3 @@ Disallow: /auth/
 Disallow: /fitness-age-report
 Disallow: /admin
 
-Sitemap: https://bytespire.store/sitemap.xml
