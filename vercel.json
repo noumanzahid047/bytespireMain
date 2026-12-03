@@ -36,6 +36,49 @@
           "value": "no-referrer"
         }
       ]
+    },
+    {
+      "source": "/liuk/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
+    },
+    {
+      "source": "/auth/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
+    },
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
-  ]
+  ],
+  "functions": {
+    "api/liuk.js": {
+      "includeFiles": "content/liuk/questions.json"
+    },
+    "api/stripe-webhook.js": {
+      "includeFiles": "content/liuk/questions.json"
+    }
+  }
 }

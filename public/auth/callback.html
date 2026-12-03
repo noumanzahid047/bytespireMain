@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/test.css">
+<link rel="stylesheet" href="/liuk/liuk.css">
+<title>Signing you in – Bytespire</title>
+</head><body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="Bytespire home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#101418"/><path d="M9 22h4V14H9zm5 0h4V9h-4zm5 0h4v-5h-4z" fill="#ffd84a"/></svg>Bytespire</a>
+  <nav aria-label="Main"><a href="/life-in-the-uk-test">Life in the UK test</a></nav>
+</div></header>
+<main class="band"><div class="quiz">
+  <h1 id="msg">Signing you in…</h1>
+  <p id="sub" class="muted"></p>
+</div></main>
+<footer class="band"><div class="wrap"><p class="disclaimer"><strong>Bytespire is an independent practice resource. Not affiliated with or endorsed by the Home Office or the UK Government.</strong> Book the official test at <a href="https://www.gov.uk/life-in-the-uk-test">gov.uk/life-in-the-uk-test</a>.</p><p class="legal">Bytespire Ltd, company number 17453521. <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a> · <a href="/refunds">Refunds</a> · <a href="mailto:info@bytespire.store">info@bytespire.store</a></p></div></footer>
+<script src="/liuk/session.js"></script>
+<script>
+(() => {
+  const s = window.LiukSession.fromHash(location.hash);
+  history.replaceState(null, '', location.pathname); // keep tokens out of history
+  if (s && !s.error) { location.replace('/liuk/app'); return; }
+  document.getElementById('msg').textContent = 'That sign-in link has expired or was already used';
+  document.getElementById('sub').innerHTML = 'Sign-in links work once. <a href="/liuk/login">Get a new link</a>.';
+})();
+</script>
+</body></html>

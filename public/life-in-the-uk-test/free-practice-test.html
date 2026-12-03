@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Life in the UK Practice Test (24 Questions) | Bytespire</title>
+<meta name="description" content="Take a free, full-length Life in the UK practice test: 24 questions, 45-minute timer, pass mark 18. See your score and weakest topics instantly.">
+<link rel="canonical" href="https://bytespire.store/life-in-the-uk-test/free-practice-test">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Life in the UK practice test">
+<meta property="og:description" content="24 questions, 45 minutes, pass mark 18. How would you score?">
+<meta property="og:url" content="https://bytespire.store/life-in-the-uk-test/free-practice-test">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/test.css">
+<link rel="stylesheet" href="/liuk/liuk.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Quiz","name":"Free Life in the UK practice test","description":"A full-length practice test with 24 questions and a 45-minute timer, covering the topics tested in the Life in the UK test.","educationalLevel":"Adult","about":{"@type":"Thing","name":"Life in the UK test"},"provider":{"@type":"Organization","name":"Bytespire Ltd","url":"https://bytespire.store"},"isAccessibleForFree":true},
+ {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bytespire.store/"},{"@type":"ListItem","position":2,"name":"Life in the UK test practice","item":"https://bytespire.store/life-in-the-uk-test"},{"@type":"ListItem","position":3,"name":"Free practice test","item":"https://bytespire.store/life-in-the-uk-test/free-practice-test"}]}
+]}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="Bytespire home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#101418"/><path d="M9 22h4V14H9zm5 0h4V9h-4zm5 0h4v-5h-4z" fill="#ffd84a"/></svg>Bytespire</a>
+  <nav aria-label="Main"><a href="/life-in-the-uk-test">Life in the UK test</a><a href="/life-in-the-uk-test#pricing">Pricing</a><a href="/liuk/login">Sign in</a></nav>
+</div></header>
+
+<main class="band"><div class="quiz">
+  <nav aria-label="Breadcrumb" class="small muted"><a href="/">Home</a> › <a href="/life-in-the-uk-test">Life in the UK test practice</a> › Free practice test</nav>
+
+  <section id="intro">
+    <h1>Free Life in the UK practice test</h1>
+    <p class="lead">This free mock has 24 questions and a 45-minute timer, the same format as the real Life in the UK test. You need 18 correct answers to pass. You will see your score, whether you passed and which topics to work on as soon as you finish.</p>
+    <ul class="ticks">
+      <li>One question per screen. Flag any question to come back to it.</li>
+      <li>Some questions ask you to choose TWO answers. The question will tell you.</li>
+      <li>No account needed. We don't save your answers.</li>
+    </ul>
+    <p class="note-line">Questions are written by Bytespire and checked against official public sources. Spot a mistake? Report it and we'll fix it.</p>
+    <div class="btns"><button type="button" class="btn pri" id="start">Start the free mock test</button></div>
+    <p class="err" id="start-err" role="alert"></p>
+    <p class="small muted">Updated 3 December 2026. Bytespire is an independent practice resource, not affiliated with or endorsed by the Home Office or the UK Government.</p>
+  </section>
+
+  <section id="run" hidden aria-label="Practice test"></section>
+
+  <section id="result" hidden aria-labelledby="res-title">
+    <h2 id="res-title" tabindex="-1">Your result</h2>
+    <div class="score"><span class="big" id="r-score"></span><div><p class="verdict" id="r-verdict"></p><p class="small muted" id="r-meta"></p></div></div>
+    <h3>Your score by chapter</h3>
+    <div id="r-chaps"></div>
+    <p id="r-topics" class="small"></p>
+
+    <div class="card y">
+      <h3>Unlock 30+ mocks and explanations, £6.99 once</h3>
+      <p>See which answers you got wrong and why, practise your weakest chapters, track your readiness and get a weak-topics study sheet. 12 months of access, no subscription.</p>
+      <div class="btns"><button type="button" class="btn pri" data-liuk-buy>Unlock full access – £6.99</button></div>
+      <p class="err buy-err" role="alert"></p>
+      <p class="small muted">One-off payment including VAT. At checkout you agree to access starting immediately, which ends your 14-day right to cancel.</p>
+    </div>
+
+    <form class="card" id="sub" novalidate>
+      <h3>Email me my result and a free 7-day study plan</h3>
+      <label class="field"><span class="small">Email address</span><br><input type="email" id="sub-email" autocomplete="email" required></label>
+      <label class="check" style="margin-top:10px"><input type="checkbox" id="sub-consent"><span>Yes, email me my result, the 7-day study plan and occasional study tips from Bytespire. I can unsubscribe at any time. See the <a href="/privacy">privacy policy</a>.</span></label>
+      <p class="err" id="sub-err" role="alert"></p>
+      <button type="submit" class="btn">Send my study plan</button>
+    </form>
+
+    <div class="card">
+      <h3>Share your score</h3>
+      <p id="share-text"></p>
+      <div class="row"><button type="button" class="btn" id="share">Share</button><button type="button" class="btn" id="copy">Copy link</button></div>
+      <p class="small muted" id="share-msg" role="status"></p>
+    </div>
+    <p><button type="button" class="btn" id="again">Take the free mock again</button></p>
+  </section>
+</div></main>
+
+<footer class="band"><div class="wrap">
+  <p class="disclaimer"><strong>Bytespire is an independent practice resource. Not affiliated with or endorsed by the Home Office or the UK Government.</strong> Book the official test at <a href="https://www.gov.uk/life-in-the-uk-test">gov.uk/life-in-the-uk-test</a>. We do not give immigration advice.</p>
+  <p class="legal">Bytespire is a trading name of Bytespire Ltd, registered in England and Wales, company number 17453521. Registered office: Office 21156, 182–184 High Street North, London E6 2JA. VAT number GB 532 2910 17. © 2026 Bytespire Ltd. <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a> · <a href="/refunds">Refunds</a></p>
+</div></footer>
+<script src="/liuk/quiz.js" defer></script>
+<script src="/liuk/buy.js" defer></script>
+<script src="/liuk/free.js" defer></script>
+</body>
+</html>

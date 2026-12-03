@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/test.css">
+<link rel="stylesheet" href="/liuk/liuk.css">
+<title>Sign in – Life in the UK test practice – Bytespire</title>
+</head><body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="Bytespire home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#101418"/><path d="M9 22h4V14H9zm5 0h4V9h-4zm5 0h4v-5h-4z" fill="#ffd84a"/></svg>Bytespire</a>
+  <nav aria-label="Main"><a href="/life-in-the-uk-test">Life in the UK test</a></nav>
+</div></header>
+<main class="band"><div class="quiz">
+  <h1>Sign in</h1>
+  <p class="lead">Enter the email you used to buy Life in the UK test practice. We will email you a sign-in link. There is no password.</p>
+  <form id="f" class="card" novalidate>
+    <label class="field"><span class="small">Email address</span><br><input type="email" id="email" autocomplete="email" required></label>
+    <p class="err" id="err" role="alert"></p>
+    <button type="submit" class="btn pri">Email me a sign-in link</button>
+  </form>
+  <p id="done" hidden role="status"><strong>Check your inbox.</strong> If that email has active access, a sign-in link is on its way. It works once. Can't find it? Check your spam folder, or write to <a href="mailto:info@bytespire.store">info@bytespire.store</a>.</p>
+  <p class="small muted">Not bought yet? <a href="/life-in-the-uk-test/free-practice-test">Try the free mock test</a>.</p>
+</div></main>
+<footer class="band"><div class="wrap"><p class="disclaimer"><strong>Bytespire is an independent practice resource. Not affiliated with or endorsed by the Home Office or the UK Government.</strong> Book the official test at <a href="https://www.gov.uk/life-in-the-uk-test">gov.uk/life-in-the-uk-test</a>.</p><p class="legal">Bytespire Ltd, company number 17453521. <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a> · <a href="/refunds">Refunds</a> · <a href="mailto:info@bytespire.store">info@bytespire.store</a></p></div></footer>
+<script>
+document.getElementById('f').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const btn = e.target.querySelector('button'); const err = document.getElementById('err');
+  err.textContent = ''; btn.disabled = true;
+  try {
+    const r = await fetch('/api/liuk?a=login', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email: document.getElementById('email').value }) });
+    const j = await r.json(); if (!r.ok) throw new Error(j.error);
+    e.target.hidden = true; document.getElementById('done').hidden = false;
+  } catch (ex) { err.textContent = ex.message || 'Sorry, something went wrong.'; btn.disabled = false; }
+});
+</script>
+</body></html>

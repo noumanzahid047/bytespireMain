@@ -43,13 +43,13 @@
     "style": "single",
     "question": "Which court in England and Wales deals with the most serious criminal offences?",
     "options": [
-      "The Magistrates' court",
       "The Youth court",
       "The Crown Court",
-      "The County court"
+      "The County court",
+      "The Magistrates' court"
     ],
     "correct": [
-      2
+      1
     ],
     "explanation": "The Crown Court handles the most serious crimes, such as murder. Magistrates' courts pass these cases up to it.",
     "difficulty": 1,
@@ -84,12 +84,12 @@
     "question": "What are offences called that can be heard in either a magistrates' court or the Crown Court?",
     "options": [
       "Summary offences",
-      "Either way offences",
       "Civil offences",
+      "Either way offences",
       "Appeal offences"
     ],
     "correct": [
-      1
+      2
     ],
     "explanation": "Some crimes are not serious enough to always need the Crown Court, but not minor enough to always stay in a magistrates' court. These are known as either way offences.",
     "difficulty": 2,
@@ -124,9 +124,9 @@
     "question": "How many people sit on a jury in a criminal trial in the Crown Court?",
     "options": [
       "6",
-      "9",
+      "15",
       "12",
-      "15"
+      "9"
     ],
     "correct": [
       2
@@ -163,13 +163,13 @@
     "style": "single",
     "question": "In a Crown Court trial, who decides whether the defendant is guilty?",
     "options": [
-      "The jury",
       "The police officer in charge",
+      "The jury",
       "The judge alone",
       "The prosecuting lawyer"
     ],
     "correct": [
-      0
+      1
     ],
     "explanation": "The jury of members of the public decides on guilt. The judge's role is to make sure the trial is run fairly and to explain the law.",
     "difficulty": 1,
@@ -241,10 +241,10 @@
     "style": "single",
     "question": "Which Welsh body makes laws for Wales, sets taxes and oversees the Welsh Government?",
     "options": [
-      "The Northern Ireland Assembly",
+      "The Welsh county councils",
       "The Senedd",
       "Holyrood",
-      "The Welsh county councils"
+      "The Northern Ireland Assembly"
     ],
     "correct": [
       1
@@ -281,13 +281,13 @@
     "style": "single",
     "question": "Which fundamental British value is mainly about how people treat those who follow a different religion or hold different beliefs?",
     "options": [
-      "Mutual respect and tolerance",
       "The rule of law",
+      "Mutual respect and tolerance",
       "Individual liberty",
       "Democracy"
     ],
     "correct": [
-      0
+      1
     ],
     "explanation": "The government lists mutual respect and tolerance of those with different faiths and beliefs as one of the core British values. It means accepting that others may believe differently from you.",
     "difficulty": 1,
@@ -321,13 +321,13 @@
     "style": "single",
     "question": "Why is it important that judges in the UK are independent?",
     "options": [
-      "So they decide cases on the law and facts, free from pressure by government or other powerful groups",
-      "So they can follow the wishes of whichever party is in government",
       "So they can be chosen at each general election",
-      "So they can avoid giving reasons for their decisions"
+      "So they decide cases on the law and facts, free from pressure by government or other powerful groups",
+      "So they can avoid giving reasons for their decisions",
+      "So they can follow the wishes of whichever party is in government"
     ],
     "correct": [
-      0
+      1
     ],
     "explanation": "Independent judges decide cases fairly, without being pushed by politicians, the media or pressure groups. This protects ordinary people from unfair treatment.",
     "difficulty": 2,
@@ -478,13 +478,13 @@
     "style": "single",
     "question": "On which date is St George's Day, the feast day of England's patron saint, celebrated?",
     "options": [
-      "23 April",
+      "30 November",
       "1 March",
-      "17 March",
-      "30 November"
+      "23 April",
+      "17 March"
     ],
     "correct": [
-      0
+      2
     ],
     "explanation": "St George's Day is on 23 April. The other dates belong to St David (1 March), St Patrick (17 March) and St Andrew (30 November).",
     "difficulty": 1,
@@ -518,13 +518,13 @@
     "style": "single",
     "question": "In which building was William of Normandy crowned king of England on Christmas Day 1066?",
     "options": [
-      "Westminster Abbey",
       "Canterbury Cathedral",
+      "St Paul's Cathedral",
       "Winchester Cathedral",
-      "St Paul's Cathedral"
+      "Westminster Abbey"
     ],
     "correct": [
-      0
+      3
     ],
     "explanation": "After his victory at Hastings, William went to London and was crowned at Westminster Abbey, starting a tradition of coronations there.",
     "difficulty": 1,
@@ -558,14 +558,14 @@
     "style": "multi2",
     "question": "Which TWO of these followed Henry VIII's break with the Pope in Rome?",
     "options": [
-      "The Church of England was established",
-      "The monasteries were dissolved",
       "The Spanish Armada was defeated",
+      "The monasteries were dissolved",
+      "The Church of England was established",
       "Magna Carta was sealed"
     ],
     "correct": [
-      0,
-      1
+      1,
+      2
     ],
     "explanation": "Henry's quarrel with Rome over his divorce led to a separate Church of England, and monastic lands were broken up and sold off. The Armada came under Elizabeth I and Magna Carta was centuries earlier.",
     "difficulty": 2,
@@ -637,13 +637,13 @@
     "style": "single",
     "question": "During whose reign did the English navy defeat the Spanish Armada?",
     "options": [
-      "Elizabeth I",
-      "Henry VIII",
+      "James I",
       "Mary I",
-      "James I"
+      "Henry VIII",
+      "Elizabeth I"
     ],
     "correct": [
-      0
+      3
     ],
     "explanation": "The Armada was a Spanish invasion fleet sent in 1588 and beaten by the English navy under Elizabeth I.",
     "difficulty": 1,
@@ -677,13 +677,13 @@
     "style": "single",
     "question": "In 1877, which additional title did Queen Victoria take?",
     "options": [
-      "Empress of India",
-      "Queen of Canada",
       "Lady of the Isles",
+      "Queen of Canada",
+      "Empress of India",
       "Defender of Europe"
     ],
     "correct": [
-      0
+      2
     ],
     "explanation": "After Britain took direct control of India, Victoria became Empress of India, reflecting the height of the British Empire.",
     "difficulty": 2,
@@ -755,13 +755,13 @@
     "style": "single",
     "question": "Outside which London building was King Charles I beheaded?",
     "options": [
-      "The Banqueting House in Whitehall",
       "The Tower of London",
       "St Paul's Cathedral",
+      "The Banqueting House in Whitehall",
       "Westminster Abbey"
     ],
     "correct": [
-      0
+      2
     ],
     "explanation": "After a trial, Charles I was executed on a scaffold outside the Banqueting House in Whitehall, ending the Civil War period for the monarchy.",
     "difficulty": 2,
@@ -798,8 +798,8 @@
     "options": [
       "Charles II",
       "James II",
-      "William III",
-      "Richard Cromwell"
+      "Richard Cromwell",
+      "William III"
     ],
     "correct": [
       0
@@ -874,13 +874,13 @@
     "style": "single",
     "question": "After the Glorious Revolution and the Bill of Rights, which religion did the sovereign have to swear in the coronation oath to maintain?",
     "options": [
+      "No particular religion",
       "The Protestant religion",
-      "The Roman Catholic religion",
       "The Jewish religion",
-      "No particular religion"
+      "The Roman Catholic religion"
     ],
     "correct": [
-      0
+      1
     ],
     "explanation": "Following 1689 the monarch had to be Protestant and swear to uphold the Protestant religion; William was invited to safeguard the Protestant succession.",
     "difficulty": 2,
@@ -914,13 +914,13 @@
     "style": "single",
     "question": "Which architect is best known for designing St Paul's Cathedral in London?",
     "options": [
-      "Sir Christopher Wren",
       "Sir Charles Barry",
+      "John Nash",
       "Sir Edwin Lutyens",
-      "John Nash"
+      "Sir Christopher Wren"
     ],
     "correct": [
-      0
+      3
     ],
     "explanation": "Wren designed the cathedral that rose after the Great Fire of London and is buried there.",
     "difficulty": 1,
@@ -954,13 +954,13 @@
     "style": "single",
     "question": "What is the highest mountain in the United Kingdom?",
     "options": [
-      "Snowdon",
-      "Scafell Pike",
       "Ben Nevis",
-      "Slieve Donard"
+      "Slieve Donard",
+      "Snowdon",
+      "Scafell Pike"
     ],
     "correct": [
-      2
+      0
     ],
     "explanation": "Ben Nevis, in the Scottish Highlands, is the tallest peak in Britain. Snowdon is the highest in Wales and Scafell Pike in England.",
     "difficulty": 1,
@@ -996,8 +996,8 @@
     "options": [
       "Kent",
       "Warwickshire",
-      "Yorkshire",
-      "Devon"
+      "Devon",
+      "Yorkshire"
     ],
     "correct": [
       1
@@ -1034,10 +1034,10 @@
     "style": "single",
     "question": "Which saint is the patron saint of Wales, remembered each year on 1 March?",
     "options": [
-      "St Patrick",
-      "St David",
       "St Andrew",
-      "St George"
+      "St David",
+      "St George",
+      "St Patrick"
     ],
     "correct": [
       1
@@ -1074,13 +1074,13 @@
     "style": "single",
     "question": "On which date is St George's Day, honouring the patron saint of England?",
     "options": [
-      "1 March",
-      "17 March",
       "23 April",
-      "30 November"
+      "30 November",
+      "1 March",
+      "17 March"
     ],
     "correct": [
-      2
+      0
     ],
     "explanation": "St George's Day falls on 23 April each year. The other dates belong to the Welsh, Irish and Scottish patron saints' days.",
     "difficulty": 1,
@@ -1195,13 +1195,13 @@
     "question": "Which TWO of these offences must always be passed to the Crown Court?",
     "options": [
       "Murder",
+      "TV licence evasion",
       "Robbery",
-      "A minor motoring offence",
-      "TV licence evasion"
+      "A minor motoring offence"
     ],
     "correct": [
       0,
-      1
+      2
     ],
     "explanation": "The most serious crimes, such as murder and robbery, cannot be finished in a magistrates' court and are sent to the Crown Court. Minor motoring offences and TV licence evasion stay with the magistrates.",
     "difficulty": 2,
@@ -1235,13 +1235,13 @@
     "style": "single",
     "question": "Magistrates do not need legal qualifications. Who advises them on the law during a hearing?",
     "options": [
+      "A probation officer",
       "A legal adviser",
-      "The jury foreperson",
       "The prosecutor",
-      "A probation officer"
+      "The jury foreperson"
     ],
     "correct": [
-      0
+      1
     ],
     "explanation": "Because magistrates are trained volunteers rather than lawyers, a legal adviser in court tells them about the law and the correct procedure.",
     "difficulty": 1,
@@ -1277,8 +1277,8 @@
     "options": [
       "Their defence and international relations",
       "Their local taxes",
-      "Their own courts of law",
-      "Their own elected assemblies"
+      "Their own elected assemblies",
+      "Their own courts of law"
     ],
     "correct": [
       0
@@ -1316,13 +1316,13 @@
     "question": "Which TWO kinds of case can magistrates hear?",
     "options": [
       "Criminal cases",
-      "Family cases",
       "Appeals to the Supreme Court",
-      "Disputes about the powers of the Scottish Parliament"
+      "Disputes about the powers of the Scottish Parliament",
+      "Family cases"
     ],
     "correct": [
       0,
-      1
+      3
     ],
     "explanation": "Magistrates can sit in a criminal court, a family court, or both. They do not deal with Supreme Court appeals or devolution disputes.",
     "difficulty": 2,
@@ -1394,13 +1394,13 @@
     "style": "single",
     "question": "The UK Supreme Court is the final court of appeal for criminal cases from which parts of the UK?",
     "options": [
-      "England, Wales and Northern Ireland",
       "England and Wales only",
       "Scotland and Northern Ireland only",
-      "All four nations"
+      "All four nations",
+      "England, Wales and Northern Ireland"
     ],
     "correct": [
-      0
+      3
     ],
     "explanation": "For civil cases the Supreme Court covers the whole UK. For criminal cases it covers England, Wales and Northern Ireland.",
     "difficulty": 3,
@@ -1435,13 +1435,13 @@
     "question": "Which TWO can hear a case in a magistrates' court?",
     "options": [
       "Two or three magistrates",
-      "A district judge",
+      "A single High Court judge",
       "A jury of twelve",
-      "A single High Court judge"
+      "A district judge"
     ],
     "correct": [
       0,
-      1
+      3
     ],
     "explanation": "A magistrates' court case is heard by a small bench of magistrates or by a district judge. There is no jury of twelve in that court.",
     "difficulty": 2,
@@ -1475,13 +1475,13 @@
     "style": "single",
     "question": "In a Crown Court trial, who decides the sentence if the defendant is found guilty?",
     "options": [
-      "The judge",
-      "The jury",
       "The prosecutor",
-      "The court clerk"
+      "The judge",
+      "The court clerk",
+      "The jury"
     ],
     "correct": [
-      0
+      1
     ],
     "explanation": "The jury decides guilt, but sentencing is the judge's job.",
     "difficulty": 1,
@@ -1515,13 +1515,13 @@
     "style": "single",
     "question": "Diwali, the Festival of Lights, represents the triumph of what?",
     "options": [
-      "Good over evil",
       "Harvest over famine",
       "Summer over winter",
-      "Spring over autumn"
+      "Spring over autumn",
+      "Good over evil"
     ],
     "correct": [
-      0
+      3
     ],
     "explanation": "Diwali is celebrated by Hindus, Jains and Sikhs. It stands for good winning over evil and light over darkness.",
     "difficulty": 1,
@@ -1594,9 +1594,9 @@
     "question": "On which date is St David's Day, the national day of Wales, celebrated?",
     "options": [
       "1 March",
-      "17 March",
       "23 April",
-      "30 November"
+      "30 November",
+      "17 March"
     ],
     "correct": [
       0
@@ -1634,9 +1634,9 @@
     "question": "Where is the National Service of Remembrance held each year on Remembrance Sunday?",
     "options": [
       "The Cenotaph in Whitehall, London",
-      "Westminster Abbey",
       "St Paul's Cathedral",
-      "Buckingham Palace"
+      "Buckingham Palace",
+      "Westminster Abbey"
     ],
     "correct": [
       0
@@ -1673,13 +1673,13 @@
     "style": "single",
     "question": "The first Union Flag, created in 1606, combined the flags of which two countries?",
     "options": [
-      "England and Scotland",
-      "England and Wales",
       "Scotland and Ireland",
-      "England and Ireland"
+      "England and Ireland",
+      "England and Scotland",
+      "England and Wales"
     ],
     "correct": [
-      0
+      2
     ],
     "explanation": "The 1606 flag joined the crosses of St George (England) and St Andrew (Scotland). The Irish cross was added in 1801.",
     "difficulty": 2,
@@ -1713,13 +1713,13 @@
     "style": "single",
     "question": "After which 1066 battle did the Normans begin to govern England?",
     "options": [
-      "Battle of Hastings",
-      "Battle of Bosworth",
+      "Battle of Trafalgar",
       "Battle of Culloden",
-      "Battle of Trafalgar"
+      "Battle of Bosworth",
+      "Battle of Hastings"
     ],
     "correct": [
-      0
+      3
     ],
     "explanation": "William of Normandy won at Hastings, and Norman rule of England followed. Bosworth, Culloden and Trafalgar all belong to other periods.",
     "difficulty": 1,
@@ -1791,13 +1791,13 @@
     "style": "single",
     "question": "Under which law did George, Elector of Hanover, inherit the British throne in 1714?",
     "options": [
-      "Act of Settlement",
-      "Habeas Corpus Act",
+      "Act of Supremacy",
       "Great Reform Act",
-      "Act of Supremacy"
+      "Act of Settlement",
+      "Habeas Corpus Act"
     ],
     "correct": [
-      0
+      2
     ],
     "explanation": "The Act of Settlement of 1701 passed the crown to the Protestant Hanoverians, so George became king when Queen Anne died.",
     "difficulty": 2,
@@ -1833,8 +1833,8 @@
     "options": [
       "Nine",
       "Sixteen",
-      "Twenty-one",
-      "Thirty"
+      "Thirty",
+      "Twenty-one"
     ],
     "correct": [
       0
@@ -1871,13 +1871,13 @@
     "style": "single",
     "question": "In 1689, on what basis were William and Mary offered the throne?",
     "options": [
-      "As joint monarchs",
-      "Mary alone, with William as her adviser",
       "William alone, with Mary as regent",
-      "As a temporary council of ministers"
+      "As a temporary council of ministers",
+      "Mary alone, with William as her adviser",
+      "As joint monarchs"
     ],
     "correct": [
-      0
+      3
     ],
     "explanation": "After James II fled, Parliament offered the crown to William and Mary together, so they ruled jointly.",
     "difficulty": 2,
@@ -1911,13 +1911,13 @@
     "style": "single",
     "question": "In 1521, which title did the Pope give to Henry VIII?",
     "options": [
-      "Defender of the Faith",
-      "Supreme Head of the Church",
       "Prince of Wales",
-      "Lord Protector"
+      "Lord Protector",
+      "Supreme Head of the Church",
+      "Defender of the Faith"
     ],
     "correct": [
-      0
+      3
     ],
     "explanation": "Henry wrote a book against Martin Luther and was rewarded by the Pope with the title Defender of the Faith.",
     "difficulty": 2,
@@ -1952,9 +1952,9 @@
     "question": "Which monarch is widely remembered for losing the American colonies?",
     "options": [
       "George I",
-      "George II",
+      "George IV",
       "George III",
-      "George IV"
+      "George II"
     ],
     "correct": [
       2
@@ -2029,14 +2029,14 @@
     "style": "multi2",
     "question": "Which TWO disasters struck London during the reign of Charles II?",
     "options": [
-      "The Great Plague",
+      "The Blitz",
       "The Great Fire of London",
       "The Black Death",
-      "The Blitz"
+      "The Great Plague"
     ],
     "correct": [
-      0,
-      1
+      1,
+      3
     ],
     "explanation": "Plague hit London in 1665 and fire destroyed much of the city in 1666. The Black Death and the Blitz belong to other centuries.",
     "difficulty": 2,
@@ -2070,14 +2070,14 @@
     "style": "multi2",
     "question": "Which TWO things did Mary I do as queen?",
     "options": [
-      "She married Prince Philip of Spain",
+      "She took the title Supreme Head of the Church",
       "She revived Roman Catholic monastic life in England",
-      "She introduced the Book of Common Prayer",
-      "She took the title Supreme Head of the Church"
+      "She married Prince Philip of Spain",
+      "She introduced the Book of Common Prayer"
     ],
     "correct": [
-      0,
-      1
+      1,
+      2
     ],
     "explanation": "Mary married the Spanish prince Philip and began restoring Catholic monastic orders. The Prayer Book came under her brother Edward VI, and Mary dropped the Supreme Head title.",
     "difficulty": 3,
@@ -2124,12 +2124,12 @@
     "question": "Which monarch was the last British sovereign to fight alongside his soldiers in battle, at Dettingen?",
     "options": [
       "George I",
-      "George II",
       "George III",
+      "George II",
       "William IV"
     ],
     "correct": [
-      1
+      2
     ],
     "explanation": "George II fought at Dettingen against the French. No later monarch led troops in the field.",
     "difficulty": 2,
@@ -2163,13 +2163,13 @@
     "style": "single",
     "question": "Henry VII's marriage to Elizabeth of York united which two royal houses?",
     "options": [
-      "Lancaster and York",
-      "Tudor and Stuart",
       "Norman and Saxon",
-      "Hanover and Windsor"
+      "Hanover and Windsor",
+      "Tudor and Stuart",
+      "Lancaster and York"
     ],
     "correct": [
-      0
+      3
     ],
     "explanation": "The marriage joined the rival Lancastrian and Yorkist families after the Wars of the Roses.",
     "difficulty": 2,
@@ -2203,10 +2203,10 @@
     "style": "single",
     "question": "At what time does the National Service of Remembrance at the Cenotaph start?",
     "options": [
-      "9am",
-      "11am",
       "Midday",
-      "3pm"
+      "11am",
+      "3pm",
+      "9am"
     ],
     "correct": [
       1
@@ -2243,13 +2243,13 @@
     "style": "single",
     "question": "What does the festival of Diwali represent?",
     "options": [
-      "The victory of good over evil",
-      "The start of the harvest",
       "The end of winter",
-      "The memory of those killed in war"
+      "The memory of those killed in war",
+      "The victory of good over evil",
+      "The start of the harvest"
     ],
     "correct": [
-      0
+      2
     ],
     "explanation": "Diwali, the Festival of Lights, stands for the triumph of good over evil and light over darkness.",
     "difficulty": 1,
@@ -2323,8 +2323,8 @@
     "options": [
       "He sailed on HMS Beagle",
       "He wrote On the Origin of Species",
-      "He designed the Clifton Suspension Bridge",
-      "He commanded the fleet at Trafalgar"
+      "He commanded the fleet at Trafalgar",
+      "He designed the Clifton Suspension Bridge"
     ],
     "correct": [
       0,
@@ -2369,13 +2369,13 @@
     "question": "Which TWO projects did Isambard Kingdom Brunel design or engineer?",
     "options": [
       "The Clifton Suspension Bridge",
-      "The Great Western Railway",
       "Tower Bridge",
+      "The Great Western Railway",
       "The Forth Bridge"
     ],
     "correct": [
       0,
-      1
+      2
     ],
     "explanation": "Brunel designed the Clifton Suspension Bridge and was chief engineer of the Great Western Railway. Tower Bridge and the Forth Bridge were built by other engineers.",
     "difficulty": 2,
@@ -2453,13 +2453,13 @@
     "style": "single",
     "question": "Which government is responsible for the defence of the Crown Dependencies?",
     "options": [
-      "The UK government",
       "Each island's own parliament",
       "The Scottish Government",
+      "The UK government",
       "The United Nations"
     ],
     "correct": [
-      0
+      2
     ],
     "explanation": "The islands run their own domestic affairs, but defence and international relations are handled by the UK government.",
     "difficulty": 2,
@@ -2494,9 +2494,9 @@
     "question": "Who is the Crown's personal representative in each Crown Dependency?",
     "options": [
       "The Lieutenant Governor",
-      "The High Sheriff",
+      "The Speaker",
       "The Prime Minister",
-      "The Speaker"
+      "The High Sheriff"
     ],
     "correct": [
       0
@@ -2533,13 +2533,13 @@
     "style": "single",
     "question": "In Northern Ireland, whose saint's day is marked on 17 March?",
     "options": [
+      "St David",
       "St Patrick",
-      "St Andrew",
       "St George",
-      "St David"
+      "St Andrew"
     ],
     "correct": [
-      0
+      1
     ],
     "explanation": "St Patrick is the patron saint of Ireland, and his day falls on 17 March.",
     "difficulty": 1,

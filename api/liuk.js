@@ -1,0 +1,259 @@
+// Life in the UK practice API. One function, routed by ?a=<action>, to stay within
+// Vercel's function limit. Free actions never send correct answers to the browser.
+import { json, readJson, originOf, siteUrl } from '../lib/http.js';
+import { stripe } from '../lib/stripe.js';
+import {
+  PRODUCT_LIUK, MOCK, CHAPTERS, freeMock, paidMock, chapterQuiz, topicPractice, score, progress,
+  publicQ, answerQ, getQuestion, bankSize,
+} from '../lib/liuk.js';
+import { db, enc, authUser, customerForUser, activeEntitlement, findCustomerByEmail, magicLink } from '../lib/supa.js';
+import { grantAccess, AccessError } from '../lib/liuk-access.js';
+import { sendAccessLink, sendStudySheet, sendReportNotice, sendResultAndPlan } from '../lib/liuk-email.js';
+import { buildStudySheet } from '../lib/liuk-pdf.js';
+
+const CONSENT =
+  'I agree to the [terms and conditions](https://bytespire.store/terms) and ask for access to start immediately. ' +
+  'I understand that once access begins I lose my 14-day right to cancel.';
+const EMAIL_RE = /^[^\s@]{1,64}@[^\s@]{1,190}\.[a-z]{2,24}$/i;
+const nowIso = () => new Date().toISOString();
+
+async function hiddenIds() {
+  try { return new Set((await db('liuk_hidden_questions?select=question_id')).map((r) => r.question_id)); } catch { return new Set(); }
+}
+
+/** Signed-in customer with active access, or a Response explaining why not. */
+async function requireAccess(request) {
+  const user = await authUser(request);
+  if (!user) return { error: json({ error: 'Please sign in again.', code: 'signin' }, 401) };
+  const customer = await customerForUser(user);
+  const ent = customer && await activeEntitlement(customer.id, PRODUCT_LIUK.id);
+  if (!ent) return { error: json({ error: 'No active access found for this email.', code: 'noaccess' }, 403) };
+  return { user, customer, ent };
+}
+
+const attemptsOf = (customerId, limit = 200) =>
+  db(`liuk_attempts?customer_id=eq.${enc(customerId)}&order=created_at.desc&limit=${limit}&select=mode,question_ids,answers,score,total,created_at`);
+
+function cleanAnswers(ids, raw) {
+  const out = {};
+  for (const id of ids) {
+    const v = raw?.[id];
+    if (Array.isArray(v)) out[id] = [...new Set(v.filter((n) => Number.isInteger(n) && n >= 0 && n < 4))].slice(0, 2);
+  }
+  return out;
+}
+
+const ACTIONS = {
+  // ---------- public ----------
+  'GET config': () => json({
+    supabaseUrl: process.env.SUPABASE_URL, supabaseKey: process.env.SUPABASE_PUBLISHABLE_KEY,
+    stripeKey: process.env.STRIPE_PUBLISHABLE_KEY || null, price: PRODUCT_LIUK.amount, mock: MOCK,
+  }, 200, { 'cache-control': 'public, max-age=300' }),
+
+  async 'GET free-mock'() {
+    return json({ questions: freeMock(await hiddenIds()).map(publicQ), minutes: MOCK.minutes, pass: MOCK.pass });
+  },
+
+  async 'GET quiz'(req, url) {
+    const ch = url.searchParams.get('chapter');
+    if (!CHAPTERS[ch]) return json({ error: 'Unknown chapter.' }, 400);
+    return json({ questions: chapterQuiz(ch, await hiddenIds()).map(publicQ) });
+  },
+
+  // Free scoring: only for the free mock or a chapter quiz, and never returns which answers were right.
+  async 'POST score'(req) {
+    const { kind, chapter, answers, seconds } = await readJson(req, 20000);
+    const hidden = await hiddenIds();
+    const set = kind === 'quiz' && CHAPTERS[chapter] ? chapterQuiz(chapter, hidden) : kind === 'free' ? freeMock(hidden) : null;
+    if (!set) return json({ error: 'Unknown test.' }, 400);
+    const ids = set.map((q) => q.id);
+    const r = score(ids, cleanAnswers(ids, answers));
+    return json({
+      right: r.right, total: r.total, pass: kind === 'free' ? r.right >= MOCK.pass : null,
+      seconds: Number.isFinite(seconds) ? Math.max(0, Math.round(seconds)) : null,
+      byChapter: r.byChapter.map(({ chapter: c, name, right, total }) => ({ chapter: c, name, right, total })),
+      topicsToReview: [...new Set(r.items.filter((i) => !i.right).map((i) => i.q.topic))].slice(0, 8),
+    });
+  },
+
+  async 'POST checkout'(req) {
+    const { embedded } = await readJson(req);
+    const origin = originOf(req);
+    const pk = process.env.STRIPE_PUBLISHABLE_KEY;
+    const useEmbedded = Boolean(embedded && pk);
+    const returnUrl = `${origin}/liuk/welcome?session_id={CHECKOUT_SESSION_ID}`;
+    const session = await stripe().checkout.sessions.create({
+      ...(useEmbedded ? { ui_mode: 'embedded_page', return_url: returnUrl }
+        : { success_url: returnUrl, cancel_url: `${origin}/life-in-the-uk-test?cancelled=1` }),
+      mode: 'payment', locale: 'en-GB', submit_type: 'pay',
+      line_items: [{ quantity: 1, price_data: {
+        currency: PRODUCT_LIUK.currency, unit_amount: PRODUCT_LIUK.amount, tax_behavior: 'inclusive',
+        product_data: { name: PRODUCT_LIUK.name, description: '12 months of access: 30+ timed mock tests, topic practice, explanations and a weak-topics study sheet. One-off payment, no subscription.' },
+      } }],
+      consent_collection: { terms_of_service: 'required' },
+      custom_text: { terms_of_service_acceptance: { message: CONSENT } },
+      metadata: { product: PRODUCT_LIUK.id },
+      payment_intent_data: { description: PRODUCT_LIUK.name, metadata: { product: PRODUCT_LIUK.id } },
+    });
+    return useEmbedded ? json({ clientSecret: session.client_secret, publishableKey: pk }) : json({ url: session.url });
+  },
+
+  // After payment: make sure access exists (in case the webhook is slow) and, once, hand back a sign-in link.
+  async 'GET session-status'(req, url) {
+    const id = url.searchParams.get('session_id') || '';
+    if (!/^cs_[A-Za-z0-9_]{10,200}$/.test(id)) return json({ error: 'Invalid session.' }, 400);
+    try {
+      const origin = originOf(req);
+      const { session, email, expiresAt } = await grantAccess(id, { origin });
+      let link = null;
+      if (session.metadata?.instant !== '1' && Date.now() / 1000 - session.created < 3600) {
+        link = await magicLink(email, `${origin}/auth/callback`);
+        await stripe().checkout.sessions.update(id, { metadata: { ...session.metadata, instant: '1' } });
+      }
+      return json({ paid: true, email, expiresAt, link });
+    } catch (e) {
+      if (e instanceof AccessError) return json({ paid: false, error: e.message }, 402);
+      throw e;
+    }
+  },
+
+  // Email a sign-in link. Same reply whether or not the email has access, so it can't be used to look people up.
+  async 'POST login'(req) {
+    const { email } = await readJson(req);
+    const clean = String(email || '').trim().toLowerCase();
+    if (!EMAIL_RE.test(clean)) return json({ error: 'Please enter a valid email address.' }, 400);
+    const c = await findCustomerByEmail(clean);
+    const ent = c && await activeEntitlement(c.id, PRODUCT_LIUK.id);
+    if (ent) {
+      const link = await magicLink(clean, `${originOf(req)}/auth/callback`);
+      await sendAccessLink({ to: clean, link, expiresAt: ent.expires_at, purchase: false });
+    }
+    return json({ ok: true });
+  },
+
+  async 'POST report'(req) {
+    const { id, comment } = await readJson(req);
+    const q = getQuestion(String(id || ''));
+    const text = String(comment || '').trim().slice(0, 1000);
+    if (!q) return json({ error: 'Unknown question.' }, 400);
+    if (text.length < 3) return json({ error: 'Please tell us what looks wrong.' }, 400);
+    const user = await authUser(req);
+    const customer = user && await customerForUser(user);
+    await db('question_reports', { method: 'POST', body: { question_id: q.id, comment: text, customer_id: customer?.id || null }, headers: { prefer: 'return=minimal' } });
+    try { await sendReportNotice({ id: q.id, question: q.question, comment: text, email: user?.email }); } catch (e) { console.error('[report email]', e); }
+    return json({ ok: true });
+  },
+
+  async 'POST subscribe'(req) {
+    const { email, consent, source, result } = await readJson(req);
+    const clean = String(email || '').trim().toLowerCase();
+    if (!EMAIL_RE.test(clean)) return json({ error: 'Please enter a valid email address.' }, 400);
+    if (consent !== true) return json({ error: 'Please tick the box to agree to receive emails.' }, 400);
+    const [row] = await db('email_subscribers?on_conflict=email', {
+      method: 'POST', body: { email: clean, source: String(source || 'liuk').slice(0, 40), consent_at: nowIso(), unsubscribed_at: null },
+      headers: { prefer: 'return=representation,resolution=merge-duplicates' },
+    });
+    const site = originOf(req);
+    const audience = process.env.RESEND_AUDIENCE_ID;
+    if (audience && process.env.RESEND_API_KEY) {
+      await fetch(`https://api.resend.com/audiences/${audience}/contacts`, {
+        method: 'POST', headers: { authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'content-type': 'application/json' },
+        body: JSON.stringify({ email: clean, unsubscribed: false }),
+      }).catch((e) => console.error('[audience]', e));
+    }
+    const r = result && Number.isInteger(result.right) && Number.isInteger(result.total) && result.total <= 24 ? result : null;
+    await sendResultAndPlan({ to: clean, result: r, unsubscribeUrl: `${site}/api/liuk?a=unsubscribe&token=${row.unsubscribe_token}`, site });
+    return json({ ok: true });
+  },
+
+  async 'GET unsubscribe'(req, url) {
+    const token = url.searchParams.get('token') || '';
+    let done = false;
+    if (/^[0-9a-f-]{36}$/i.test(token)) {
+      const rows = await db(`email_subscribers?unsubscribe_token=eq.${enc(token)}`, { method: 'PATCH', body: { unsubscribed_at: nowIso() } });
+      if (rows[0] && process.env.RESEND_AUDIENCE_ID && process.env.RESEND_API_KEY) {
+        await fetch(`https://api.resend.com/audiences/${process.env.RESEND_AUDIENCE_ID}/contacts/${enc(rows[0].email)}`, {
+          method: 'PATCH', headers: { authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'content-type': 'application/json' },
+          body: JSON.stringify({ unsubscribed: true }),
+        }).catch(() => {});
+      }
+      done = Boolean(rows[0]);
+    }
+    const msg = done ? 'You have been unsubscribed. You will not get any more emails from us.' : 'That unsubscribe link is not valid. Email info@bytespire.store and we will remove you.';
+    return new Response(`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Unsubscribe – Bytespire</title><body style="font-family:Manrope,Helvetica,Arial,sans-serif;max-width:520px;margin:60px auto;padding:0 16px;color:#101418"><h1>Bytespire</h1><p>${msg}</p><p><a href="/">Back to bytespire.store</a></p></body>`,
+      { headers: { 'content-type': 'text/html; charset=utf-8', 'x-robots-tag': 'noindex' } });
+  },
+
+  // ---------- signed-in, paid ----------
+  async 'GET me'(req) {
+    const a = await requireAccess(req); if (a.error) return a.error;
+    const p = progress(await attemptsOf(a.customer.id));
+    const { seenInMocks, mistakes, ...rest } = p;
+    return json({ email: a.customer.email, expiresAt: a.ent.expires_at, bankSize: bankSize(), mistakesCount: mistakes.length, seenCount: seenInMocks.length, ...rest });
+  },
+
+  async 'GET mock'(req) {
+    const a = await requireAccess(req); if (a.error) return a.error;
+    const p = progress(await attemptsOf(a.customer.id));
+    return json({ questions: paidMock(p.seenInMocks, await hiddenIds()).map(publicQ), minutes: MOCK.minutes, pass: MOCK.pass });
+  },
+
+  async 'GET practice'(req, url) {
+    const a = await requireAccess(req); if (a.error) return a.error;
+    let ch = url.searchParams.get('chapter');
+    if (ch === 'weak') ch = progress(await attemptsOf(a.customer.id)).weak[0] || 'history';
+    if (!CHAPTERS[ch]) return json({ error: 'Unknown chapter.' }, 400);
+    return json({ chapter: ch, name: CHAPTERS[ch], questions: topicPractice(ch, 12, await hiddenIds()).map(publicQ) });
+  },
+
+  async 'GET mistakes'(req) {
+    const a = await requireAccess(req); if (a.error) return a.error;
+    const hidden = await hiddenIds();
+    const ids = progress(await attemptsOf(a.customer.id)).mistakes.filter((id) => !hidden.has(id)).slice(0, 24);
+    return json({ questions: ids.map(getQuestion).filter(Boolean).map(publicQ) });
+  },
+
+  async 'POST submit'(req) {
+    const a = await requireAccess(req); if (a.error) return a.error;
+    const { mode, ids, answers, seconds } = await readJson(req, 20000);
+    if (!['mock', 'topic', 'mistakes'].includes(mode) || !Array.isArray(ids) || !ids.length || ids.length > MOCK.size) return json({ error: 'Invalid attempt.' }, 400);
+    const valid = [...new Set(ids.map(String))].filter((id) => getQuestion(id));
+    const given = cleanAnswers(valid, answers);
+    const r = score(valid, given);
+    await db('liuk_attempts', {
+      method: 'POST', headers: { prefer: 'return=minimal' },
+      body: { customer_id: a.customer.id, mode, question_ids: valid, answers: given, score: r.right, total: r.total, duration_seconds: Number.isFinite(seconds) ? Math.round(seconds) : null },
+    });
+    return json({
+      right: r.right, total: r.total, pass: mode === 'mock' && r.total === MOCK.size ? r.right >= MOCK.pass : null,
+      byChapter: r.byChapter,
+      items: r.items.map((i) => ({ ...answerQ(i.q), given: i.given, right: i.right })),
+    });
+  },
+
+  async 'POST study-sheet'(req) {
+    const a = await requireAccess(req); if (a.error) return a.error;
+    const p = progress(await attemptsOf(a.customer.id));
+    const missed = p.mistakes.map(getQuestion).filter(Boolean)
+      .sort((x, y) => (p.weak.indexOf(x.chapter) + 1 || 99) - (p.weak.indexOf(y.chapter) + 1 || 99));
+    const pdf = await buildStudySheet({
+      email: a.customer.email, date: new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }), progress: p, missed,
+    });
+    await sendStudySheet({ to: a.customer.email, pdf, weakNames: p.weak.map((c) => CHAPTERS[c]) });
+    return json({ ok: true, email: a.customer.email });
+  },
+};
+
+export default {
+  async fetch(request) {
+    const url = new URL(request.url);
+    const handler = ACTIONS[`${request.method} ${url.searchParams.get('a')}`];
+    if (!handler) return json({ error: 'Not found' }, 404);
+    try {
+      return await handler(request, url);
+    } catch (e) {
+      console.error('[liuk]', url.searchParams.get('a'), e);
+      return json({ error: 'Something went wrong. Please try again.' }, 500);
+    }
+  },
+};

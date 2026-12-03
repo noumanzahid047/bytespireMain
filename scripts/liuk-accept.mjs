@@ -5,7 +5,7 @@
 // dropped; pages that block automated fetches are listed for a manual look.
 // Usage: node scripts/liuk-accept.mjs content/liuk/drafts/<batch>.json
 import { readFileSync, writeFileSync } from 'node:fs';
-import { sourceDomain } from '../lib/liuk-bank.js';
+import { sourceDomain, shuffleOptions } from "../lib/liuk-bank.js";
 
 const input = process.argv[2];
 if (!input) { console.error('Usage: node scripts/liuk-accept.mjs <drafts.json>'); process.exit(1); }
@@ -49,7 +49,7 @@ for (const q of batch) {
   }
   if (bad.length) dropped.push({ id: q.id, reason: `quote not found on ${bad.join(', ')}` });
   else if (confirmedDomains.size < 2) dropped.push({ id: q.id, reason: 'fewer than 2 source sites' });
-  else accepted.push(q);
+  else accepted.push(shuffleOptions(q));
 }
 
 writeFileSync(bankFile, JSON.stringify([...bank, ...accepted], null, 2) + '\n');
