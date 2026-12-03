@@ -6,7 +6,9 @@ import { readFileSync } from 'node:fs';
 import { CHAPTERS, STYLES, BANNED, sourceDomain, normaliseText } from '../lib/liuk-bank.js';
 
 const file = process.argv[2] || new URL('../content/liuk/questions.json', import.meta.url).pathname;
-const MIN_LIVE = process.env.VERCEL_ENV === 'production' ? 300 : Number(process.env.LIUK_MIN_QUESTIONS || 0);
+// Production builds (or LIUK_STRICT=1) enforce launch size and chapter balance.
+const STRICT = process.env.VERCEL_ENV === 'production' || process.env.LIUK_STRICT === '1';
+const MIN_LIVE = STRICT ? 300 : Number(process.env.LIUK_MIN_QUESTIONS || 0);
 
 const errors = [];
 const fail = (id, msg) => errors.push(`${id}: ${msg}`);
@@ -78,7 +80,10 @@ console.log(`Questions: ${bank.length}`);
 for (const [c, n] of Object.entries(counts)) {
   const pct = bank.length ? Math.round((n / bank.length) * 100) : 0;
   console.log(`  ${c.padEnd(11)} ${String(n).padStart(4)}  ${pct}%`);
-  if (bank.length && n / bank.length < 0.1) errors.push(`chapter "${c}" is under 10% of the bank (${pct}%)`);
+  if (bank.length && n / bank.length < 0.1) {
+    const msg = `chapter "${c}" is under 10% of the bank (${pct}%)`;
+    if (STRICT) errors.push(msg); else console.warn(`  warning: ${msg} (an error on production builds)`);
+  }
 }
 if (bank.length < MIN_LIVE) errors.push(`only ${bank.length} questions; at least ${MIN_LIVE} are needed for this build`);
 

@@ -1186,5 +1186,1384 @@
         "accessed": "2026-12-03"
       }
     }
+  },
+  {
+    "id": "gov-e01",
+    "chapter": "government",
+    "topic": "Indictable offences",
+    "style": "multi2",
+    "question": "Which TWO of these offences must always be passed to the Crown Court?",
+    "options": [
+      "Murder",
+      "Robbery",
+      "A minor motoring offence",
+      "TV licence evasion"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "The most serious crimes, such as murder and robbery, cannot be finished in a magistrates' court and are sent to the Crown Court. Minor motoring offences and TV licence evasion stay with the magistrates.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/magistrates-courts/magistrates-court/",
+        "title": "About magistrates' courts - Courts and Tribunals Judiciary",
+        "quote": "Indictable-only offences, such as murder, manslaughter, rape and robbery. These must be heard at a Crown Court.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/courts",
+        "title": "Criminal courts - GOV.UK",
+        "quote": "Magistrates’ courts always pass the most serious crimes to the Crown Court, for example: murder rape robbery",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/courts",
+        "quote": "Magistrates’ courts always pass the most serious crimes to the Crown Court, for example: murder rape robbery",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-e02",
+    "chapter": "government",
+    "topic": "Legal adviser in magistrates' court",
+    "style": "single",
+    "question": "Magistrates do not need legal qualifications. Who advises them on the law during a hearing?",
+    "options": [
+      "A legal adviser",
+      "The jury foreperson",
+      "The prosecutor",
+      "A probation officer"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Because magistrates are trained volunteers rather than lawyers, a legal adviser in court tells them about the law and the correct procedure.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/magistrates/",
+        "title": "Magistrates - Courts and Tribunals Judiciary",
+        "quote": "As magistrates do not need to have legal qualifications, they are advised in court on matters of law, practice and procedure.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/become-magistrate",
+        "title": "Become a magistrate - GOV.UK",
+        "quote": "A legal adviser in the court gives advice on the law and makes sure the magistrates follow the right procedures.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/magistrates-courts/magistrates-court/",
+        "quote": "As magistrates do not need to have legal qualifications, they are advised in court on matters of law, practice and procedure.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-e03",
+    "chapter": "government",
+    "topic": "Crown Dependencies and the UK government",
+    "style": "single",
+    "question": "Which of these does the UK government look after for the Crown Dependencies?",
+    "options": [
+      "Their defence and international relations",
+      "Their local taxes",
+      "Their own courts of law",
+      "Their own elected assemblies"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The Crown Dependencies run most of their own affairs, including their assemblies, taxes and courts. The UK government handles defence and relations with other countries for them.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
+        "title": "Crown Dependencies: Jersey, Guernsey and the Isle of Man - GOV.UK",
+        "quote": "HM Government is responsible for the defence and international relations of the Islands.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "title": "Crown Dependencies | The Royal Family",
+        "quote": "the United Kingdom government is responsible for certain areas of policy such as defence and foreign affairs",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "quote": "The United Kingdom Government is responsible for the defence and international relations of the Island.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-e05",
+    "chapter": "government",
+    "topic": "What magistrates hear",
+    "style": "multi2",
+    "question": "Which TWO kinds of case can magistrates hear?",
+    "options": [
+      "Criminal cases",
+      "Family cases",
+      "Appeals to the Supreme Court",
+      "Disputes about the powers of the Scottish Parliament"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Magistrates can sit in a criminal court, a family court, or both. They do not deal with Supreme Court appeals or devolution disputes.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/become-magistrate",
+        "title": "Become a magistrate - GOV.UK",
+        "quote": "They can hear cases in the criminal court, the family court, or both.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/magistrates/",
+        "title": "Magistrates - Courts and Tribunals Judiciary",
+        "quote": "dealing with criminal and civil proceedings, or the Family Court, or both.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/become-magistrate",
+        "quote": "They can hear cases in the criminal court, the family court, or both.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-e06",
+    "chapter": "government",
+    "topic": "Where criminal cases begin",
+    "style": "truefalse",
+    "question": "Almost all criminal cases start in a magistrates' court.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Criminal cases normally begin in a magistrates' court. The most serious ones are then sent on to the Crown Court.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/magistrates-courts/magistrates-court/",
+        "title": "About magistrates' courts - Courts and Tribunals Judiciary",
+        "quote": "Virtually all criminal court cases start in a magistrates’ court",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/courts",
+        "title": "Criminal courts - GOV.UK",
+        "quote": "All criminal cases start in a magistrates’ court.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/crown-court/",
+        "quote": "Almost all cases start in the Magistrates’ court.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-e07",
+    "chapter": "government",
+    "topic": "UK Supreme Court",
+    "style": "single",
+    "question": "The UK Supreme Court is the final court of appeal for criminal cases from which parts of the UK?",
+    "options": [
+      "England, Wales and Northern Ireland",
+      "England and Wales only",
+      "Scotland and Northern Ireland only",
+      "All four nations"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "For civil cases the Supreme Court covers the whole UK. For criminal cases it covers England, Wales and Northern Ireland.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/organisations/supreme-court-of-the-united-kingdom",
+        "title": "Supreme Court of the United Kingdom - GOV.UK",
+        "quote": "final court of appeal in the UK for civil cases, and for criminal cases from England, Wales and Northern Ireland",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/the-supreme-court/",
+        "title": "The Supreme Court - Courts and Tribunals Judiciary",
+        "quote": "for the whole of the United Kingdom in civil cases, and for England, Wales and Northern Ireland in criminal cases",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/organisations/supreme-court-of-the-united-kingdom",
+        "quote": "final court of appeal in the UK for civil cases, and for criminal cases from England, Wales and Northern Ireland.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-e08",
+    "chapter": "government",
+    "topic": "Who hears magistrates' court cases",
+    "style": "multi2",
+    "question": "Which TWO can hear a case in a magistrates' court?",
+    "options": [
+      "Two or three magistrates",
+      "A district judge",
+      "A jury of twelve",
+      "A single High Court judge"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "A magistrates' court case is heard by a small bench of magistrates or by a district judge. There is no jury of twelve in that court.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/magistrates-courts/magistrates-court/",
+        "title": "About magistrates' courts - Courts and Tribunals Judiciary",
+        "quote": "Cases are either heard by two or three magistrates or by a District Judge.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/courts",
+        "title": "Criminal courts - GOV.UK",
+        "quote": "Cases are heard by either: 2 or 3 magistrates a district judge",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/magistrates-courts/magistrates-court/",
+        "quote": "Cases are either heard by two or three magistrates or by a District Judge.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-e09",
+    "chapter": "government",
+    "topic": "Sentencing in the Crown Court",
+    "style": "single",
+    "question": "In a Crown Court trial, who decides the sentence if the defendant is found guilty?",
+    "options": [
+      "The judge",
+      "The jury",
+      "The prosecutor",
+      "The court clerk"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The jury decides guilt, but sentencing is the judge's job.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/guidance/hmcts-whos-who-crown-court",
+        "title": "HMCTS who's who: Crown Court - GOV.UK",
+        "quote": "If the jury decides that the defendant is guilty, the judge will consider an appropriate sentence.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/crown-court/",
+        "title": "Crown Court - Courts and Tribunals Judiciary",
+        "quote": "giving the jury legal directions, and imposing sentence",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/guidance/hmcts-whos-who-crown-court",
+        "quote": "If the jury decides that the defendant is guilty, the judge will consider an appropriate sentence.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-e01",
+    "chapter": "values",
+    "topic": "Diwali meaning",
+    "style": "single",
+    "question": "Diwali, the Festival of Lights, represents the triumph of what?",
+    "options": [
+      "Good over evil",
+      "Harvest over famine",
+      "Summer over winter",
+      "Spring over autumn"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Diwali is celebrated by Hindus, Jains and Sikhs. It stands for good winning over evil and light over darkness.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/news/messages-for-diwali-2014",
+        "title": "Messages for Diwali 2014 - GOV.UK",
+        "quote": "signifies the spiritual victory of good over evil, light over darkness and knowledge over ignorance",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://blog.sciencemuseum.org.uk/happy-diwali/",
+        "title": "Happy Diwali - Science Museum Blog",
+        "quote": "represents the triumph of good over evil",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://blog.sciencemuseum.org.uk/happy-diwali/",
+        "quote": "represents the triumph of good over evil",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-e02",
+    "chapter": "values",
+    "topic": "Diwali's other name",
+    "style": "truefalse",
+    "question": "Diwali is also known as the Festival of Lights.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Diwali is often called the Festival of Lights, and lamps and candles are a big part of it.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/news/messages-for-diwali-2014",
+        "title": "Messages for Diwali 2014 - GOV.UK",
+        "quote": "Diwali, also known as Deepavali or the Festival of Lights",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://blog.sciencemuseum.org.uk/happy-diwali/",
+        "title": "Happy Diwali - Science Museum Blog",
+        "quote": "Diwali, also known as the Festival of Lights",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://blog.sciencemuseum.org.uk/happy-diwali/",
+        "quote": "Diwali, also known as the Festival of Lights",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-e01",
+    "chapter": "what-is-uk",
+    "topic": "St David's Day date",
+    "style": "single",
+    "question": "On which date is St David's Day, the national day of Wales, celebrated?",
+    "options": [
+      "1 March",
+      "17 March",
+      "23 April",
+      "30 November"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "St David's Day is on 1 March. The other dates are the saints' days of Ireland, England and Scotland.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://museum.wales/articles/1183/St-Davids-Day/",
+        "title": "St David's Day - Museum Wales",
+        "quote": "is celebrated every year on 1 March in honour of St David, the patron saint of Wales",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "title": "Designated days for Union Flag flying - GOV.UK",
+        "quote": "1 March: St David’s Day (in Wales)",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://museum.wales/articles/1183/St-Davids-Day/",
+        "quote": "is celebrated every year on 1 March in honour of St David, the patron saint of Wales.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-e02",
+    "chapter": "what-is-uk",
+    "topic": "National Service of Remembrance",
+    "style": "single",
+    "question": "Where is the National Service of Remembrance held each year on Remembrance Sunday?",
+    "options": [
+      "The Cenotaph in Whitehall, London",
+      "Westminster Abbey",
+      "St Paul's Cathedral",
+      "Buckingham Palace"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The main national ceremony takes place at the Cenotaph on Whitehall in London, with two minutes of silence at 11am.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/remembrance-events",
+        "title": "Remembrance events | The Royal Family",
+        "quote": "held annually on Remembrance Sunday at the Cenotaph in Whitehall, London",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/guidance/national-service-of-remembrance-sunday-9-november-2025",
+        "title": "National Service of Remembrance, Sunday 9 November 2025 - GOV.UK",
+        "quote": "the National Service of Remembrance will be held at the Cenotaph on Whitehall, London",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/guidance/national-service-of-remembrance-sunday-9-november-2025",
+        "quote": "the National Service of Remembrance will be held at the Cenotaph on Whitehall, London.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-e03",
+    "chapter": "what-is-uk",
+    "topic": "First Union Flag",
+    "style": "single",
+    "question": "The first Union Flag, created in 1606, combined the flags of which two countries?",
+    "options": [
+      "England and Scotland",
+      "England and Wales",
+      "Scotland and Ireland",
+      "England and Ireland"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The 1606 flag joined the crosses of St George (England) and St Andrew (Scotland). The Irish cross was added in 1801.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "title": "Designated days for Union Flag flying - GOV.UK",
+        "quote": "The first Union Flag was created in 1606 and combined the flags of England and Scotland",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/union-jack",
+        "title": "Union Jack | The Royal Family",
+        "quote": "After James I succeeded to the throne, it was combined with the cross of St Andrew in 1606.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/union-jack",
+        "quote": "it was combined with the cross of St Andrew in 1606.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-f01",
+    "chapter": "history",
+    "topic": "Battle of Hastings",
+    "style": "single",
+    "question": "After which 1066 battle did the Normans begin to govern England?",
+    "options": [
+      "Battle of Hastings",
+      "Battle of Bosworth",
+      "Battle of Culloden",
+      "Battle of Trafalgar"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "William of Normandy won at Hastings, and Norman rule of England followed. Bosworth, Culloden and Trafalgar all belong to other periods.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/normans",
+        "title": "The Normans | The Royal Family",
+        "quote": "The Normans came to govern England following one of the most famous battles in English history: the Battle of Hastings in 1066.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.english-heritage.org.uk/visit/places/1066-battle-of-hastings-abbey-and-battlefield/history-and-stories/history/significance/",
+        "title": "Significance of Battle Abbey and battlefield | English Heritage",
+        "quote": "the year in which William, Duke of Normandy, defeated England’s Saxon army, killed the king, Harold, and seized the throne",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/william-i-the-conqueror",
+        "quote": "defeated King Harold II at the battle of Hastings on 14th October 1066",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-f02",
+    "chapter": "history",
+    "topic": "Edward VIII abdication",
+    "style": "truefalse",
+    "question": "Edward VIII was never crowned, because he abdicated before his coronation could take place.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Edward VIII gave up the throne in December 1936, so the coronation preparations were never used for him.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-viii",
+        "title": "Edward VIII | Westminster Abbey",
+        "quote": "he was never crowned as he abdicated the throne on 10th December 1936 before the ceremony could take place",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/edward-viii",
+        "title": "Edward VIII (Jan-Dec 1936) | The Royal Family",
+        "quote": "On 10 December 1936, Edward VIII executed an Instrument of Abdication",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/edward-viii",
+        "quote": "Edward was never crowned; his reign lasted only 325 days.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-f03",
+    "chapter": "history",
+    "topic": "Hanoverian succession",
+    "style": "single",
+    "question": "Under which law did George, Elector of Hanover, inherit the British throne in 1714?",
+    "options": [
+      "Act of Settlement",
+      "Habeas Corpus Act",
+      "Great Reform Act",
+      "Act of Supremacy"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The Act of Settlement of 1701 passed the crown to the Protestant Hanoverians, so George became king when Queen Anne died.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/george-i",
+        "title": "George I (r. 1714-1727) | The Royal Family",
+        "quote": "inherited the throne under the Act of Settlement of 1701",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/george-i",
+        "title": "George I | Westminster Abbey",
+        "quote": "By the terms of the Act of Settlement he succeeded his second cousin Queen Anne",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/george-i",
+        "quote": "inherited the throne under the Act of Settlement of 1701",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-f04",
+    "chapter": "history",
+    "topic": "Edward VI",
+    "style": "single",
+    "question": "How old was Edward VI when he became king after the death of his father, Henry VIII?",
+    "options": [
+      "Nine",
+      "Sixteen",
+      "Twenty-one",
+      "Thirty"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Edward was a young boy when Henry VIII died, so a Regency governed on his behalf.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/edward-vi",
+        "title": "Edward VI (r.1547-1553) | The Royal Family",
+        "quote": "Edward VI became king at the age of nine upon the death of his father, Henry VIII",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-vi",
+        "title": "Edward VI | Westminster Abbey",
+        "quote": "He succeeded his father when he was just 9 years old",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/edward-vi",
+        "quote": "Edward VI became king at the age of nine upon the death of his father, Henry VIII",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-f05",
+    "chapter": "history",
+    "topic": "William and Mary",
+    "style": "single",
+    "question": "In 1689, on what basis were William and Mary offered the throne?",
+    "options": [
+      "As joint monarchs",
+      "Mary alone, with William as her adviser",
+      "William alone, with Mary as regent",
+      "As a temporary council of ministers"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "After James II fled, Parliament offered the crown to William and Mary together, so they ruled jointly.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/william-and-mary",
+        "title": "William III (r. 1689-1702) and Mary II (r. 1689-1694) | The Royal Family",
+        "quote": "William (reigned 1689-1702) and Mary (reigned 1689-94) were offered the throne as joint monarchs.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/mary-ii",
+        "title": "Mary II | Westminster Abbey",
+        "quote": "rule jointly with Mary as William III",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/william-and-mary",
+        "quote": "were offered the throne as joint monarchs",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-f06",
+    "chapter": "history",
+    "topic": "Henry VIII title",
+    "style": "single",
+    "question": "In 1521, which title did the Pope give to Henry VIII?",
+    "options": [
+      "Defender of the Faith",
+      "Supreme Head of the Church",
+      "Prince of Wales",
+      "Lord Protector"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Henry wrote a book against Martin Luther and was rewarded by the Pope with the title Defender of the Faith.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/henry-viii",
+        "title": "Henry VIII (r.1509-1547) | The Royal Family",
+        "quote": "in 1521 Henry was given the title 'Defender of the Faith' by the Pope",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-viii",
+        "title": "Henry VIII | Westminster Abbey",
+        "quote": "gained him the new title Fidei Defensor (Defender of the Faith)",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/henry-viii",
+        "quote": "in 1521 Henry was given the title 'Defender of the Faith' by the Pope",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-f07",
+    "chapter": "history",
+    "topic": "George III",
+    "style": "single",
+    "question": "Which monarch is widely remembered for losing the American colonies?",
+    "options": [
+      "George I",
+      "George II",
+      "George III",
+      "George IV"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The American colonies were lost during the long reign of George III.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/george-iii",
+        "title": "George III (r. 1760-1820) | The Royal Family",
+        "quote": "George III is widely remembered for two things: losing the American colonies and going mad.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/george-iii",
+        "title": "George III | Westminster Abbey",
+        "quote": "The loss of the American colonies was a great blow to the King",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/george-iii",
+        "quote": "George III is widely remembered for two things: losing the American colonies and going mad.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-f08",
+    "chapter": "history",
+    "topic": "Edward VII",
+    "style": "truefalse",
+    "question": "Edward VII was the eldest son of Queen Victoria and Prince Albert.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Edward VII, known as Bertie, was Victoria and Albert's eldest son and became king in 1901.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/edward-vii",
+        "title": "Edward VII (r.1901-1910) | The Royal Family",
+        "quote": "the eldest son and second child of Queen Victoria and Prince Albert",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-vii",
+        "title": "Edward VII | Westminster Abbey",
+        "quote": "the eldest son of Queen Victoria and Prince Albert",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/edward-vii",
+        "quote": "the eldest son and second child of Queen Victoria and Prince Albert",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-f09",
+    "chapter": "history",
+    "topic": "Charles II disasters",
+    "style": "multi2",
+    "question": "Which TWO disasters struck London during the reign of Charles II?",
+    "options": [
+      "The Great Plague",
+      "The Great Fire of London",
+      "The Black Death",
+      "The Blitz"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Plague hit London in 1665 and fire destroyed much of the city in 1666. The Black Death and the Blitz belong to other centuries.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/charles-ii",
+        "title": "Charles II | Westminster Abbey",
+        "quote": "The Great Plague in 1665 and the Great Fire of London the following year overshadowed his reign.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/royal-history/curatorial/londons-burning-samuel-pepys-great-fire-london",
+        "title": "‘London’s Burning’: Samuel Pepys and the Great Fire of London | Royal Museums Greenwich",
+        "quote": "Together with the epidemic of bubonic plague that hit the city the previous year, the Great Fire had an unimaginable impact",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/charles-ii",
+        "quote": "The Great Plague in 1665 and the Great Fire of London the following year overshadowed his reign.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-f10",
+    "chapter": "history",
+    "topic": "Mary I",
+    "style": "multi2",
+    "question": "Which TWO things did Mary I do as queen?",
+    "options": [
+      "She married Prince Philip of Spain",
+      "She revived Roman Catholic monastic life in England",
+      "She introduced the Book of Common Prayer",
+      "She took the title Supreme Head of the Church"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Mary married the Spanish prince Philip and began restoring Catholic monastic orders. The Prayer Book came under her brother Edward VI, and Mary dropped the Supreme Head title.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/mary-i",
+        "title": "Mary I (r.1553-1558) | The Royal Family",
+        "quote": "Mary's decision to marry Philip, King of Spain from 1556, in 1554 was very unpopular",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/mary-i",
+        "title": "Mary I (r.1553-1558) | The Royal Family",
+        "quote": "began the slow reintroduction of monastic orders",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/mary-i",
+        "title": "Mary I | Westminster Abbey",
+        "quote": "On 25th July 1554 in Winchester Cathedral she married Prince Philip of Spain",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/mary-i",
+        "title": "Mary I | Westminster Abbey",
+        "quote": "she did revive the Roman Catholic Benedictine monastery at Westminster for a few years",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/mary-i",
+        "quote": "began the slow reintroduction of monastic orders",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-f11",
+    "chapter": "history",
+    "topic": "George II",
+    "style": "single",
+    "question": "Which monarch was the last British sovereign to fight alongside his soldiers in battle, at Dettingen?",
+    "options": [
+      "George I",
+      "George II",
+      "George III",
+      "William IV"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "George II fought at Dettingen against the French. No later monarch led troops in the field.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/george-ii",
+        "title": "George II (r. 1727-1760) | The Royal Family",
+        "quote": "George II, at the age of 60, was the last British sovereign to fight alongside his soldiers",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/george-ii-and-caroline",
+        "title": "George II and Caroline | Westminster Abbey",
+        "quote": "the last English king to lead his troops in a battle, against the French at Dettingen",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/george-ii",
+        "quote": "was the last British sovereign to fight alongside his soldiers, at the Battle of Dettingen in 1743",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-f12",
+    "chapter": "history",
+    "topic": "Henry VII marriage",
+    "style": "single",
+    "question": "Henry VII's marriage to Elizabeth of York united which two royal houses?",
+    "options": [
+      "Lancaster and York",
+      "Tudor and Stuart",
+      "Norman and Saxon",
+      "Hanover and Windsor"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The marriage joined the rival Lancastrian and Yorkist families after the Wars of the Roses.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/henry-vii",
+        "title": "Henry VII (r. 1485-1509) | The Royal Family",
+        "quote": "In 1486 he married Elizabeth of York, eldest daughter of Edward IV, thus uniting the Houses of York and Lancaster",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-vii-and-elizabeth-of-york",
+        "title": "Henry VII and Elizabeth of York | Westminster Abbey",
+        "quote": "His marriage in January 1486 to Elizabeth of York united the Houses of Lancaster and York",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/henry-vii",
+        "quote": "thus uniting the Houses of York and Lancaster",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-f02",
+    "chapter": "society",
+    "topic": "Remembrance Sunday time",
+    "style": "single",
+    "question": "At what time does the National Service of Remembrance at the Cenotaph start?",
+    "options": [
+      "9am",
+      "11am",
+      "Midday",
+      "3pm"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The service starts at 11am, which is also when the two minutes of silence is observed.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/guidance/national-service-of-remembrance-sunday-9-november-2025",
+        "title": "National Service of Remembrance: Sunday 9 November 2025 - GOV.UK",
+        "quote": "Starting at 11am, the service will commemorate the contribution of British and Commonwealth military",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/remembrance-events",
+        "title": "Remembrance events | The Royal Family",
+        "quote": "holding two minutes' of silence at 11am",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/guidance/national-service-of-remembrance-sunday-9-november-2025",
+        "quote": "Starting at 11am, the service will commemorate",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-f03",
+    "chapter": "society",
+    "topic": "Diwali meaning",
+    "style": "single",
+    "question": "What does the festival of Diwali represent?",
+    "options": [
+      "The victory of good over evil",
+      "The start of the harvest",
+      "The end of winter",
+      "The memory of those killed in war"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Diwali, the Festival of Lights, stands for the triumph of good over evil and light over darkness.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://blog.sciencemuseum.org.uk/happy-diwali/",
+        "title": "Happy Diwali - Science Museum Blog",
+        "quote": "represents the triumph of good over evil",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/government/news/messages-for-diwali-2014",
+        "title": "Messages for Diwali 2014 - GOV.UK",
+        "quote": "signifies the spiritual victory of good over evil, light over darkness and knowledge over ignorance",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/news/messages-for-diwali-2014",
+        "quote": "signifies the spiritual victory of good over evil",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-f04",
+    "chapter": "society",
+    "topic": "Diwali length",
+    "style": "truefalse",
+    "question": "Diwali celebrations typically last for five days.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Diwali is a five-day festival, with preparations and rituals spread across that period.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://blog.sciencemuseum.org.uk/happy-diwali/",
+        "title": "Happy Diwali - Science Museum Blog",
+        "quote": "is a culmination of a five day celebration",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/government/news/messages-for-diwali-2014",
+        "title": "Messages for Diwali 2014 - GOV.UK",
+        "quote": "Preparations and rituals for Diwali typically extended over a 5 day period",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://blog.sciencemuseum.org.uk/happy-diwali/",
+        "quote": "a culmination of a five day celebration",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-f06",
+    "chapter": "society",
+    "topic": "Charles Darwin",
+    "style": "multi2",
+    "question": "Which TWO of these are linked to Charles Darwin?",
+    "options": [
+      "He sailed on HMS Beagle",
+      "He wrote On the Origin of Species",
+      "He designed the Clifton Suspension Bridge",
+      "He commanded the fleet at Trafalgar"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Darwin sailed on HMS Beagle and later wrote On the Origin of Species. The bridge was Brunel's work and Trafalgar was Nelson's battle.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/charles-darwin",
+        "title": "Charles Darwin | Westminster Abbey",
+        "quote": "sailed on the ship HMS Beagle in 1831 to South America and the Galapagos islands",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.english-heritage.org.uk/visit/places/home-of-charles-darwin-down-house/history/collection/ettys-box/",
+        "title": "Etty’s box: a Family Treasure at Down House | English Heritage",
+        "quote": "collected by Charles Darwin during the voyage of the HMS Beagle",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.english-heritage.org.uk/visit/places/home-of-charles-darwin-down-house/plan-your-visit/group-visits/",
+        "title": "Group visits to Down House, The Home of Charles Darwin | English Heritage",
+        "quote": "the country home where the scientist Charles Darwin wrote his world-changing book, On the Origin of Species",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/curatorial/200-years-hms-beagle-charles-darwin-galapagos-enduring-legacy",
+        "quote": "finally published in 1859 as On the Origin of Species",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-f07",
+    "chapter": "society",
+    "topic": "Isambard Kingdom Brunel",
+    "style": "multi2",
+    "question": "Which TWO projects did Isambard Kingdom Brunel design or engineer?",
+    "options": [
+      "The Clifton Suspension Bridge",
+      "The Great Western Railway",
+      "Tower Bridge",
+      "The Forth Bridge"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Brunel designed the Clifton Suspension Bridge and was chief engineer of the Great Western Railway. Tower Bridge and the Forth Bridge were built by other engineers.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/isambard-kingdom-brunel",
+        "title": "Isambard Kingdom Brunel | Westminster Abbey",
+        "quote": "best known as the designer of the Clifton suspension bridge near Bristol and engineer of the Great Western Railway",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/who-was-isambard-kingdom-brunel",
+        "title": "Who was Isambard Kingdom Brunel? | Royal Museums Greenwich",
+        "quote": "In 1830, he designed a 700 feet bridge to span across the Avon River",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/who-was-isambard-kingdom-brunel",
+        "title": "Who was Isambard Kingdom Brunel? | Royal Museums Greenwich",
+        "quote": "In 1833, Brunel was appointed as chief engineer of the Great Western Railway",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/isambard-kingdom-brunel",
+        "quote": "best known as the designer of the Clifton suspension bridge near Bristol and engineer of the Great Western Railway",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-f08",
+    "chapter": "society",
+    "topic": "Magistrates' courts",
+    "style": "truefalse",
+    "question": "Almost all criminal cases in England and Wales begin in a magistrates' court.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Most criminal cases start in a magistrates' court, and only the more serious ones are passed on to the Crown Court.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/become-magistrate",
+        "title": "Become a magistrate: What magistrates do - GOV.UK",
+        "quote": "Almost all criminal cases begin in a magistrates’ court.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/magistrates-courts/magistrates-court/",
+        "title": "About magistrates' courts - Courts and Tribunals Judiciary",
+        "quote": "Virtually all criminal court cases start in a magistrates’ court",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/become-magistrate",
+        "quote": "Almost all criminal cases begin in a magistrates’ court.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-f02",
+    "chapter": "what-is-uk",
+    "topic": "Crown Dependencies defence",
+    "style": "single",
+    "question": "Which government is responsible for the defence of the Crown Dependencies?",
+    "options": [
+      "The UK government",
+      "Each island's own parliament",
+      "The Scottish Government",
+      "The United Nations"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The islands run their own domestic affairs, but defence and international relations are handled by the UK government.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
+        "title": "Crown Dependencies: Jersey, Guernsey and the Isle of Man - GOV.UK",
+        "quote": "HM Government is responsible for the defence and international relations of the Islands",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "title": "Crown Dependencies | The Royal Family",
+        "quote": "the United Kingdom government is responsible for certain areas of policy such as defence and foreign affairs",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "quote": "The United Kingdom Government is responsible for the defence and international relations of the Island.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-f04",
+    "chapter": "what-is-uk",
+    "topic": "Lieutenant Governor",
+    "style": "single",
+    "question": "Who is the Crown's personal representative in each Crown Dependency?",
+    "options": [
+      "The Lieutenant Governor",
+      "The High Sheriff",
+      "The Prime Minister",
+      "The Speaker"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Each Crown Dependency has a Lieutenant Governor who represents the monarch personally.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
+        "title": "Crown Dependencies: Jersey, Guernsey and the Isle of Man - GOV.UK",
+        "quote": "the Lieutenant-Governor for each Crown Dependency is Her Majesty’s personal representative",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "title": "Crown Dependencies | The Royal Family",
+        "quote": "The Crown's personal representative is the Lieutenant Governor",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "quote": "The Crown's personal representative is the Lieutenant Governor",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-f05",
+    "chapter": "what-is-uk",
+    "topic": "St Patrick",
+    "style": "single",
+    "question": "In Northern Ireland, whose saint's day is marked on 17 March?",
+    "options": [
+      "St Patrick",
+      "St Andrew",
+      "St George",
+      "St David"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "St Patrick is the patron saint of Ireland, and his day falls on 17 March.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "title": "Union Flag flying guidance for UK government buildings - GOV.UK",
+        "quote": "17 March: St Patrick’s Day (in Northern Ireland)",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/union-jack",
+        "title": "Union Jack | The Royal Family",
+        "quote": "The cross saltire of St Patrick, patron saint of Ireland",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://blogs.fcdo.gov.uk/ukinnorthmacedonia/2015/03/01/dydd-hapus-gwyl-dewi-happy-st-davids-day/",
+        "quote": "17 March, 23 April and 30 November for St Patrick",
+        "accessed": "2026-12-03"
+      }
+    }
   }
 ]
