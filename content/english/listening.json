@@ -1,0 +1,220 @@
+[
+  {
+    "id": "b1-01", "level": "B1", "free": true, "title": "Booking a GP appointment",
+    "situation": "A patient phones her doctor's surgery.",
+    "speakers": { "A": "receptionist-f", "B": "caller-f" },
+    "lines": [
+      ["A", "Good morning, Riverside Surgery. How can I help?"],
+      ["B", "Hello. I'd like to make an appointment with a doctor, please. I've had a bad cough for about two weeks."],
+      ["A", "Can I have your name and date of birth?"],
+      ["B", "Yes, it's Amira Hassan, fourteenth of June, nineteen eighty-eight."],
+      ["A", "Thank you. The first appointment with Dr Patel is on Thursday at ten past eleven. Or you could see the nurse tomorrow at four."],
+      ["B", "I work on Thursday mornings, but I finish at three tomorrow. Can I see the nurse first?"],
+      ["A", "Of course. Four o'clock tomorrow with Nurse Collins. If the nurse thinks you need to see a doctor, she'll book that for you."],
+      ["B", "That's perfect. Do I need to bring anything?"],
+      ["A", "Just a list of any medicines you're taking. And please arrive five minutes early."],
+      ["B", "Great, thank you very much."]
+    ],
+    "questions": [
+      { "q": "Why does Amira want an appointment?", "options": ["She has had a cough for two weeks.", "She needs a new prescription.", "She hurt her back at work."], "correct": 0 },
+      { "q": "When will Amira go to the surgery?", "options": ["Thursday at 11:10", "Tomorrow at 4:00", "Tomorrow at 3:00"], "correct": 1 },
+      { "q": "What should she bring?", "options": ["Her passport", "A letter from her employer", "A list of her medicines"], "correct": 2 }
+    ]
+  },
+  {
+    "id": "b1-02", "level": "B1", "free": true, "title": "A train announcement",
+    "situation": "An announcement at a railway station.",
+    "speakers": { "A": "announcer-m" },
+    "lines": [
+      ["A", "Platform three for the ten forty-five service to Manchester Piccadilly. This train is running approximately twenty minutes late because of a signal problem near Stockport. We apologise for the delay."],
+      ["A", "Passengers travelling to Sheffield should change at Stockport. The first two coaches of this train are for first class passengers only. The buffet car is closed today, but drinks and snacks are available from the shop near the main entrance."],
+      ["A", "Please keep your belongings with you at all times. Thank you."]
+    ],
+    "questions": [
+      { "q": "Why is the train late?", "options": ["There is a problem with a signal.", "The weather is bad.", "There are not enough staff."], "correct": 0 },
+      { "q": "What should passengers going to Sheffield do?", "options": ["Wait for the next train.", "Change trains at Stockport.", "Go to platform four."], "correct": 1 },
+      { "q": "Where can passengers buy food and drinks?", "options": ["In the buffet car", "On platform three", "In the shop near the main entrance"], "correct": 2 }
+    ]
+  },
+  {
+    "id": "b1-03", "level": "B1", "free": false, "title": "Reporting a problem to the council",
+    "situation": "A resident calls the local council about rubbish collection.",
+    "speakers": { "A": "council-m", "B": "caller-f" },
+    "lines": [
+      ["A", "Hello, you're through to Westfield Council waste services. My name's Tom."],
+      ["B", "Hi Tom. Our recycling bin wasn't collected this week. It was supposed to be Monday."],
+      ["A", "I'm sorry about that. What's your address, please?"],
+      ["B", "Twenty-two Oak Road."],
+      ["A", "Thanks. Yes, I can see the lorry broke down on Monday, so some streets were missed. We'll collect your bin on Wednesday instead."],
+      ["B", "OK. Should I leave it outside now?"],
+      ["A", "Please put it out by seven o'clock on Wednesday morning. And if it's very full, you can put extra cardboard next to the bin, but please flatten it first."],
+      ["B", "Thanks, that's really helpful."]
+    ],
+    "questions": [
+      { "q": "Why wasn't the bin collected?", "options": ["The bin was in the wrong place.", "The collection lorry broke down.", "It was a bank holiday."], "correct": 1 },
+      { "q": "When will the bin be collected?", "options": ["Monday", "Tuesday", "Wednesday"], "correct": 2 },
+      { "q": "What can she do with extra cardboard?", "options": ["Flatten it and put it next to the bin.", "Take it to the council office.", "Put it in the general waste bin."], "correct": 0 }
+    ]
+  },
+  {
+    "id": "b1-04", "level": "B1", "free": false, "title": "Starting a new job",
+    "situation": "A manager talks to a new employee on his first day.",
+    "speakers": { "A": "manager-f", "B": "worker-m" },
+    "lines": [
+      ["A", "Welcome to the team, Daniel. Did you find the building OK?"],
+      ["B", "Yes, thanks. I came by bus. It only took twenty minutes."],
+      ["A", "Good. So, this week you'll work with Sophie. She'll show you how the stock system works. Your hours are eight till four, with half an hour for lunch."],
+      ["B", "Is there a canteen?"],
+      ["A", "There isn't a canteen, but there's a kitchen on the first floor with a fridge and a microwave. Most people bring their own lunch."],
+      ["B", "And when do I get my uniform?"],
+      ["A", "It should arrive on Wednesday. Until then, just wear dark trousers and a plain top. Oh, and on Friday afternoon we have a short team meeting. It's a good chance to meet everyone."]
+    ],
+    "questions": [
+      { "q": "Who will help Daniel this week?", "options": ["The manager", "Sophie", "A trainer from another office"], "correct": 1 },
+      { "q": "What is true about lunch?", "options": ["There is a canteen on the first floor.", "Lunch is one hour long.", "Most staff bring their own food."], "correct": 2 },
+      { "q": "What should Daniel wear until Wednesday?", "options": ["Dark trousers and a plain top", "His uniform", "Smart clothes and a tie"], "correct": 0 }
+    ]
+  },
+  {
+    "id": "b1-05", "level": "B1", "free": false, "title": "Joining the library",
+    "situation": "A man asks about joining his local library.",
+    "speakers": { "A": "librarian-f", "B": "visitor-m" },
+    "lines": [
+      ["A", "Hello, can I help you?"],
+      ["B", "Yes, I'd like to join the library. What do I need?"],
+      ["A", "It's free to join. We just need something with your name and current address on it, like a bank letter or a council tax bill."],
+      ["B", "I have a bank letter here. How many books can I borrow?"],
+      ["A", "Up to twelve at a time, for three weeks. You can renew them online if you need longer."],
+      ["B", "Do you have English conversation groups? I'd like to practise speaking."],
+      ["A", "Yes, there's a free conversation club every Tuesday evening at six thirty, in the room upstairs. You don't need to book. Just come along."]
+    ],
+    "questions": [
+      { "q": "What does he need to join the library?", "options": ["A photo and a fee", "Proof of his name and address", "A letter from his employer"], "correct": 1 },
+      { "q": "How long can he keep the books?", "options": ["Three weeks", "Two weeks", "Twelve days"], "correct": 0 },
+      { "q": "What is true about the conversation club?", "options": ["You need to book a place.", "It costs a small fee.", "It meets on Tuesday evenings."], "correct": 2 }
+    ]
+  },
+  {
+    "id": "b1-06", "level": "B1", "free": false, "title": "Weekend plans",
+    "situation": "Two neighbours talk about the weekend.",
+    "speakers": { "A": "neighbour-f", "B": "neighbour-m" },
+    "lines": [
+      ["A", "Hi Raj! Are you doing anything nice this weekend?"],
+      ["B", "We wanted to go to the coast on Saturday, but the forecast says it's going to rain all day."],
+      ["A", "Oh, that's a shame. Why don't you come to the street party on Sunday instead? It starts at midday."],
+      ["B", "That sounds fun. Should we bring anything?"],
+      ["A", "Everyone's bringing some food to share. And if you have a folding table, that would be really useful."],
+      ["B", "We've got one in the garage. I'll bring it, and my wife makes a great rice dish."],
+      ["A", "Perfect. The road will be closed to cars from ten, so park on Elm Street if you go out."]
+    ],
+    "questions": [
+      { "q": "Why might Raj not go to the coast?", "options": ["His car is broken.", "It is going to rain.", "He has to work."], "correct": 1 },
+      { "q": "What will Raj bring to the party?", "options": ["Drinks and chairs", "A cake", "A folding table and a rice dish"], "correct": 2 },
+      { "q": "Where should people park on Sunday?", "options": ["On Elm Street", "In the garage", "On their own road"], "correct": 0 }
+    ]
+  },
+  {
+    "id": "b2-01", "level": "B2", "free": true, "title": "Working from home: two views",
+    "situation": "Two colleagues discuss a plan to work from the office more often.",
+    "speakers": { "A": "colleague-f", "B": "colleague-m" },
+    "lines": [
+      ["A", "Have you seen the email about coming into the office three days a week from next month?"],
+      ["B", "I have. Honestly, I'm not against it. I've found it quite hard to switch off at home. The kitchen table has basically become my desk."],
+      ["A", "I see your point, but for me it's the commute. It's over an hour each way, and the train fares went up again in January. Three days a week adds up to a lot of money."],
+      ["B", "That's fair. Did you see they're offering to cover part of the travel costs for people who live further away?"],
+      ["A", "Only for the first six months, though. After that, we're on our own. I'd rather they let each team decide what works for them."],
+      ["B", "Maybe raise that at Thursday's meeting. I doubt you're the only one who feels that way."]
+    ],
+    "questions": [
+      { "q": "Why does the man partly support the new plan?", "options": ["He finds it hard to separate work and home.", "His train journey is short.", "He wants to meet his manager more often."], "correct": 0 },
+      { "q": "What is the woman's main concern?", "options": ["She does not like her colleagues.", "The cost and time of travelling.", "The office is too noisy."], "correct": 1 },
+      { "q": "What does the woman think would be better?", "options": ["Everyone working from home every day", "Moving to an office nearer her home", "Letting each team choose its own arrangement"], "correct": 2 }
+    ]
+  },
+  {
+    "id": "b2-02", "level": "B2", "free": true, "title": "A local radio report",
+    "situation": "A short report on local radio about a new cycle lane.",
+    "speakers": { "A": "presenter-f", "B": "resident-m" },
+    "lines": [
+      ["A", "Work on the new cycle lane along Station Road finished last week, and opinion in the town seems divided. Supporters say it will make cycling to school safer, while some shop owners worry that losing parking spaces will drive customers away. I spoke to one local café owner."],
+      ["B", "Look, I've got nothing against cyclists. Half my regulars arrive on bikes. But we've lost eight parking spaces outside, and older customers in particular tell me they can't walk far from the car park. If trade drops over the next few months, some of us will struggle."],
+      ["A", "The council says it will review the scheme after a year, using traffic counts and feedback from residents. A public consultation opens online next Monday."]
+    ],
+    "questions": [
+      { "q": "What is the café owner's attitude towards cyclists?", "options": ["He is strongly against them.", "He is not opposed to them.", "He wants them to use another road."], "correct": 1 },
+      { "q": "What is he worried about?", "options": ["Fewer customers because of lost parking", "Noise from the building work", "Higher rents in the town centre"], "correct": 0 },
+      { "q": "What will happen next Monday?", "options": ["The cycle lane will be removed.", "Traffic will be counted for the first time.", "People can start giving their views online."], "correct": 2 }
+    ]
+  },
+  {
+    "id": "b2-03", "level": "B2", "free": false, "title": "A complaint about a delivery",
+    "situation": "A customer calls an online shop about a late order.",
+    "speakers": { "A": "agent-m", "B": "customer-f" },
+    "lines": [
+      ["A", "Thanks for holding. How can I help today?"],
+      ["B", "I ordered a washing machine ten days ago, paid for next-day delivery, and it still hasn't arrived. I've taken two days off work to wait in for it."],
+      ["A", "I'm really sorry. I can see the order was sent to our partner warehouse by mistake, which caused the delay. It's now with the courier and due on Friday."],
+      ["B", "Friday's no good, I'm working. And frankly, I'd like the delivery charge refunded, given it clearly wasn't next day."],
+      ["A", "That's completely reasonable. I'll refund the delivery charge now, and I can rebook delivery for Saturday morning between eight and twelve at no extra cost. Would that work?"],
+      ["B", "Saturday's fine. Will I get confirmation?"],
+      ["A", "You'll receive an email within the hour, and a text with a one-hour slot on the morning itself."]
+    ],
+    "questions": [
+      { "q": "What caused the delay?", "options": ["The washing machine was out of stock.", "The order went to the wrong warehouse.", "The customer gave the wrong address."], "correct": 1 },
+      { "q": "What does the agent agree to do?", "options": ["Refund the delivery charge and deliver on Saturday", "Cancel the order and refund everything", "Deliver on Friday with a discount"], "correct": 0 },
+      { "q": "How will she find out the exact delivery time?", "options": ["She must call the courier.", "It is in the email.", "By text on the day of delivery."], "correct": 2 }
+    ]
+  },
+  {
+    "id": "b2-04", "level": "B2", "free": false, "title": "Choosing a secondary school",
+    "situation": "Two parents talk about which school to choose for their son.",
+    "speakers": { "A": "parent-f", "B": "parent-m" },
+    "lines": [
+      ["A", "So, are you still leaning towards Hillcrest?"],
+      ["B", "I think so. The exam results are better, and Sam really liked the science labs when we visited."],
+      ["A", "True, but it's two buses away. Greenfield is a ten-minute walk, and most of his friends are going there. I don't want him to feel isolated in his first year."],
+      ["B", "I hadn't thought about friends as much as I should have. Although he'd make new ones quickly, wouldn't he?"],
+      ["A", "Probably. What about asking him to spend a taster day at both? Then he can tell us how each one actually feels."],
+      ["B", "Good idea. The deadline for applications isn't until the end of October, so there's still time."]
+    ],
+    "questions": [
+      { "q": "Why does the father prefer Hillcrest?", "options": ["It is closer to home.", "Its results and facilities seem better.", "Sam's friends are going there."], "correct": 1 },
+      { "q": "What worries the mother about Hillcrest?", "options": ["Sam might feel lonely there.", "The fees are too high.", "The science labs are old."], "correct": 0 },
+      { "q": "What do they decide to do?", "options": ["Apply to Greenfield immediately.", "Ask a teacher for advice.", "Let Sam try a day at each school."], "correct": 2 }
+    ]
+  },
+  {
+    "id": "b2-05", "level": "B2", "free": false, "title": "A talk about volunteering",
+    "situation": "A volunteer coordinator speaks at a community meeting.",
+    "speakers": { "A": "speaker-f" },
+    "lines": [
+      ["A", "Thank you all for coming. A lot of people tell me they'd love to volunteer but simply don't have the time. What I'd say is that even two hours a month makes a real difference."],
+      ["A", "At the food bank, for instance, our busiest period is the first week of every month, so that's when we need people most. We also need drivers, and you don't need any experience, just a clean licence."],
+      ["A", "Volunteering isn't only about helping others, either. Many of our volunteers say it's improved their confidence, and several have gone on to find paid work using the skills they picked up here. If you're interested, fill in one of the short forms at the back, and I'll call you within a week."]
+    ],
+    "questions": [
+      { "q": "What is the speaker's main point about time?", "options": ["Volunteers must commit to every weekend.", "A small amount of time is still valuable.", "Only retired people have time to volunteer."], "correct": 1 },
+      { "q": "When does the food bank most need help?", "options": ["In the first week of each month", "At weekends", "During school holidays"], "correct": 0 },
+      { "q": "What benefit of volunteering does she mention?", "options": ["Free food", "Travel expenses", "Better confidence and job skills"], "correct": 2 }
+    ]
+  },
+  {
+    "id": "b2-06", "level": "B2", "free": false, "title": "Renting a flat",
+    "situation": "A tenant speaks to a letting agent about a problem in her flat.",
+    "speakers": { "A": "agent-f", "B": "tenant-f" },
+    "lines": [
+      ["A", "Hello, Parkside Lettings, Joanna speaking."],
+      ["B", "Hi, it's Lin from flat four, Mill Court. I reported a leak under the bathroom sink three weeks ago, and nobody has come to fix it. It's getting worse, and now there's damp on the wall."],
+      ["A", "I'm sorry, I can see your report, but it seems it wasn't passed on to the plumber. That's our mistake."],
+      ["B", "I appreciate you saying that, but I'm worried about mould. My daughter has asthma."],
+      ["A", "Understood. I'll mark it as urgent. A plumber can come tomorrow afternoon, and once the leak's fixed, we'll arrange for someone to treat the damp within a fortnight."],
+      ["B", "Could you put that in writing, please?"],
+      ["A", "Of course. I'll email you the details today, with both appointments."]
+    ],
+    "questions": [
+      { "q": "Why hasn't the leak been fixed?", "options": ["The plumber was ill.", "The tenant reported it to the wrong person.", "The agency did not pass on the report."], "correct": 2 },
+      { "q": "Why is Lin particularly worried?", "options": ["Her daughter has a health condition.", "She is moving out soon.", "The rent has gone up."], "correct": 0 },
+      { "q": "What does Lin ask the agent to do?", "options": ["Reduce the rent", "Confirm the plan by email", "Send a different plumber"], "correct": 1 }
+    ]
+  }
+]

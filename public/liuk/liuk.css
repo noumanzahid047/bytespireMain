@@ -107,3 +107,8 @@ nav[aria-label=Breadcrumb] a{padding:0;text-decoration:underline;text-underline-
 .tq details p{margin:8px 0 0}
 @media(max-width:640px){.cmp{font-size:13px}.cmp th,.cmp td{padding:8px 6px;hyphens:auto;-webkit-hyphens:auto}}
 .sources ul{padding-left:18px}.sources li{margin-bottom:4px}
+.lt audio{width:100%;margin:6px 0 4px}
+.lt-qs{padding-left:20px;margin:12px 0 0}.lt-q{margin:0 0 14px}.lt-q p{margin:0 0 6px;font-weight:700}
+.lt-q label.ok span{font-weight:700;text-decoration:underline;text-decoration-color:#2e9e5b;text-decoration-thickness:3px}
+.lt-q label.no span{text-decoration:line-through}
+.lt-transcript p{margin:8px 0 0}

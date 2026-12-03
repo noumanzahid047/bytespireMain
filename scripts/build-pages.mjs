@@ -58,7 +58,7 @@ const faqHtml = (faqs) => `<section aria-labelledby="faq-h" class="faq"><h2 id="
 ${faqs.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${a}</p></details>`).join('\n')}
 </section>`;
 
-function page({ path, title, desc, h1, crumbs = [], body, faqs = [], ld = [], quiz = null, isGuide = true, ogTitle }) {
+function page({ path, title, desc, h1, crumbs = [], body, faqs = [], ld = [], quiz = null, isGuide = true, ogTitle, js = [] }) {
   const url = `${SITE}${path}`;
   const graph = [ORG];
   if (crumbs.length) {
@@ -118,7 +118,7 @@ ${faqs.length ? faqHtml(faqs) : ''}
   </div>
   <p class="legal">Bytespire is a trading name of Bytespire Ltd, registered in England and Wales, company number 17453521. Registered office: Office 21156, 182–184 High Street North, London E6 2JA. VAT number GB 532 2910 17. © 2026 Bytespire Ltd.</p>
 </div></footer>
-${quiz ? '<script src="/liuk/quiz.js" defer></script>\n<script src="/liuk/chapter.js" defer></script>\n' : ''}<script src="/liuk/buy.js" defer></script>
+${quiz ? '<script src="/liuk/quiz.js" defer></script>\n<script src="/liuk/chapter.js" defer></script>\n' : ''}${js.map((f) => `<script src="${f}" defer></script>\n`).join('')}<script src="/liuk/buy.js" defer></script>
 <script src="/track.js" defer></script>
 </body>
 </html>
@@ -554,7 +554,7 @@ ${guideLinks()}`,
 // ---------- English test guides ----------
 const ENGLISH_CRUMB = { name: 'English test for ILR and citizenship', path: ENGLISH_HUB };
 const englishNext = (current) => `<nav class="card guides" aria-labelledby="eng-h"><h2 id="eng-h">English test guides</h2><ul>
-${[{ slug: '', name: 'Which English test do I need? (overview)' }, ...ENGLISH_PAGES].filter((x) => x.slug !== current)
+${[{ slug: '', name: 'Which English test do I need? (overview)' }, { slug: 'listening-practice', name: 'Free B1 and B2 listening practice' }, ...ENGLISH_PAGES].filter((x) => x.slug !== current)
   .map((x) => `  <li><a href="${x.slug ? `${ENGLISH_HUB}/${x.slug}` : ENGLISH_HUB}">${esc(x.name)}</a></li>`).join('\n')}
 </ul></nav>`;
 const liukCard = `<div class="card"><h2>Also taking the Life in the UK test?</h2>
@@ -563,6 +563,35 @@ const englishPage = (e) => page({
   path: `${ENGLISH_HUB}/${e.slug}`, title: e.title, desc: e.desc, h1: e.h1, crumbs: [HUB, ENGLISH_CRUMB], faqs: e.faqs,
   body: `${e.body}\n${e.sources}\n${liukCard}\n${englishNext(e.slug)}`,
 });
+// Listening practice: the free tasks are public; the rest ship with the paid English pack.
+const LISTENING = JSON.parse(readFileSync(new URL('../content/english/listening.json', import.meta.url), 'utf8'));
+const listeningTask = (t) => `<section class="card lt" id="${t.id}" aria-labelledby="${t.id}-h">
+  <h3 id="${t.id}-h">${t.level}: ${esc(t.title)}</h3>
+  <p class="small muted">${esc(t.situation)}</p>
+  <audio controls preload="none" src="/english/audio/${t.id}.mp3"></audio>
+  <ol class="lt-qs">${t.questions.map((q, qi) => `<li class="lt-q" data-a="${q.correct}"><p>${esc(q.q)}</p>${q.options.map((o, oi) => `<label class="check"><input type="radio" name="${t.id}-${qi}" value="${oi}"><span>${esc(o)}</span></label>`).join('')}</li>`).join('')}</ol>
+  <p><button type="button" class="btn pri lt-check">Check my answers</button> <span class="lt-score" role="status"></span></p>
+  <details class="lt-transcript"><summary>Show the transcript</summary>${t.lines.map(([who, text]) => `<p>${Object.keys(t.speakers).length > 1 ? `<strong>${who === 'A' ? 'Speaker 1' : 'Speaker 2'}:</strong> ` : ''}${esc(text)}</p>`).join('')}</details>
+</section>`;
+const listeningPage = () => {
+  const free = LISTENING.filter((t) => t.free), more = LISTENING.filter((t) => !t.free);
+  return page({
+    path: `${ENGLISH_HUB}/listening-practice`, title: 'Free B1 and B2 English Listening Practice (UK)',
+    desc: 'Free B1 and B2 English listening practice for ILR and citizenship: everyday UK conversations and announcements, with questions and transcripts.',
+    h1: 'Free B1 and B2 English listening practice', crumbs: [HUB, ENGLISH_CRUMB], js: ['/liuk/listening.js'],
+    body: `<p>Practise understanding everyday spoken English: phone calls, announcements and conversations like the ones in UK English speaking and listening tests. Listen, answer the questions, then check your answers and read the transcript.</p>
+<p class="small muted">Tip: listen once without pausing, answer the questions, then listen again to check. The recordings use AI-generated voices with British accents. These are practice tasks written by us, not real test questions.</p>
+<h2>B1 practice</h2>
+${free.filter((t) => t.level === 'B1').map(listeningTask).join('\n')}
+<h2>B2 practice</h2>
+${free.filter((t) => t.level === 'B2').map(listeningTask).join('\n')}
+<div class="card"><h2>More listening tasks coming soon</h2>
+<p>${more.length} more B1 and B2 tasks, including ${more.slice(0, 3).map((t) => esc(t.title.toLowerCase())).join(', ')} and more, are coming with our English speaking practice. See the <a href="${ENGLISH_HUB}">guide to the English test for ILR and citizenship</a> meanwhile.</p></div>
+${liukCard}
+${englishNext('listening-practice')}`,
+  });
+};
+
 const englishHub = () => page({
   path: ENGLISH_HUB, title: ENGLISH_HUB_PAGE.title, desc: ENGLISH_HUB_PAGE.desc, h1: ENGLISH_HUB_PAGE.h1, crumbs: [HUB], faqs: ENGLISH_HUB_PAGE.faqs,
   body: `${ENGLISH_HUB_PAGE.body}\n${ENGLISH_HUB_PAGE.sources}\n${liukCard}\n${englishNext('')}`,
@@ -579,6 +608,7 @@ const out = [
   ...TOPICS.map((t) => [`life-in-the-uk-test/questions/${t.slug}.html`, topicPage(t)]),
   ['life-in-the-uk-test/english.html', englishHub()],
   ...ENGLISH_PAGES.map((e) => [`life-in-the-uk-test/english/${e.slug}.html`, englishPage(e)]),
+  ['life-in-the-uk-test/english/listening-practice.html', listeningPage()],
 ];
 for (const [file, html] of out) {
   mkdirSync(dirname(join(pub, file)), { recursive: true });
@@ -597,6 +627,7 @@ const PUBLIC = [
   ...TOPICS.map((t) => [`/life-in-the-uk-test/questions/${t.slug}`, `Free practice questions with answers: ${t.name}.`]),
   [ENGLISH_HUB, 'Which English test you need for UK settlement (ILR) or citizenship, B1 and B2, with the approved tests compared.'],
   ...ENGLISH_PAGES.map((e) => [`${ENGLISH_HUB}/${e.slug}`, e.desc]),
+  [`${ENGLISH_HUB}/listening-practice`, 'Free B1 and B2 English listening practice with questions and transcripts.'],
   ['/life-in-the-uk-test/how-we-write-questions', 'How Bytespire writes and checks its Life in the UK practice questions.'],
   ['/fitness-age', 'Free fitness age test with an optional detailed report.'],
   ['/about', 'About Bytespire Ltd, a UK company, with contact details.'],
