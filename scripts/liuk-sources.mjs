@@ -65,6 +65,22 @@ try {
 
 // 1b. Hand-picked pages for thinly covered topics (values, society, government, people).
 const EXTRA = [
+  // Values: second sites beyond gov.uk (Electoral Commission blocks automated fetches).
+  "https://www.judiciary.uk/about-the-judiciary/our-justice-system/three-is/",
+  "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/independence/",
+  "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/justice-sys-and-constitution/",
+  "https://www.gov.scot/policies/human-rights/",
+  "https://www.gov.scot/policies/equality/",
+  "https://www.gov.scot/policies/race-equality/",
+  "https://www.gov.scot/policies/gender-equality/",
+  "https://www.gov.scot/policies/community-empowerment/",
+  "https://www.gov.wales/human-rights",
+  "https://www.gov.wales/equality",
+  "https://www.gov.wales/volunteering",
+  "https://www.senedd.wales/how-we-work/",
+  "https://www.parliament.scot/about/how-parliament-works/parliament-and-government",
+  "https://www.parliament.scot/about/how-parliament-works",
+  "https://www.royal.uk/the-role-of-the-monarchy",
   "https://www.bbc.co.uk/history/historic_figures/alfred_the_great.shtml",
   "https://www.bbc.co.uk/history/historic_figures/arkwright_richard.shtml",
   "https://www.bbc.co.uk/history/historic_figures/austen_jane.shtml",

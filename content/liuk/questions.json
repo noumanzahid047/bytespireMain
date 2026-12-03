@@ -4888,5 +4888,2732 @@
         "accessed": "2026-12-03"
       }
     }
+  },
+  {
+    "id": "val-k01",
+    "chapter": "values",
+    "topic": "Freedom of belief and religion",
+    "style": "single",
+    "question": "According to government guidance on British values, what is true of the freedom to hold other faiths and beliefs?",
+    "options": [
+      "It applies only in private, never in public",
+      "It is protected in law",
+      "It must be approved by the local council first",
+      "It is allowed only for members of the established church"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Government guidance says people should understand that the freedom to hold other faiths and beliefs is protected by law. This is part of the British value of mutual respect and tolerance.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/news/guidance-on-promoting-british-values-in-schools-published",
+        "title": "Guidance on promoting British values in schools published - GOV.UK",
+        "quote": "an understanding that the freedom to hold other faiths and beliefs is protected in law",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/kings-remarks-faith-leaders",
+        "title": "The King's remarks to Faith Leaders | The Royal Family",
+        "quote": "This diversity is not just enshrined in the laws of our country",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/news/guidance-on-promoting-british-values-in-schools-published",
+        "quote": "an understanding that the freedom to hold other faiths and beliefs is protected in law",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-k02",
+    "chapter": "values",
+    "topic": "Right to a fair hearing and appeal",
+    "style": "single",
+    "question": "Which of these is described as the most obvious way that judges are held accountable for their decisions?",
+    "options": [
+      "Judges being dismissed whenever a newspaper criticises a sentence",
+      "Judges being elected by voters every five years",
+      "People's right to appeal against a judicial decision",
+      "Judges needing the Prime Minister's approval for each ruling"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "If someone believes a court got a decision wrong, they can appeal to a higher court. The judiciary says this is the most obvious way judges are held to account, and it is part of fair treatment under the law.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/the-judiciary-the-government-and-the-constitution/jud-acc-ind/",
+        "title": "Judicial accountability and independence - Courts and Tribunals Judiciary",
+        "quote": "The most obvious way judges are accountable is through people's right to appeal any judicial decision",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/appeal-against-crown-court-verdict",
+        "title": "Appeal a Crown Court decision - GOV.UK",
+        "quote": "You can appeal against your Crown Court conviction, sentence or both.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/",
+        "quote": "The most obvious way judges are accountable is through people's right to appeal any judicial decision",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-k04",
+    "chapter": "values",
+    "topic": "Tolerance of different faiths and beliefs",
+    "style": "truefalse",
+    "question": "True or False: A government message for Diwali said the festival reminds us that the UK is home to a broad mix of different faiths and traditions.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The government's Diwali message pointed out that the UK has many faiths and traditions living side by side. This variety is part of everyday British life.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/news/messages-for-diwali-2014",
+        "title": "Messages for Diwali 2014 - GOV.UK",
+        "quote": "our country is home to a broad mix of different faiths and traditions",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/kings-remarks-faith-leaders",
+        "title": "The King's remarks to Faith Leaders | The Royal Family",
+        "quote": "the duty to protect the diversity of our country, including by protecting the space for Faith itself",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/news/messages-for-diwali-2014",
+        "quote": "our country is home to a broad mix of different faiths and traditions",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-l02",
+    "topic": "Union Flag days",
+    "style": "multi2",
+    "question": "Which TWO of these are designated days for flying the Union Flag on UK government buildings?",
+    "options": [
+      "The monarch's birthday",
+      "Remembrance Day",
+      "Trafalgar Day",
+      "Burns Night"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "difficulty": 2,
+    "explanation": "The government list includes Remembrance Day and the birthday of the monarch. Burns Night and Trafalgar Day are not on it.",
+    "chapter": "what-is-uk",
+    "sources": [
+      {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "title": "Union Flag flying guidance for UK government buildings - GOV.UK",
+        "quote": "8 November: Remembrance Day (second Sunday in November) 14 November: Birthday of His Majesty The King",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/union-jack",
+        "title": "Union Jack | The Royal Family",
+        "quote": "birthdays of members of the Royal Family, Commonwealth Day, Coronation Day, The Queen's official birthday, Remembrance Day",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "quote": "8 November: Remembrance Day (second Sunday in November)",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-l03",
+    "topic": "Crown Dependencies",
+    "style": "truefalse",
+    "question": "True or False: The Crown Dependencies have their own legislative assemblies and their own legal systems.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "difficulty": 1,
+    "explanation": "Jersey, Guernsey and the Isle of Man each run their own affairs through their own assemblies and legal systems, although they are not part of the UK.",
+    "chapter": "what-is-uk",
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
+        "title": "Crown Dependencies: Jersey, Guernsey and the Isle of Man - GOV.UK",
+        "quote": "they have their own directly elected legislative assemblies, administrative, fiscal and legal systems and courts of law",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "title": "Crown Dependencies | The Royal Family",
+        "quote": "have their own legislative assemblies as well as their own administrative, fiscal, and legal systems",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
+        "quote": "they have their own directly elected legislative assemblies, administrative, fiscal and legal systems and courts of law",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-l04",
+    "topic": "Crown Dependencies and the Privy Council",
+    "style": "single",
+    "question": "In the Crown Dependencies, through which body does the Crown act to make sure the islands are well governed?",
+    "options": [
+      "The Cabinet Office",
+      "The House of Lords",
+      "The Supreme Court",
+      "The Privy Council"
+    ],
+    "correct": [
+      3
+    ],
+    "difficulty": 2,
+    "explanation": "The Crown acts through the Privy Council, which also passes Isle of Man laws where power has not been handed to the Lieutenant Governor.",
+    "chapter": "what-is-uk",
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
+        "title": "Crown Dependencies: Jersey, Guernsey and the Isle of Man - GOV.UK",
+        "quote": "The Crown, acting through the Privy Council, is ultimately responsible for ensuring their good government.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "title": "Crown Dependencies | The Royal Family",
+        "quote": "The Privy Council is the body that passes legislation over which authority has not been delegated to the Lieutenant Governor",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
+        "quote": "The Crown, acting through the Privy Council, is ultimately responsible for ensuring their good government.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-l05",
+    "topic": "Union Flag",
+    "style": "truefalse",
+    "question": "True or False: The Union Flag, also called the Union Jack, is the national flag of the United Kingdom.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "difficulty": 1,
+    "explanation": "The Union Flag, often called the Union Jack, is the UK's national flag.",
+    "chapter": "what-is-uk",
+    "sources": [
+      {
+        "url": "https://www.royal.uk/union-jack",
+        "title": "Union Jack | The Royal Family",
+        "quote": "The Union Flag, or Union Jack, is the national flag of the United Kingdom.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "title": "Union Flag flying guidance for UK government buildings - GOV.UK",
+        "quote": "The Union Flag is the national flag of the United Kingdom of Great Britain and Northern Ireland",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/union-jack",
+        "quote": "The Union Flag, or Union Jack, is the national flag of the United Kingdom.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-l06",
+    "topic": "Commonwealth Day",
+    "style": "single",
+    "question": "When is Commonwealth Day marked each year?",
+    "options": [
+      "The last Friday in October",
+      "The first Monday in January",
+      "The third Sunday in May",
+      "The second Monday in March"
+    ],
+    "correct": [
+      3
+    ],
+    "difficulty": 2,
+    "explanation": "Commonwealth Day falls on the second Monday in March, and it is one of the days when the Union Flag is flown on government buildings.",
+    "chapter": "what-is-uk",
+    "sources": [
+      {
+        "url": "https://www.royal.uk/the-commonwealth",
+        "title": "The Commonwealth | The Royal Family",
+        "quote": "Commonwealth Day has been celebrated throughout the Commonwealth on the second Monday in March",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "title": "Union Flag flying guidance for UK government buildings - GOV.UK",
+        "quote": "9 March: Commonwealth Day (second Monday in March)",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/the-commonwealth",
+        "quote": "Commonwealth Day has been celebrated throughout the Commonwealth on the second Monday in March.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-l07",
+    "topic": "Monarch's official birthday",
+    "style": "single",
+    "question": "In which month is the monarch's Official Birthday marked, with the Trooping the Colour parade?",
+    "options": [
+      "April",
+      "November",
+      "September",
+      "June"
+    ],
+    "correct": [
+      3
+    ],
+    "difficulty": 2,
+    "explanation": "The Official Birthday is celebrated in June, when the Trooping the Colour parade takes place. It is separate from the monarch's actual birthday.",
+    "chapter": "what-is-uk",
+    "sources": [
+      {
+        "url": "https://www.royal.uk/trooping-colour",
+        "title": "What is Trooping the Colour? | The Royal Family",
+        "quote": "come together each June in a great display of military precision, horsemanship and fanfare to mark the Sovereign's official birthday",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "title": "Union Flag flying guidance for UK government buildings - GOV.UK",
+        "quote": "13 June: Official Birthday of His Majesty The King",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/trooping-colour",
+        "quote": "each June in a great display of military precision, horsemanship and fanfare to mark the Sovereign's official birthday",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-l01",
+    "topic": "Devolution Acts",
+    "style": "multi2",
+    "question": "Which TWO Acts of the UK Parliament set up devolved legislatures in 1998?",
+    "options": [
+      "Northern Ireland Act 1998",
+      "Acts of Union 1707",
+      "Reform Act 1832",
+      "Scotland Act 1998"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "difficulty": 2,
+    "explanation": "In 1998 the UK Parliament passed devolution Acts including the Scotland Act and the Northern Ireland Act. The Acts of Union and the Reform Act are much older and did not create devolved bodies.",
+    "chapter": "government",
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/devolution-guidance-for-civil-servants/devolution-guidance-for-civil-servants",
+        "title": "Devolution: Guidance for civil servants - GOV.UK",
+        "quote": "passed three devolution Acts: the Scotland Act 1998; the Northern Ireland Act 1998",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/the-supreme-court/",
+        "title": "UK Supreme Court - Courts and Tribunals Judiciary",
+        "quote": "devolution matters under the Scotland Act 1998, the Northern Ireland Act 1998",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/publications/devolution-guidance-for-civil-servants/devolution-guidance-for-civil-servants",
+        "quote": "the Scotland Act 1998; the Northern Ireland Act 1998; and the Government of Wales Act 1998",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-l02",
+    "topic": "Scottish Parliament and Government",
+    "style": "truefalse",
+    "question": "True or False: The Scottish Parliament and the Scottish Government are the same organisation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "difficulty": 2,
+    "explanation": "They are separate bodies. The Parliament passes laws on devolved matters, while the Scottish Government is the executive that runs devolved policy.",
+    "chapter": "government",
+    "sources": [
+      {
+        "url": "https://www.parliament.scot/about/how-parliament-works",
+        "title": "How Parliament works | Scottish Parliament Website",
+        "quote": "The Scottish Parliament and the Scottish Government are separate organisations with different remits.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/government/how-government-works",
+        "title": "How government works - GOV.UK",
+        "quote": "devolved governments are responsible for many domestic policy issues, and their Parliaments/Assemblies have law-making powers",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.parliament.scot/about/how-parliament-works",
+        "quote": "The Scottish Parliament and the Scottish Government are separate organisations with different remits.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m01",
+    "chapter": "history",
+    "topic": "Alfred the Great",
+    "style": "single",
+    "question": "In 870, the Danes attacked the last Anglo-Saxon kingdom still independent of Viking rule. Which kingdom was it?",
+    "options": [
+      "Mercia",
+      "Wessex",
+      "East Anglia",
+      "Northumbria"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "By 870 the Vikings had overcome East Anglia and Mercia and taken York in Northumbria. Wessex, where Alfred served under his brother King Aethelred, was the only kingdom left.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/alfred-great-r-871-899",
+        "title": "Alfred 'The Great' (r. 871-899) | The Royal Family",
+        "quote": "in 870 the Danes attacked the only remaining independent Anglo-Saxon kingdom, Wessex",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/alfred_the_great.shtml",
+        "title": "BBC - History - Alfred the Great",
+        "quote": "In 870 AD the Danes attacked the only remaining independent Anglo-Saxon kingdom, Wessex",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/alfred-great-r-871-899",
+        "quote": "in 870 the Danes attacked the only remaining independent Anglo-Saxon kingdom, Wessex",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m02",
+    "chapter": "history",
+    "topic": "Alfred the Great",
+    "style": "multi2",
+    "question": "Which TWO things did Alfred the Great do to protect his kingdom from Danish raiders?",
+    "options": [
+      "He built a stone wall across northern England",
+      "He set up a navy to fight the raiders",
+      "He moved his capital to York",
+      "He built a series of well-defended settlements across southern England"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "Alfred planned fortified towns (burhs) across southern England and had a navy built against the raiders. York was under Viking control, and no wall was built across the north in his reign.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/alfred_the_great.shtml",
+        "title": "BBC - History - Alfred the Great",
+        "quote": "He also established a navy for use against the Danish raiders",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/alfred-great-r-871-899",
+        "title": "Alfred 'The Great' (r. 871-899) | The Royal Family",
+        "quote": "Alfred started a building programme of well-defended settlements across southern England",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/alfred-great-r-871-899",
+        "title": "Alfred 'The Great' (r. 871-899) | The Royal Family",
+        "quote": "a navy of new fast ships built on Alfred's orders",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/alfred-great-r-871-899",
+        "quote": "this network of burhs with strongpoints on the main river routes was such that no part of Wessex was more than 20 miles",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m03",
+    "chapter": "history",
+    "topic": "Norman England",
+    "style": "single",
+    "question": "Which king ordered the great survey of land and wealth in England that led to the Domesday Book of 1086?",
+    "options": [
+      "Alfred the Great",
+      "William I",
+      "Edward the Confessor",
+      "Henry VII"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "William the Conqueror wanted to know who held land and how much it was worth, so he ordered a full survey. The two-volume Domesday Book was the result.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/william-the-conqueror",
+        "title": "William I 'The Conqueror' (r. 1066-1087) | The Royal Family",
+        "quote": "prompted William to order a full-scale investigation into the actual and potential wealth of the kingdom",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/william-i-the-conqueror",
+        "title": "William I (the Conqueror) | Westminster Abbey",
+        "quote": "His reign is remembered for the compilation of the Domesday Book in 1086",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/william-the-conqueror",
+        "quote": "Domesday Book of 1086, which still exists today.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m04",
+    "chapter": "history",
+    "topic": "Tudors",
+    "style": "single",
+    "question": "After Henry VIII died, his young son Edward VI was too young to rule. Which of Edward's uncles became Protector?",
+    "options": [
+      "Thomas Cromwell",
+      "Thomas Wolsey",
+      "Edward Seymour",
+      "Thomas Cranmer"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Edward VI was only nine, so his uncle Edward Seymour, later Duke of Somerset, ruled as Protector. He was overthrown in 1551 and executed in 1552.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/edward-vi",
+        "title": "Edward VI (r.1547-1553) | The Royal Family",
+        "quote": "the new King's eldest uncle, became Protector",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-vi",
+        "title": "Edward VI | Westminster Abbey",
+        "quote": "Edward Seymour, later Duke of Somerset, became Protector",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/edward-vi",
+        "quote": "Edward Seymour, Earl of Hertford and soon to be Duke of Somerset, the new King's eldest uncle, became Protector",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m05",
+    "chapter": "history",
+    "topic": "Tudors",
+    "style": "truefalse",
+    "question": "Edward VI died of tuberculosis in 1553.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Edward VI was a sickly young king and died of tuberculosis in 1553, still in his teens. Lady Jane Grey was named as his heir.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/edward-vi",
+        "title": "Edward VI (r.1547-1553) | The Royal Family",
+        "quote": "on his death from tuberculosis in 1553, Jane assumed the throne",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-vi",
+        "title": "Edward VI | Westminster Abbey",
+        "quote": "He died of tuberculosis at Greenwich Palace on 6th July 1553",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/edward-vi",
+        "quote": "on his death from tuberculosis in 1553, Jane assumed the throne",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m06",
+    "chapter": "history",
+    "topic": "Tudors",
+    "style": "single",
+    "question": "Whom had the dying Edward VI chosen as his heir, in place of his half-sister Mary?",
+    "options": [
+      "Mary, Queen of Scots",
+      "Lady Jane Grey",
+      "Catherine Parr",
+      "Anne of Cleves"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Edward accepted Lady Jane Grey, a Protestant, as his heir. Mary, a Catholic, took the throne from her after Edward's death in 1553.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/edward-vi",
+        "title": "Edward VI (r.1547-1553) | The Royal Family",
+        "quote": "Edward accepted Jane as his heir and, on his death from tuberculosis in 1553, Jane assumed the throne",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/royal-history/young-female-powerful-was-elizabeth-i-feminist",
+        "title": "Young, female and powerful: Was Elizabeth I a feminist? | Royal Museums Greenwich",
+        "quote": "chosen heir, Lady Jane Grey (a Protestant)",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/edward-vi",
+        "quote": "Edward accepted Jane as his heir",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m07",
+    "chapter": "history",
+    "topic": "Tudors",
+    "style": "single",
+    "question": "In 1558, during the reign of Mary I, England lost its last remaining possession in France. Which town was it?",
+    "options": [
+      "Cherbourg",
+      "Rouen",
+      "Calais",
+      "Bordeaux"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Calais had been held by England for centuries. The French captured it in 1558, which made Mary's alliance with Spain very unpopular.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/mary-i",
+        "title": "Mary I (r.1553-1558) | The Royal Family",
+        "quote": "Calais, the last vestige of England's possessions in France dating from William the Conqueror's time, was captured by the French in 1558",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/mary-i",
+        "title": "Mary I | Westminster Abbey",
+        "quote": "England also lost its last remaining possession in France at this time",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/mary-i",
+        "quote": "was captured by the French in 1558",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m08",
+    "chapter": "history",
+    "topic": "Tudors",
+    "style": "single",
+    "question": "Henry VIII became heir to the throne after the death, in 1502, of which member of his family?",
+    "options": [
+      "His half-brother, Edward",
+      "His elder brother, Prince Arthur",
+      "His cousin, Edward V",
+      "His uncle, Jasper Tudor"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Henry was the second son of Henry VII. When his elder brother Arthur died in 1502, Henry became heir and later succeeded in 1509.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/henry-viii",
+        "title": "Henry VIII (r.1509-1547) | The Royal Family",
+        "quote": "He became heir to the throne on the death of his elder brother, Prince Arthur, in 1502",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-viii",
+        "title": "Henry VIII | Westminster Abbey",
+        "quote": "His elder brother Arthur died so he succeeded his father as King in April 1509",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/henry-viii",
+        "quote": "He became heir to the throne on the death of his elder brother, Prince Arthur, in 1502",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m09",
+    "chapter": "history",
+    "topic": "Tudors",
+    "style": "truefalse",
+    "question": "Elizabeth I's mother, Anne Boleyn, was Henry VIII's third wife.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Anne Boleyn was Henry VIII's second wife, and she gave birth to the future Elizabeth I. His third wife was Jane Seymour.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "title": "Elizabeth I (r.1558-1603) | The Royal Family",
+        "quote": "the daughter of Henry VIII and his second wife, Anne Boleyn",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/anne-boleyn-2nd-wife-of-henry-viii",
+        "title": "Anne Boleyn | Westminster Abbey",
+        "quote": "Anne Boleyn, second wife of Henry VIII",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "quote": "the daughter of Henry VIII and his second wife, Anne Boleyn",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m10",
+    "chapter": "history",
+    "topic": "Tudors",
+    "style": "multi2",
+    "question": "Which TWO statements about Anne Boleyn are correct?",
+    "options": [
+      "She was crowned queen in Westminster Abbey in 1533",
+      "She was executed in 1536",
+      "She was the mother of Edward VI",
+      "She was Henry VIII's first wife"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Anne was crowned in June 1533 and executed in May 1536 after charges of treason. Katherine of Aragon was Henry's first wife, and Edward VI's mother was Jane Seymour.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/anne-boleyn-2nd-wife-of-henry-viii",
+        "title": "Anne Boleyn | Westminster Abbey",
+        "quote": "was crowned queen in Westminster Abbey by Thomas Cranmer on Whit Sunday 1st June 1533",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/anne-boleyn-2nd-wife-of-henry-viii",
+        "title": "Anne Boleyn | Westminster Abbey",
+        "quote": "After her execution on 19th May 1536 she was buried in the chapel of St Peter within the Tower of London",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/henry-viii",
+        "title": "Henry VIII (r.1509-1547) | The Royal Family",
+        "quote": "Anne Boleyn was crowned queen a week later",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/henry-viii",
+        "title": "Henry VIII (r.1509-1547) | The Royal Family",
+        "quote": "she was executed in 1536",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/anne-boleyn-2nd-wife-of-henry-viii",
+        "quote": "was crowned queen in Westminster Abbey by Thomas Cranmer on Whit Sunday 1st June 1533",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m11",
+    "chapter": "history",
+    "topic": "Tudors",
+    "style": "multi2",
+    "question": "Which TWO events happened during the reign of Elizabeth I?",
+    "options": [
+      "The Great Fire of London",
+      "The execution of Mary, Queen of Scots",
+      "The Gunpowder Plot",
+      "Francis Drake sailing round the world"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "Mary, Queen of Scots was executed in 1587, and Drake completed the first English voyage round the world in 1580. The Gunpowder Plot came under James I and the Great Fire under Charles II.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/elizabeth_i_queen.shtml",
+        "title": "BBC History - Elizabeth I",
+        "quote": "Mary was tried for treason and executed in 1587",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/elizabeth_i_queen.shtml",
+        "title": "BBC History - Elizabeth I",
+        "quote": "in 1580 Sir Francis Drake became the first Englishman to successfully circumnavigate the earth",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/elizabeth-i",
+        "title": "Elizabeth I | Westminster Abbey",
+        "quote": "the execution of Mary Queen of Scots, and for voyages of exploration and discovery",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "quote": "Mary was tried, found guilty and executed in 1587",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m12",
+    "chapter": "history",
+    "topic": "Tudors",
+    "style": "single",
+    "question": "The English colony of Virginia was named in honour of which monarch?",
+    "options": [
+      "Victoria",
+      "Elizabeth I",
+      "Anne",
+      "Mary I"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Elizabeth I was known as the Virgin Queen, and the new colony in America was named after her. Walter Raleigh was behind the colony.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/elizabeth-i",
+        "title": "Elizabeth I | Westminster Abbey",
+        "quote": "The colony of Virginia in America was named after the",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/greenwich-walking-tours-enslavement-abolition",
+        "title": "Greenwich Walking Tours | History of slave trade and abolition | Royal Museums Greenwich",
+        "quote": "He founded the colony of Virginia in the honour of his queen",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/elizabeth-i",
+        "quote": "The colony of Virginia in America was named after the \"Virgin Queen\".",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m13",
+    "chapter": "history",
+    "topic": "Stuarts",
+    "style": "single",
+    "question": "During whose reign did the Gunpowder Plot of 1605 take place?",
+    "options": [
+      "Elizabeth I",
+      "Charles I",
+      "Charles II",
+      "James I"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The Gunpowder Plot was a plot against Parliament and the king in 1605, early in the reign of James I, who had become king of England in 1603.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/james-i-and-anne-of-denmark",
+        "title": "James I and Anne of Denmark | Westminster Abbey",
+        "quote": "The Gunpowder Plot of 1605 and the publication of the Authorized Version of the Bible in 1611 are two well-known events of his reign",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/charles-i",
+        "title": "Charles I (r. 1625-1649) | The Royal Family",
+        "quote": "the Gunpowder Plot in James I's reign",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/charles-i",
+        "quote": "the Gunpowder Plot in James I's reign",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m14",
+    "chapter": "history",
+    "topic": "Stuarts",
+    "style": "multi2",
+    "question": "Which TWO statements about Charles II in 1651 are correct?",
+    "options": [
+      "He was crowned in Westminster Abbey",
+      "He beat Oliver Cromwell at the Battle of Dunbar",
+      "His army was defeated at the Battle of Worcester",
+      "He was crowned King of Scots at Scone"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "Charles was crowned King of Scots at Scone on 1 January 1651, but his Scottish army lost to Cromwell at Worcester that September. Cromwell won at Dunbar in 1650, and Charles was only crowned in Westminster Abbey in 1661.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/charles-ii",
+        "title": "Charles II (r. 1660-1685) | The Royal Family",
+        "quote": "On 1 January 1651, the Scots crowned Charles II at Scone",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/charles-ii",
+        "title": "Charles II (r. 1660-1685) | The Royal Family",
+        "quote": "where they were defeated at the Battle of Worcester on 3 September 1651",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/charles-ii",
+        "title": "Charles II | Westminster Abbey",
+        "quote": "was crowned King of Scots at Scone on 1st January 1651",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/charles-ii",
+        "quote": "On 1 January 1651, the Scots crowned Charles II at Scone",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m15",
+    "chapter": "history",
+    "topic": "Stuarts",
+    "style": "single",
+    "question": "Who became monarch when William III died in 1702?",
+    "options": [
+      "George I",
+      "Anne",
+      "Mary II",
+      "James Stuart, the Old Pretender"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "William and Mary had no children, so the throne passed to Mary's sister Anne. Mary herself had died in 1694.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/queen-anne",
+        "title": "Anne (r. 1702-1714) | The Royal Family",
+        "quote": "his sister-in-law Anne (Protestant younger daughter of James II and his first wife) succeeded him",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/queen-anne",
+        "title": "Queen Anne | Westminster Abbey",
+        "quote": "Anne then succeeded to the throne on William III",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/william-and-mary",
+        "quote": "his sister-in-law, Anne",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m16",
+    "chapter": "history",
+    "topic": "Stuarts",
+    "style": "single",
+    "question": "From which illness did Queen Mary II, joint monarch with William III, die in 1694?",
+    "options": [
+      "Typhoid",
+      "Plague",
+      "Tuberculosis",
+      "Smallpox"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Mary II caught smallpox and died on 28 December 1694. William carried on as sole monarch until his death in 1702.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/william-ii-and-iii-r-1689-1702-and-mary-ii-r1689-1694",
+        "title": "William II and III (r. 1689-1702) and Mary II (r.1689-1694) | The Royal Family",
+        "quote": "She died of smallpox in 1694",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/mary-ii",
+        "title": "Mary II | Westminster Abbey",
+        "quote": "She died of smallpox on 28th December 1694",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/william-ii-and-iii-r-1689-1702-and-mary-ii-r1689-1694",
+        "quote": "She died of smallpox in 1694",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m17",
+    "chapter": "history",
+    "topic": "Georgian Britain",
+    "style": "single",
+    "question": "In 1760, George III succeeded to the throne. Which king was his grandfather and predecessor?",
+    "options": [
+      "George II",
+      "William III",
+      "George IV",
+      "George I"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "George III became king in 1760 after the death of his grandfather, George II. His father, Frederick, Prince of Wales, had died in 1751.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/george-iii",
+        "title": "George III (r. 1760-1820) | The Royal Family",
+        "quote": "succeeding his grandfather, George II, in 1760",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/george-iii",
+        "title": "George III | Westminster Abbey",
+        "quote": "He succeeded his grandfather in October 1760",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/george-iii",
+        "quote": "succeeding his grandfather, George II, in 1760",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m18",
+    "chapter": "history",
+    "topic": "Georgian Britain",
+    "style": "single",
+    "question": "Why was George IV made Prince Regent in 1811?",
+    "options": [
+      "The country was at war with France",
+      "His father had abdicated",
+      "He had just married",
+      "His father, George III, was ill"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "George III was no longer fit to rule, so his eldest son took over his duties as Regent. He became king himself in 1820.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/encyclopedia/george-iv-r-1820-1830",
+        "title": "George IV (r. 1820-1830) | The Royal Family",
+        "quote": "as a result of the illness of his father, George III",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/george-iv",
+        "title": "George IV | Westminster Abbey",
+        "quote": "Due to his father's illness he was proclaimed Prince Regent in 1811",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/encyclopedia/george-iv-r-1820-1830",
+        "quote": "as a result of the illness of his father, George III",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m19",
+    "chapter": "history",
+    "topic": "Napoleonic Wars",
+    "style": "truefalse",
+    "question": "The Battle of Trafalgar, at which Admiral Nelson died, took place in 1815.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Trafalgar was fought in 1805, when Nelson was killed. The Battle of Waterloo, ten years later, was in 1815.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/curatorial/rum-deal-origins-nelsons-blood",
+        "title": "A rum deal: The origins of Nelson’s blood | Royal Museums Greenwich",
+        "quote": "death at the Battle of Trafalgar in 1805",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.nationalgallery.org.uk/artists/joseph-mallord-william-turner",
+        "title": "Joseph Mallord William Turner (1775 - 1851) | National Gallery, London",
+        "quote": "The veteran warship had played a distinguished role in the Battle of Trafalgar in 1805",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/library-archive/relic-trafalgar-sold-auction-dobbie-connection",
+        "quote": "at the Battle of Trafalgar in 1805",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m20",
+    "chapter": "history",
+    "topic": "Napoleonic Wars",
+    "style": "single",
+    "question": "In which year did the Duke of Wellington defeat Napoleon at the Battle of Waterloo?",
+    "options": [
+      "1798",
+      "1832",
+      "1815",
+      "1805"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Napoleon escaped from Elba in early 1815 and was finally beaten at Waterloo that year by Wellington and his allies.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/wellington_duke_of.shtml",
+        "title": "The Duke of Wellington: Forging the 'Iron Duke' - BBC Teach",
+        "quote": "1815 - Waterloo In February, Napoleon escaped from Elba and returned to France",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/royal-residences-windsor-castle",
+        "title": "Royal Residences: Windsor Castle | The Royal Family",
+        "quote": "the defeat of Napoleon at the battle of Waterloo in 1815",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/wellington_duke_of.shtml",
+        "quote": "1815 - Waterloo",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m21",
+    "chapter": "history",
+    "topic": "19th century",
+    "style": "truefalse",
+    "question": "The Slavery Abolition Act, which freed slaves across the British empire, became law in 1807.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The Act that ended slavery in the British empire received Royal Assent in 1833. The slave trade itself was abolished earlier, in 1807.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.rmg.co.uk/stories/ocean/why-do-we-mark-international-slavery-remembrance-day",
+        "title": "Why do we mark International Slavery Remembrance Day? | Royal Museums Greenwich",
+        "quote": "In 1833, the Royal Assent of the Slavery Abolition Act",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/wilberforce_william.shtml",
+        "title": "BBC - History - William Wilberforce",
+        "quote": "died on 29 July 1833, shortly after the act to free slaves in the British empire passed through the House of Commons",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/wilberforce_william.shtml",
+        "quote": "It was not until 1833 that an act was passed giving freedom to all slaves in the British empire.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m22",
+    "chapter": "history",
+    "topic": "Victorian Britain",
+    "style": "single",
+    "question": "Victoria became queen in 1837 on the death of which king?",
+    "options": [
+      "George III",
+      "George IV",
+      "Edward VII",
+      "William IV"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "William IV died in June 1837 and his niece Victoria succeeded him. She became queen at the age of 18.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/queen-victoria",
+        "title": "Queen Victoria | Westminster Abbey",
+        "quote": "succeeded to the throne in 1837 after the death of William IV",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/queen-victoria",
+        "title": "Victoria (r. 1837-1901) | The Royal Family",
+        "quote": "she became Queen at the age of 18",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/victoria_queen.shtml",
+        "quote": "Victoria succeeded her uncle William IV, just weeks after her 18th birthday.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m23",
+    "chapter": "history",
+    "topic": "Victorian Britain",
+    "style": "single",
+    "question": "Who was Queen Victoria's first prime minister, who guided her in the early years of her reign?",
+    "options": [
+      "William Gladstone",
+      "Lord Melbourne",
+      "Duke of Wellington",
+      "Robert Peel"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Lord Melbourne became a fatherly adviser to the young queen. Prince Albert later took over that influence.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/victoria_queen.shtml",
+        "title": "The history and timeline of Queen Victoria - BBC Teach",
+        "quote": "The young Queen was charmed by her first prime minister, Lord Melbourne",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/queen-victoria",
+        "title": "Victoria (r. 1837-1901) | The Royal Family",
+        "quote": "her first Prime Minister, Lord Melbourne",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/victoria_queen.shtml",
+        "quote": "The young Queen was charmed by her first prime minister, Lord Melbourne",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m26",
+    "chapter": "history",
+    "topic": "19th century",
+    "style": "single",
+    "question": "Before becoming king in 1830, William IV spent his early career in which service?",
+    "options": [
+      "The Army",
+      "The Church",
+      "The law",
+      "The Royal Navy"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "William IV became a midshipman in the Royal Navy at the age of 13 and had a naval career before he came to the throne.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/william-iv",
+        "title": "William IV (r. 1830-1837) | The Royal Family",
+        "quote": "At the age of 13, William became a midshipman and began a career in the Royal Navy",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/william-iv",
+        "title": "William IV | Westminster Abbey",
+        "quote": "He had a naval career",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/william-iv",
+        "quote": "At the age of 13, William became a midshipman and began a career in the Royal Navy.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m27",
+    "chapter": "history",
+    "topic": "Stuarts",
+    "style": "multi2",
+    "question": "Which TWO statements about William III are correct?",
+    "options": [
+      "He was a son of James II",
+      "He died after a fall from his horse",
+      "He was crowned alone, without Mary, in 1689",
+      "He was a grandson of Charles I through his mother"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "William's mother, Princess Mary, was a daughter of Charles I, so he was Charles's grandson, and he died in 1702 after a fall from his horse. James II was his uncle and father-in-law, and William was crowned jointly with Mary.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/william-ii-and-iii-r-1689-1702-and-mary-ii-r1689-1694",
+        "title": "William II and III (r. 1689-1702) and Mary II (r.1689-1694) | The Royal Family",
+        "quote": "He was the son of Princess Mary, daughter of Charles I",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/william-ii-and-iii-r-1689-1702-and-mary-ii-r1689-1694",
+        "title": "William II and III (r. 1689-1702) and Mary II (r.1689-1694) | The Royal Family",
+        "quote": "he in 1702, after a fall from his horse",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/william-iii",
+        "title": "William III | Westminster Abbey",
+        "quote": "Princess Mary, eldest daughter of Charles I of England",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/william-iii",
+        "title": "William III | Westminster Abbey",
+        "quote": "His death on 8th March 1702 was caused by a fall from his horse",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/william-ii-and-iii-r-1689-1702-and-mary-ii-r1689-1694",
+        "quote": "He was the son of Princess Mary, daughter of Charles I",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m28",
+    "chapter": "history",
+    "topic": "20th century",
+    "style": "multi2",
+    "question": "Which TWO statements about Edward VII are correct?",
+    "options": [
+      "He was crowned in 1901, straight after Victoria died",
+      "He became king in 1910",
+      "His coronation was postponed because he had appendicitis",
+      "He married Princess Alexandra of Denmark"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "Edward VII married Alexandra of Denmark in 1863. His 1902 coronation was delayed after he needed an emergency operation for appendicitis.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/edward-vii",
+        "title": "Edward VII (r.1901-1910) | The Royal Family",
+        "quote": "the Danish Princess Alexandra",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/edward-vii",
+        "title": "Edward VII (r.1901-1910) | The Royal Family",
+        "quote": "the King was forced to postpone it until 9 August, owing to an attack of appendicitis",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-vii",
+        "title": "Edward VII | Westminster Abbey",
+        "quote": "However, the King suffered an appendicitis a few days beforehand",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/edward-vii",
+        "quote": "the King was forced to postpone it until 9 August, owing to an attack of appendicitis",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m29",
+    "chapter": "history",
+    "topic": "20th century",
+    "style": "truefalse",
+    "question": "Edward VIII married Wallis Simpson in France in 1937.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "After abdicating in 1936, Edward became Duke of Windsor and married Wallis Simpson in France the next year.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/edward-viii",
+        "title": "Edward VIII (Jan-Dec 1936) | The Royal Family",
+        "quote": "married Wallis Simpson in a ceremony in France",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-viii",
+        "title": "Edward VIII | Westminster Abbey",
+        "quote": "married Mrs Simpson in France in 1937",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/edward-viii",
+        "quote": "married Wallis Simpson in a ceremony in France",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-m30",
+    "chapter": "history",
+    "topic": "20th century",
+    "style": "single",
+    "question": "Which British prime minister led the country to victory against Nazi Germany in the Second World War?",
+    "options": [
+      "Clement Attlee",
+      "David Lloyd George",
+      "Winston Churchill",
+      "Neville Chamberlain"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Winston Churchill led Britain through the Second World War as prime minister. He lost the 1945 election after the war in Europe was won.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/churchill_winston.shtml",
+        "title": "BBC - History - Winston Churchill (pictures, video, facts & news)",
+        "quote": "led the country to victory against Nazi Germany and the Axis powers in World War Two",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/library-archive/pq16-empire-baffin",
+        "title": "PQ16 – The Empire Baffin | Royal Museums Greenwich",
+        "quote": "Prime Minister Winston Churchill and the British Government were not enthusiasts of the Communist system",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/churchill_winston.shtml",
+        "quote": "led the country to victory against Nazi Germany and the Axis powers in World War Two",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n01",
+    "chapter": "society",
+    "topic": "Painters",
+    "style": "single",
+    "question": "In which London gallery does John Constable's painting The Hay Wain hang?",
+    "options": [
+      "The British Museum",
+      "Tate Britain",
+      "The National Gallery",
+      "The Royal Academy"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The Hay Wain belongs to the National Gallery in London. Constable painted it in the early 1820s.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.nationalgallery.org.uk/artists/john-constable",
+        "title": "John Constable (1776 - 1837) | National Gallery, London",
+        "quote": "a group that includes The Hay Wain (National Gallery, London)",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.tate.org.uk/art/artists/john-constable-108",
+        "title": "John Constable 1776–1837 | Tate",
+        "quote": "(1820-1, National Gallery, London) was one of three of his works shown at the Paris Salon in 1824",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.nationalgallery.org.uk/paintings/john-constable-the-hay-wain",
+        "quote": "John Constable | The Hay Wain | NG1207 | National Gallery, London",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n02",
+    "chapter": "society",
+    "topic": "Painters",
+    "style": "single",
+    "question": "John Constable often visited and painted in which English cathedral city?",
+    "options": [
+      "Winchester",
+      "Durham",
+      "Salisbury",
+      "Lincoln"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Constable painted Salisbury Cathedral many times, sometimes in outdoor oil sketches and sometimes in large exhibition pictures.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.nationalgallery.org.uk/artists/john-constable",
+        "title": "John Constable (1776 - 1837) | National Gallery, London",
+        "quote": "Constable painted Salisbury Cathedral many times from different viewpoints",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/constable_john.shtml",
+        "title": "BBC - History - John Constable",
+        "quote": "He also frequently painted in Salisbury, Brighton and Hampstead",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/constable_john.shtml",
+        "quote": "He also frequently painted in Salisbury, Brighton and Hampstead",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n03",
+    "chapter": "society",
+    "topic": "Painters",
+    "style": "single",
+    "question": "In which year did John Constable finally become a full Royal Academician?",
+    "options": [
+      "1837",
+      "1819",
+      "1829",
+      "1799"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "He became an Associate of the Royal Academy in 1819 but was only elected to full membership in 1829. By then his wife had died and he had seven children to look after.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.tate.org.uk/art/artists/john-constable-108",
+        "title": "John Constable 1776–1837 | Tate",
+        "quote": "He was made an Associate of the Royal Academy in 1819, and a Royal Academician in 1829",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/constable_john.shtml",
+        "title": "BBC - History - John Constable",
+        "quote": "The following year he was belatedly elected to full membership of the Royal Academy",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/constable_john.shtml",
+        "quote": "The following year he was belatedly elected to full membership of the Royal Academy.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n04",
+    "chapter": "society",
+    "topic": "Painters",
+    "style": "single",
+    "question": "Constable's paintings had a strong influence on artists in which country?",
+    "options": [
+      "Italy",
+      "Germany",
+      "France",
+      "Spain"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Constable was better known in France than at home during his lifetime, and he inspired the French Romantic movement.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/constable_john.shtml",
+        "title": "BBC - History - John Constable",
+        "quote": "had a profound influence on French Romantic artists",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.nationalgallery.org.uk/artists/john-constable",
+        "title": "John Constable (1776 - 1837) | National Gallery, London",
+        "quote": "He influenced the Barbizon School and the French Romantic movement",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/constable_john.shtml",
+        "quote": "Constable had a profound influence on French Romantic artists.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n05",
+    "chapter": "society",
+    "topic": "Painters",
+    "style": "single",
+    "question": "Why did John Constable rent a house for his family at Hampstead, in north London?",
+    "options": [
+      "It was close to the Royal Academy Schools",
+      "His wife Maria was in poor health",
+      "His father's mill was nearby",
+      "He was teaching at a school there"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Maria Constable had tuberculosis, and Hampstead was thought to be healthier than central London.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/constable_john.shtml",
+        "title": "BBC - History - John Constable",
+        "quote": "She suffered from tuberculosis, so they lived in Hampstead in north London",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.tate.org.uk/art/artists/john-constable-108",
+        "title": "John Constable 1776–1837 | Tate",
+        "quote": "because of his wife's ill health, Constable rented a house for his family at Hampstead",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.tate.org.uk/art/artists/john-constable-108",
+        "quote": "because of his wife's ill health, Constable rented a house for his family at Hampstead",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n06",
+    "chapter": "society",
+    "topic": "Painters",
+    "style": "single",
+    "question": "In which year did the painter John Constable die?",
+    "options": [
+      "1827",
+      "1837",
+      "1817",
+      "1847"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Constable lived from 1776 to 1837 and died in London.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/constable_john.shtml",
+        "title": "BBC - History - John Constable",
+        "quote": "Constable died in London on 31 March 1837",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.tate.org.uk/art/artists/john-constable-108",
+        "title": "John Constable 1776–1837 | Tate",
+        "quote": "John Constable 1776–1837",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/constable_john.shtml",
+        "quote": "Constable died in London on 31 March 1837.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n07",
+    "chapter": "society",
+    "topic": "Theatre",
+    "style": "single",
+    "question": "Which acting company built the Globe Theatre in 1599 and counted William Shakespeare among its managing partners?",
+    "options": [
+      "The Admiral's Men",
+      "Leicester's Men",
+      "The Lord Chamberlain's Men",
+      "The Royal Shakespeare Company"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Shakespeare was a managing partner in the Lord Chamberlain's company, which built the Globe. The Admiral's Men were its fierce rivals.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/shakespeare_william.shtml",
+        "title": "BBC History - William Shakespeare",
+        "quote": "Shakespeare was one of the managing partners of the Lord Chamberlain's Company",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.vam.ac.uk/articles/the-story-of-theatre",
+        "title": "The story of theatre &middot; V&A",
+        "quote": "which was erected in 1599 by the Lord Chamberlain's Men",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.vam.ac.uk/articles/the-story-of-theatre",
+        "quote": "the Globe Theatre, which was erected in 1599 by the Lord Chamberlain's Men",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n08",
+    "chapter": "society",
+    "topic": "Palaces",
+    "style": "single",
+    "question": "Which monarch moved into Buckingham Palace after coming to the throne in 1837 and made it her official London residence?",
+    "options": [
+      "Mary I",
+      "Elizabeth I",
+      "Queen Anne",
+      "Queen Victoria"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Victoria's reign began in 1837, and Buckingham Palace has been the sovereign's official London home ever since.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/victoria_queen.shtml",
+        "title": "The history and timeline of Queen Victoria - BBC Teach",
+        "quote": "Victoria moved to Buckingham Palace making it her official royal residence in London",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/royal-residences-buckingham-palace",
+        "title": "Royal Residences: Buckingham Palace | The Royal Family",
+        "quote": "Buckingham Palace has served as the official London residence of the UK’s sovereigns since 1837",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/royal-residences-buckingham-palace",
+        "quote": "Queen Victoria was the first sovereign to take up residence in July 1837",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n09",
+    "chapter": "society",
+    "topic": "Palaces",
+    "style": "single",
+    "question": "Where did Queen Victoria die in January 1901?",
+    "options": [
+      "Buckingham Palace",
+      "Osborne House on the Isle of Wight",
+      "Windsor Castle",
+      "Balmoral Castle"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Victoria died at Osborne House, the family home she had bought on the Isle of Wight.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/queen-victoria",
+        "title": "Victoria (r. 1837-1901) | The Royal Family",
+        "quote": "Victoria died at Osborne House on the Isle of Wight, on 22 January 1901",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/queen-victoria",
+        "title": "Queen Victoria | Westminster Abbey",
+        "quote": "She died on 22nd January 1901 at her residence, Osborne House, on the Isle of Wight",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/queen-victoria",
+        "quote": "Victoria died at Osborne House on the Isle of Wight, on 22 January 1901",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n10",
+    "chapter": "society",
+    "topic": "Palaces",
+    "style": "single",
+    "question": "Which Scottish estate did Queen Victoria and Prince Albert buy, building a new castle there in the 1850s?",
+    "options": [
+      "Osborne House",
+      "Balmoral",
+      "Holyroodhouse",
+      "Sandringham"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The couple bought Balmoral in Scotland, and Albert oversaw a new castle being built there between 1853 and 1856.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/victoria_queen.shtml",
+        "title": "The history and timeline of Queen Victoria - BBC Teach",
+        "quote": "The couple bought Balmoral in Scotland and from 1853 to 1856 Albert supervised the building of a new neo-Gothic castle",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/queen-victoria",
+        "title": "Victoria (r. 1837-1901) | The Royal Family",
+        "quote": "Albert bought Balmoral in 1852",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/victoria_queen.shtml",
+        "quote": "The couple bought Balmoral in Scotland and from 1853 to 1856 Albert supervised the building of a new neo-Gothic castle",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n11",
+    "chapter": "society",
+    "topic": "Palaces",
+    "style": "single",
+    "question": "In which London palace was King Edward VII born in 1841?",
+    "options": [
+      "Kensington Palace",
+      "St James's Palace",
+      "Hampton Court Palace",
+      "Buckingham Palace"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Edward VII, eldest son of Victoria and Albert, was born at Buckingham Palace.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/edward-vii",
+        "title": "Edward VII (r.1901-1910) | The Royal Family",
+        "quote": "was born at Buckingham Palace on 9 November 1841",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-vii",
+        "title": "Edward VII | Westminster Abbey",
+        "quote": "was born at Buckingham Palace on 9th November 1841",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/edward-vii",
+        "quote": "Prince Albert Edward was born at Buckingham Palace on 9 November 1841",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n12",
+    "chapter": "society",
+    "topic": "Castles",
+    "style": "single",
+    "question": "Which Scottish castle was the childhood home of Mary, Queen of Scots?",
+    "options": [
+      "Stirling Castle",
+      "Caernarfon Castle",
+      "Windsor Castle",
+      "Dover Castle"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Mary lived in the royal palace at Stirling Castle as a child and was crowned there in 1543.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.historicenvironment.scot/visit-a-place/places/stirling-castle/history/",
+        "title": "History and stories | Stirling Castle | Historic Scotland",
+        "quote": "lived in the Royal Palace as a child and was crowned here in 1543",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/art-culture/queens-house-glasgow-school-art-celebrating-our-armada-activity-partnership",
+        "title": "Queen's House and Glasgow School of Art: celebrating our Armada Activity Partnership | Royal Museums Greenwich",
+        "quote": "the childhood home of Elizabeth I’s cousin Mary Queen of Scots",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.historicenvironment.scot/visit-a-place/places/stirling-castle/history/",
+        "quote": "Mary Queen of Scots, lived in the Royal Palace as a child",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n13",
+    "chapter": "society",
+    "topic": "Castles",
+    "style": "single",
+    "question": "Which Scottish king added the Great Hall at Stirling Castle around 1503?",
+    "options": [
+      "James VI",
+      "James V",
+      "James IV",
+      "Robert the Bruce"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "James IV spent heavily on Stirling Castle, and the Great Hall is one of his additions. James V later built the Royal Palace.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.historicenvironment.scot/visit-a-place/places/stirling-castle/history/",
+        "title": "History and stories | Stirling Castle | Historic Scotland",
+        "quote": "Great Hall – added by James IV around 1503",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/james-iv-r1488-1513",
+        "title": "James IV (r.1488-1513) | The Royal Family",
+        "quote": "He commissioned building work at the royal residences of Linlithgow Palace, Edinburgh Castle and Stirling Castle",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.historicenvironment.scot/visit-a-place/places/stirling-castle/history/",
+        "quote": "Great Hall – added by James IV around 1503",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n14",
+    "chapter": "society",
+    "topic": "Castles",
+    "style": "single",
+    "question": "Which English king was the father of Margaret Tudor, who married King James IV of Scotland?",
+    "options": [
+      "Henry VII",
+      "Richard III",
+      "Edward VI",
+      "Henry VIII"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Margaret Tudor was the daughter of Henry VII, and her brother was Henry VIII. Her marriage to James IV joined the Scottish and English royal families.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.historicenvironment.scot/visit-a-place/places/stirling-castle/history/",
+        "title": "History and stories | Stirling Castle | Historic Scotland",
+        "quote": "to impress his queen, Margaret Tudor, daughter of Henry VII of England",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/james-iv-r1488-1513",
+        "title": "James IV (r.1488-1513) | The Royal Family",
+        "quote": "James accepted Henry VII's offer of his daughter Princess Margaret Tudor as a bride",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.historicenvironment.scot/visit-a-place/places/stirling-castle/history/",
+        "quote": "his queen, Margaret Tudor, daughter of Henry VII of England",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n16",
+    "chapter": "society",
+    "topic": "Cathedrals and churches",
+    "style": "single",
+    "question": "St George's Chapel at Windsor is a 'Royal Peculiar'. What does that mean?",
+    "options": [
+      "It is governed by the Archbishop of York",
+      "It answers directly to the Sovereign, not to a bishop",
+      "It is owned and run by the National Trust",
+      "It can only be used for royal weddings"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A Royal Peculiar is a church that is not under a bishop or archbishop. It owes its loyalty directly to the Sovereign.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/royal-residences-windsor-castle",
+        "title": "Royal Residences: Windsor Castle | The Royal Family",
+        "quote": "Royal Peculiar, that is, a chapel which is not subject to a bishop or archbishop but which owes its allegiance directly to the Sovereign",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/elizabeth-ii",
+        "title": "Elizabeth II | Westminster Abbey",
+        "quote": "Royal Peculiar it has ecclesiastical independence and is under the direct governance of the Sovereign",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/royal-residences-windsor-castle",
+        "quote": "owes its allegiance directly to the Sovereign",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n17",
+    "chapter": "society",
+    "topic": "Famous Britons",
+    "style": "single",
+    "question": "By which nickname is the nurse Florence Nightingale remembered?",
+    "options": [
+      "The Lady with the Lamp",
+      "The Lady of the Lake",
+      "The Queen of Hearts",
+      "The Iron Lady"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Nightingale became known as the lady with the lamp, although she was also a gifted statistician.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/nightingale_florence.shtml",
+        "title": "Florence Nightingale: Saving lives with statistics - BBC Teach",
+        "quote": "Florence Nightingale was so much more than the lady with the lamp",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/curatorial/grace-darling-victorian-heroine",
+        "title": "Grace Darling: A Victorian heroine | Royal Museums Greenwich",
+        "quote": "As Florence Nightingale became ‘the lady with the lamp’",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/nightingale_florence.shtml",
+        "quote": "Florence Nightingale was so much more than the lady with the lamp.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n18",
+    "chapter": "society",
+    "topic": "Famous Britons",
+    "style": "single",
+    "question": "After Prince Albert died in 1861, what did Queen Victoria do for the rest of her life?",
+    "options": [
+      "She gave up the throne",
+      "She moved to Scotland for good",
+      "She married again",
+      "She wore mourning clothes"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Victoria was heartbroken by Albert's death and wore mourning for the rest of her life.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/victoria_queen.shtml",
+        "title": "The history and timeline of Queen Victoria - BBC Teach",
+        "quote": "The Queen was inconsolable with grief and wore mourning for the rest of her life",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/queen-victoria",
+        "title": "Queen Victoria | Westminster Abbey",
+        "quote": "she wore mourning for the rest of her life",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/queen-victoria",
+        "quote": "For the rest of her reign she wore black.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n19",
+    "chapter": "society",
+    "topic": "Painters",
+    "style": "truefalse",
+    "question": "John Constable made many studies of the clouds above Hampstead Heath.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Constable lived at Hampstead for his wife's health and made a great many cloud studies there.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/constable_john.shtml",
+        "title": "BBC - History - John Constable",
+        "quote": "making numerous studies of the clouds over the Heath",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.tate.org.uk/art/artists/john-constable-108",
+        "title": "John Constable 1776–1837 | Tate",
+        "quote": "making about a hundred studies of cloud formations",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/constable_john.shtml",
+        "quote": "making numerous studies of the clouds over the Heath",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n20",
+    "chapter": "society",
+    "topic": "Theatre",
+    "style": "truefalse",
+    "question": "William Shakespeare died in 1616.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Shakespeare lived from 1564 to 1616. He died on 23 April 1616.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/shakespeare_william.shtml",
+        "title": "BBC History - William Shakespeare",
+        "quote": "He died on 23 April 1616 at the age of 52",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.vam.ac.uk/articles/the-story-of-theatre",
+        "title": "The story of theatre &middot; V&A",
+        "quote": "William Shakespeare (1564 – 1616)",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/shakespeare_william.shtml",
+        "quote": "He died on 23 April 1616 at the age of 52",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n21",
+    "chapter": "society",
+    "topic": "Castles",
+    "style": "truefalse",
+    "question": "Work on the Tower of London began in the Norman period.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The Normans, under William the Conqueror, began building the Tower of London soon after 1066.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/normans",
+        "title": "The Normans | The Royal Family",
+        "quote": "a start was made on the Tower of London",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/william-i-the-conqueror",
+        "title": "William I (the Conqueror) | Westminster Abbey",
+        "quote": "for the building of many castles, notably the Tower of London",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/normans",
+        "quote": "a start was made on the Tower of London",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n23",
+    "chapter": "society",
+    "topic": "National days",
+    "style": "truefalse",
+    "question": "Commonwealth Day is celebrated on the second Friday in March.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Commonwealth Day falls on the second Monday in March.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/the-commonwealth",
+        "title": "The Commonwealth | The Royal Family",
+        "quote": "Since 1977, Commonwealth Day has been celebrated throughout the Commonwealth on the second Monday in March",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "title": "Union Flag flying guidance for UK government buildings - GOV.UK",
+        "quote": "9 March: Commonwealth Day (second Monday in March)",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/the-commonwealth",
+        "quote": "celebrated throughout the Commonwealth on the second Monday in March",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n24",
+    "chapter": "society",
+    "topic": "Famous Britons",
+    "style": "truefalse",
+    "question": "The American colony of Virginia was named in honour of Mary I.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Virginia was named after Elizabeth I, the 'Virgin Queen', and not Mary I.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/elizabeth-i",
+        "title": "Elizabeth I | Westminster Abbey",
+        "quote": "The colony of Virginia in America was named after the \"Virgin Queen\"",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/greenwich-walking-tours-enslavement-abolition",
+        "title": "Greenwich Walking Tours | History of slave trade and abolition | Royal Museums Greenwich",
+        "quote": "Raleigh was a loyal servant of Queen Elizabeth I and celebrated sailor. He founded the colony of Virginia in the honour of his queen.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/elizabeth-i",
+        "quote": "The colony of Virginia in America was named after the",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n26",
+    "chapter": "society",
+    "topic": "Cathedrals and churches",
+    "style": "multi2",
+    "question": "Which TWO of these monarchs are buried in St George's Chapel, Windsor?",
+    "options": [
+      "Elizabeth I",
+      "Edward VI",
+      "Henry VIII",
+      "William IV"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "Henry VIII and William IV both lie in St George's Chapel. Elizabeth I and Edward VI are buried in Westminster Abbey.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/royal-residences-windsor-castle",
+        "title": "Royal Residences: Windsor Castle | The Royal Family",
+        "quote": "Henry VIII, Charles I, George III, George IV, William IV, Edward VII, George V and George VI",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-viii",
+        "title": "Henry VIII | Westminster Abbey",
+        "quote": "He was then buried in a vault in St George's chapel on 16th",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/william-iv",
+        "title": "William IV | Westminster Abbey",
+        "quote": "He was buried at St George's chapel",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/royal-residences-windsor-castle",
+        "quote": "Henry VIII, Charles I, George III, George IV, William IV",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n27",
+    "chapter": "society",
+    "topic": "Palaces",
+    "style": "multi2",
+    "question": "Which TWO of these monarchs were born at Greenwich?",
+    "options": [
+      "Edward VI",
+      "Elizabeth I",
+      "Henry VIII",
+      "Queen Victoria"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Henry VIII and his daughter Elizabeth I were both born at Greenwich. Edward VI was born at Hampton Court and Victoria at Kensington Palace.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/henry-viii",
+        "title": "Henry VIII (r.1509-1547) | The Royal Family",
+        "quote": "Henry VIII was born at Greenwich on 28 June 1491",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-viii",
+        "title": "Henry VIII | Westminster Abbey",
+        "quote": "was born at Greenwich Palace on 28th June 1491",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "title": "Elizabeth I (r.1558-1603) | The Royal Family",
+        "quote": "was born at Greenwich on 7 September 1533",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/elizabeth_i_queen.shtml",
+        "title": "BBC History - Elizabeth I",
+        "quote": "was born in Greenwich on 7 September 1533",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-viii",
+        "quote": "was born at Greenwich Palace on 28th June 1491",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n28",
+    "chapter": "society",
+    "topic": "Painters",
+    "style": "multi2",
+    "question": "Which TWO statements about John Constable are correct?",
+    "options": [
+      "He became a Royal Academician in 1799",
+      "He was born in Hampstead, in north London",
+      "He and his wife Maria had seven children",
+      "His painting The Hay Wain won a gold medal in Paris in 1824"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "The Hay Wain won a gold medal at the Paris Salon in 1824, and Constable had seven children with Maria. He was born in Suffolk and became a Royal Academician in 1829.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/constable_john.shtml",
+        "title": "BBC - History - John Constable",
+        "quote": "won a gold medal at the Salon in Paris",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.tate.org.uk/art/artists/john-constable-108",
+        "title": "John Constable 1776–1837 | Tate",
+        "quote": "earned him a gold medal from Charles X",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/constable_john.shtml",
+        "title": "BBC - History - John Constable",
+        "quote": "left him responsible for their seven children",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.tate.org.uk/art/artists/john-constable-108",
+        "title": "John Constable 1776–1837 | Tate",
+        "quote": "eventually had seven children",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.tate.org.uk/art/artists/john-constable-108",
+        "quote": "They married in 1816, despite opposition from her family, and eventually had seven children.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n29",
+    "chapter": "society",
+    "topic": "Theatre",
+    "style": "multi2",
+    "question": "Which TWO statements about William Shakespeare are correct?",
+    "options": [
+      "His poem Venus and Adonis was published in 1593",
+      "His company's Globe Theatre stood on the south bank of the River Thames",
+      "He died in 1666",
+      "He was Poet Laureate to Queen Victoria"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Venus and Adonis appeared in 1593, and the Globe was rebuilt on the south bank of the Thames. Shakespeare died in 1616, long before Victoria's reign.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/shakespeare_william.shtml",
+        "title": "BBC History - William Shakespeare",
+        "quote": "In 1593 and 1594, Shakespeare’s first poems, 'Venus and Adonis' and 'The Rape of Lucrece', were published",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.vam.ac.uk/articles/the-story-of-theatre",
+        "title": "The story of theatre &middot; V&A",
+        "quote": "his first published work was the poem Venus and Adonis (1593)",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.vam.ac.uk/articles/the-story-of-theatre",
+        "title": "The story of theatre &middot; V&A",
+        "quote": "rebuild it on the south bank of the River Thames, renaming it The Globe",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/shakespeare_william.shtml",
+        "title": "BBC History - William Shakespeare",
+        "quote": "two theatres in the Southwark area of London near the banks of the Thames - the Globe and the Blackfriars",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.vam.ac.uk/articles/the-story-of-theatre",
+        "quote": "rebuild it on the south bank of the River Thames, renaming it The Globe.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-n30",
+    "chapter": "society",
+    "topic": "Palaces",
+    "style": "multi2",
+    "question": "Which TWO statements about Queen Victoria are correct?",
+    "options": [
+      "She was buried beside Prince Albert in the Royal Mausoleum at Frogmore",
+      "She was crowned in St Paul's Cathedral",
+      "She was born at Kensington Palace",
+      "She was born at Balmoral Castle"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Victoria was born at Kensington Palace and buried at Frogmore, in the grounds of Windsor Castle. She was crowned in Westminster Abbey, not St Paul's.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/queen-victoria",
+        "title": "Victoria (r. 1837-1901) | The Royal Family",
+        "quote": "Victoria was born at Kensington Palace, London, on 24 May 1819",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/queen-victoria",
+        "title": "Queen Victoria | Westminster Abbey",
+        "quote": "She was born at Kensington Palace on 24th May 1819",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/queen-victoria",
+        "title": "Victoria (r. 1837-1901) | The Royal Family",
+        "quote": "She was buried at Windsor beside Prince Albert, in the Frogmore Royal Mausoleum",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/queen-victoria",
+        "title": "Queen Victoria | Westminster Abbey",
+        "quote": "buried beside Albert in the Royal Mausoleum at Frogmore in the grounds of Windsor Castle",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/queen-victoria",
+        "quote": "Victoria was born at Kensington Palace, London, on 24 May 1819.",
+        "accessed": "2026-12-03"
+      }
+    }
   }
 ]
