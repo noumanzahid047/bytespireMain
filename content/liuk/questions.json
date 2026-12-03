@@ -1,1 +1,1190 @@
-[]
+[
+  {
+    "chapter": "government",
+    "topic": "Magistrates",
+    "style": "truefalse",
+    "question": "Magistrates are salaried, full-time professional judges.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Magistrates are trained volunteers from the local community and are not paid for the role. Many hold other jobs alongside it.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/become-magistrate",
+        "title": "Become a magistrate - GOV.UK",
+        "quote": "Magistrates are volunteers who hear cases in courts in their community.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/judicial-roles/magistrates/",
+        "title": "Magistrates - Courts and Tribunals Judiciary",
+        "quote": "The role is unpaid and many magistrates are employed alongside their role.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "gov-b02",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/magistrates/",
+        "quote": "They volunteer for at least 13 days a year, plus training",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "government",
+    "topic": "Crown Court",
+    "style": "single",
+    "question": "Which court in England and Wales deals with the most serious criminal offences?",
+    "options": [
+      "The Magistrates' court",
+      "The Youth court",
+      "The Crown Court",
+      "The County court"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The Crown Court handles the most serious crimes, such as murder. Magistrates' courts pass these cases up to it.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/crown-court/",
+        "title": "Crown Court - Courts and Tribunals Judiciary",
+        "quote": "The Crown Court deals with the most serious criminal offences.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/courts",
+        "title": "Criminal courts - GOV.UK",
+        "quote": "Magistrates’ courts always pass the most serious crimes to the Crown Court",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "gov-b03",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/crown-court/",
+        "quote": "The Crown Court deals with the most serious criminal offences.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "government",
+    "topic": "Either way offences",
+    "style": "single",
+    "question": "What are offences called that can be heard in either a magistrates' court or the Crown Court?",
+    "options": [
+      "Summary offences",
+      "Either way offences",
+      "Civil offences",
+      "Appeal offences"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Some crimes are not serious enough to always need the Crown Court, but not minor enough to always stay in a magistrates' court. These are known as either way offences.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/courts",
+        "title": "Criminal courts - GOV.UK",
+        "quote": "These are called ‘either way’ offences and can be heard either in a magistrates’ court or a Crown Court.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/crown-court/",
+        "title": "Crown Court - Courts and Tribunals Judiciary",
+        "quote": "‘either way’ offences (which can be heard in a Magistrates’ court",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "gov-b04",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/magistrates-courts/magistrates-court/",
+        "quote": "these can be dealt with either by magistrates or before a judge and jury at the Crown Court",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "government",
+    "topic": "Jury size",
+    "style": "single",
+    "question": "How many people sit on a jury in a criminal trial in the Crown Court?",
+    "options": [
+      "6",
+      "9",
+      "12",
+      "15"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A Crown Court jury is made up of 12 members of the public. They are chosen at random from the electoral register.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/jury-service",
+        "title": "Jury service - GOV.UK",
+        "quote": "You’ll be part of a jury of 12 people to decide the outcome of a criminal trial.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/crown-court/",
+        "title": "Crown Court - Courts and Tribunals Judiciary",
+        "quote": "The Judge or Recorder sits with a jury of 12 members of the public.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "gov-b05",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/jury-service",
+        "quote": "a jury of 12 people to decide the outcome of a criminal trial",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "government",
+    "topic": "Role of the jury",
+    "style": "single",
+    "question": "In a Crown Court trial, who decides whether the defendant is guilty?",
+    "options": [
+      "The jury",
+      "The police officer in charge",
+      "The judge alone",
+      "The prosecuting lawyer"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The jury of members of the public decides on guilt. The judge's role is to make sure the trial is run fairly and to explain the law.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/crown-court/",
+        "title": "Crown Court - Courts and Tribunals Judiciary",
+        "quote": "The jury decides whether the defendant is guilty.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/jury-service",
+        "title": "Jury service - GOV.UK",
+        "quote": "You’ll be part of a jury of 12 people to decide the outcome of a criminal trial.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "gov-b06",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/jury-service",
+        "quote": "a jury of 12 people to decide the outcome of a criminal trial",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "government",
+    "topic": "Devolved law-making",
+    "style": "truefalse",
+    "question": "The devolved Parliaments and Assemblies in Scotland, Wales and Northern Ireland can make laws on some matters.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Devolution gives these bodies law-making powers over certain areas, such as many domestic policy issues. Other matters stay with the UK Parliament.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/how-government-works",
+        "title": "How government works - GOV.UK",
+        "quote": "their Parliaments/Assemblies have law-making powers for those areas",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.parliament.scot/about/how-parliament-works",
+        "title": "How the Parliament works - Scottish Parliament",
+        "quote": "MSPs take part in examining and passing proposed laws (Bills).",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "gov-b07",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/publications/devolution-guidance-for-civil-servants/devolution-guidance-for-civil-servants",
+        "quote": "the three devolved legislatures which have been given some powers previously held at UK Parliament",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "government",
+    "topic": "Senedd",
+    "style": "single",
+    "question": "Which Welsh body makes laws for Wales, sets taxes and oversees the Welsh Government?",
+    "options": [
+      "The Northern Ireland Assembly",
+      "The Senedd",
+      "Holyrood",
+      "The Welsh county councils"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The Senedd, also called the Welsh Parliament, is the elected body that makes laws and holds the Welsh Government to account.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://senedd.wales/how-we-work/our-role/",
+        "title": "Role of the Senedd - Senedd Cymru",
+        "quote": "We make laws, set taxes and oversee the work of the Welsh Government.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/elections-in-the-uk",
+        "title": "Types of election - GOV.UK",
+        "quote": "Senedd Cymru (Welsh Parliament)",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "gov-b10",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://senedd.wales/how-we-work/our-role/",
+        "quote": "We make laws, set taxes and oversee the work of the Welsh Government.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "values",
+    "topic": "Tolerance of different faiths and beliefs",
+    "style": "single",
+    "question": "Which fundamental British value is mainly about how people treat those who follow a different religion or hold different beliefs?",
+    "options": [
+      "Mutual respect and tolerance",
+      "The rule of law",
+      "Individual liberty",
+      "Democracy"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The government lists mutual respect and tolerance of those with different faiths and beliefs as one of the core British values. It means accepting that others may believe differently from you.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/news/guidance-on-promoting-british-values-in-schools-published",
+        "title": "Guidance on promoting British values in schools published - GOV.UK",
+        "quote": "the fundamental British values of democracy, the rule of law, individual liberty, and mutual respect and tolerance of those with different faiths and beliefs",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/kings-remarks-faith-leaders",
+        "title": "The King's remarks to Faith Leaders - The Royal Family",
+        "quote": "the duty to protect the diversity of our country, including by protecting the space for Faith itself and its practise",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "val-c01",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/news/guidance-on-promoting-british-values-in-schools-published",
+        "quote": "mutual respect and tolerance of those with different faiths and beliefs",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "values",
+    "topic": "Judicial independence",
+    "style": "single",
+    "question": "Why is it important that judges in the UK are independent?",
+    "options": [
+      "So they decide cases on the law and facts, free from pressure by government or other powerful groups",
+      "So they can follow the wishes of whichever party is in government",
+      "So they can be chosen at each general election",
+      "So they can avoid giving reasons for their decisions"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Independent judges decide cases fairly, without being pushed by politicians, the media or pressure groups. This protects ordinary people from unfair treatment.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://ruleoflaw.campaign.gov.uk/what-is-the-rule-of-law/",
+        "title": "What is the Rule of Law? - Attorney General's Office",
+        "quote": "They are free from pressure or influence from government, politicians, or other powerful groups.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/the-judiciary-the-government-and-the-constitution/jud-acc-ind/",
+        "title": "Judicial accountability and independence - Courts and Tribunals Judiciary",
+        "quote": "judges are impartial and independent of central and local government and from pressures from the media, companies, and pressure groups",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "val-c04",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/",
+        "quote": "judges are impartial and independent of central and local government and from pressures from the media, companies, and pressure groups",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "values",
+    "topic": "Freedom of belief",
+    "style": "truefalse",
+    "question": "True or False: Respect for people of different faiths is counted among the fundamental British values.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Mutual respect and tolerance of those with different faiths and beliefs is one of the four values the government sets out. Britain is home to many faiths and none.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/news/guidance-on-promoting-british-values-in-schools-published",
+        "title": "Guidance on promoting British values in schools published - GOV.UK",
+        "quote": "mutual respect and tolerance of those with different faiths and beliefs",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/the-king-and-faith",
+        "title": "The King and Faith - The Royal Family",
+        "quote": "supporting and celebrating other faiths in the UK",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "val-c05",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/news/guidance-on-promoting-british-values-in-schools-published",
+        "quote": "mutual respect and tolerance of those with different faiths and beliefs",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "what-is-uk",
+    "topic": "Crown Dependencies",
+    "style": "truefalse",
+    "question": "True or False: The Isle of Man is part of the United Kingdom.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The Isle of Man is a Crown Dependency. It governs itself, with the Crown as head, and is not part of the UK.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
+        "title": "Crown Dependencies: Jersey, Guernsey and the Isle of Man - GOV.UK",
+        "quote": "The Crown Dependencies are not part of the UK but are self-governing dependencies of the Crown.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "title": "Crown Dependencies - The Royal Family",
+        "quote": "The Crown Dependencies are not part of the United Kingdom, but are self-governing possessions of the British Crown.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "uk-c01",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
+        "quote": "The Crown Dependencies are not part of the UK but are self-governing dependencies of the Crown.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "what-is-uk",
+    "topic": "Crown Dependencies",
+    "style": "multi2",
+    "question": "Which TWO of the following are Crown Dependencies?",
+    "options": [
+      "Isle of Man",
+      "Bailiwick of Guernsey",
+      "Isle of Wight",
+      "Anglesey"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "The Crown Dependencies are Jersey, Guernsey and the Isle of Man. The Isle of Wight is part of England and Anglesey is part of Wales.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
+        "title": "Crown Dependencies: Jersey, Guernsey and the Isle of Man - GOV.UK",
+        "quote": "The Crown Dependencies are the Bailiwick of Jersey, the Bailiwick of Guernsey",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "title": "Crown Dependencies - The Royal Family",
+        "quote": "these are the Bailiwicks of Jersey and Guernsey which make up Channel Islands, and the Isle of Man.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "uk-c02",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
+        "quote": "The Crown Dependencies are not part of the UK but are self-governing dependencies of the Crown.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "what-is-uk",
+    "topic": "Patron saints",
+    "style": "single",
+    "question": "On which date is St George's Day, the feast day of England's patron saint, celebrated?",
+    "options": [
+      "23 April",
+      "1 March",
+      "17 March",
+      "30 November"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "St George's Day is on 23 April. The other dates belong to St David (1 March), St Patrick (17 March) and St Andrew (30 November).",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.english-heritage.org.uk/visit/whats-on/st-georges-day/",
+        "title": "St George's Day - English Heritage",
+        "quote": "The feast day of St George, patron saint of England, is celebrated on 23 April every year.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://blogs.fcdo.gov.uk/ukinnorthmacedonia/2015/03/01/dydd-hapus-gwyl-dewi-happy-st-davids-day/",
+        "title": "Dydd Hapus Gŵyl Dewi! - UK in North Macedonia (GOV.UK)",
+        "quote": "17 March, 23 April and 30 November for St Patrick, St George and St Andrew",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "uk-c04",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "quote": "23 April: St George’s Day (in England)",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "history",
+    "topic": "Norman Conquest",
+    "style": "single",
+    "question": "In which building was William of Normandy crowned king of England on Christmas Day 1066?",
+    "options": [
+      "Westminster Abbey",
+      "Canterbury Cathedral",
+      "Winchester Cathedral",
+      "St Paul's Cathedral"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "After his victory at Hastings, William went to London and was crowned at Westminster Abbey, starting a tradition of coronations there.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/william-the-conqueror",
+        "title": "William I 'The Conqueror' - The Royal Family",
+        "quote": "William was crowned on Christmas Day 1066 in Westminster Abbey",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/william-i-the-conqueror",
+        "title": "William I (the Conqueror) - Westminster Abbey",
+        "quote": "was crowned in Westminster Abbey on Christmas Day 1066",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "hist-a01",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/william-the-conqueror",
+        "quote": "William was crowned on Christmas Day 1066 in Westminster Abbey.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "history",
+    "topic": "Tudors and the Reformation",
+    "style": "multi2",
+    "question": "Which TWO of these followed Henry VIII's break with the Pope in Rome?",
+    "options": [
+      "The Church of England was established",
+      "The monasteries were dissolved",
+      "The Spanish Armada was defeated",
+      "Magna Carta was sealed"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Henry's quarrel with Rome over his divorce led to a separate Church of England, and monastic lands were broken up and sold off. The Armada came under Elizabeth I and Magna Carta was centuries earlier.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/henry-viii",
+        "title": "Henry VIII - The Royal Family",
+        "quote": "The other effect of the English Protestant Reformation was the Dissolution of Monasteries",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-viii",
+        "title": "Henry VIII - Westminster Abbey",
+        "quote": "led to his break with the Pope and Rome, leading to the establishment of the Church of England",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "hist-a02",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/henry-viii",
+        "quote": "the Protestant Reformation, which led to the formation of the Church of England.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "history",
+    "topic": "Act of Union 1707",
+    "style": "truefalse",
+    "question": "The Treaty of Union joining England and Scotland came into effect during the reign of Queen Anne.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The union took effect on 1 May 1707, in Anne's reign, creating the Kingdom of Great Britain.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/anne-r1702-1714",
+        "title": "Anne (r.1702-1714) - The Royal Family",
+        "quote": "The Treaty of Union came into effect on 1 May 1707",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/queen-anne",
+        "title": "Queen Anne - Westminster Abbey",
+        "quote": "Her reign is remembered for the Union of England with Scotland in 1707",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "hist-a03",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/queen-anne",
+        "quote": "form a Union Parliament which would sit at Westminster from 1707",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "history",
+    "topic": "Elizabeth I and the Armada",
+    "style": "single",
+    "question": "During whose reign did the English navy defeat the Spanish Armada?",
+    "options": [
+      "Elizabeth I",
+      "Henry VIII",
+      "Mary I",
+      "James I"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The Armada was a Spanish invasion fleet sent in 1588 and beaten by the English navy under Elizabeth I.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "title": "Elizabeth I - The Royal Family",
+        "quote": "the English navy scored a great victory over the Spanish invasion fleet of around 130 ships",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/elizabeth-i",
+        "title": "Elizabeth I - Westminster Abbey",
+        "quote": "remembered for the defeat of the Spanish Armada",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "hist-a04",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "quote": "the English navy scored a great victory over the Spanish invasion fleet",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "history",
+    "topic": "Victorian era",
+    "style": "single",
+    "question": "In 1877, which additional title did Queen Victoria take?",
+    "options": [
+      "Empress of India",
+      "Queen of Canada",
+      "Lady of the Isles",
+      "Defender of Europe"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "After Britain took direct control of India, Victoria became Empress of India, reflecting the height of the British Empire.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/queen-victoria",
+        "title": "Queen Victoria - The Royal Family",
+        "quote": "in 1877 Victoria became Empress of India under the Royal Titles Act",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/queen-victoria",
+        "title": "Queen Victoria - Westminster Abbey",
+        "quote": "she was proclaimed Empress of India in 1877",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "hist-a05",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/queen-victoria",
+        "quote": "in 1877 Victoria became Empress of India under the Royal Titles Act",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "history",
+    "topic": "Victorian era",
+    "style": "truefalse",
+    "question": "Queen Victoria married Prince Albert in 1840.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Victoria married her cousin Prince Albert in 1840, and he strongly influenced the arts, science and trade of her reign.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/queen-victoria",
+        "title": "Queen Victoria - The Royal Family",
+        "quote": "whom she married in 1840",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/queen-victoria",
+        "title": "Queen Victoria - Westminster Abbey",
+        "quote": "She married her first cousin Prince Albert of Saxe-Coburg and Gotha",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "hist-a06",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/queen-victoria",
+        "quote": "Prince Albert , whom she married in 1840.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "history",
+    "topic": "Civil War and Cromwell",
+    "style": "single",
+    "question": "Outside which London building was King Charles I beheaded?",
+    "options": [
+      "The Banqueting House in Whitehall",
+      "The Tower of London",
+      "St Paul's Cathedral",
+      "Westminster Abbey"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "After a trial, Charles I was executed on a scaffold outside the Banqueting House in Whitehall, ending the Civil War period for the monarchy.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/charles-i",
+        "title": "Charles I - The Royal Family",
+        "quote": "Charles was beheaded on a scaffold outside the Banqueting House in Whitehall, London",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/charles-i",
+        "title": "Charles I - Westminster Abbey",
+        "quote": "he was beheaded in Whitehall outside the Banqueting House",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "hist-a07",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/charles-i",
+        "quote": "Charles was beheaded on a scaffold outside the Banqueting House in Whitehall, London.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "history",
+    "topic": "The Restoration",
+    "study": "",
+    "style": "single",
+    "question": "Who was restored to the throne in 1660, after the death of Oliver Cromwell?",
+    "options": [
+      "Charles II",
+      "James II",
+      "William III",
+      "Richard Cromwell"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Cromwell died in 1658 and his son Richard soon resigned, so Charles II was invited back from exile and restored in 1660.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/charles-ii",
+        "title": "Charles II - The Royal Family",
+        "quote": "in 1660 he was invited back to London and restored to his father's throne",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/charles-ii",
+        "title": "Charles II - Westminster Abbey",
+        "quote": "Cromwell died in 1658 and his son Richard resigned leaving the way clear for the restoration",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "hist-a08",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/charles-ii",
+        "quote": "in 1660 he was invited back to London and restored to his father's throne.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "history",
+    "topic": "Elizabeth I",
+    "style": "truefalse",
+    "question": "Elizabeth I became queen after the death of her half-sister, Mary I.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Mary I died in 1558 and Elizabeth, her half-sister, took the throne.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "title": "Elizabeth I - The Royal Family",
+        "quote": "Elizabeth succeeded to the throne on her half-sister",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/elizabeth-i",
+        "title": "Elizabeth I - Westminster Abbey",
+        "quote": "She succeeded her half-sister Mary I in 1558",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "hist-a09",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "quote": "Elizabeth succeeded to the throne on her half-sister's death in November 1558.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "history",
+    "topic": "Glorious Revolution and Bill of Rights 1689",
+    "style": "single",
+    "question": "After the Glorious Revolution and the Bill of Rights, which religion did the sovereign have to swear in the coronation oath to maintain?",
+    "options": [
+      "The Protestant religion",
+      "The Roman Catholic religion",
+      "The Jewish religion",
+      "No particular religion"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Following 1689 the monarch had to be Protestant and swear to uphold the Protestant religion; William was invited to safeguard the Protestant succession.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/william-and-mary",
+        "title": "William III and Mary II - The Royal Family",
+        "quote": "The Sovereign was required in his coronation oath to swear to maintain the Protestant religion",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/mary-ii",
+        "title": "Mary II - Westminster Abbey",
+        "quote": "to come to England to safeguard the Protestant succession and rule jointly with Mary as William III",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "hist-a10",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/william-and-mary",
+        "quote": "The Sovereign was required in his coronation oath to swear to maintain the Protestant religion.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "society",
+    "topic": "British architecture",
+    "style": "single",
+    "question": "Which architect is best known for designing St Paul's Cathedral in London?",
+    "options": [
+      "Sir Christopher Wren",
+      "Sir Charles Barry",
+      "Sir Edwin Lutyens",
+      "John Nash"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Wren designed the cathedral that rose after the Great Fire of London and is buried there.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.rmg.co.uk/stories/topics/christopher-wren",
+        "title": "Christopher Wren - Royal Museums Greenwich",
+        "quote": "Christopher Wren is best known as the architect of St. Paul's Cathedral",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/sir-christopher-wren",
+        "title": "Sir Christopher Wren - Westminster Abbey",
+        "quote": "He is most famous for the re-building of St Paul's cathedral where he is buried.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-d01",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.rmg.co.uk/stories/topics/christopher-wren",
+        "quote": "His own view was that St. Paul's Cathedral was his",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "society",
+    "topic": "UK geography",
+    "style": "single",
+    "question": "What is the highest mountain in the United Kingdom?",
+    "options": [
+      "Snowdon",
+      "Scafell Pike",
+      "Ben Nevis",
+      "Slieve Donard"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Ben Nevis, in the Scottish Highlands, is the tallest peak in Britain. Snowdon is the highest in Wales and Scafell Pike in England.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-154646",
+        "title": "Ben Nevis from the end of the Caledonian Canal - Royal Museums Greenwich",
+        "quote": "it is the highest mountain of the British Isles",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://forestryandland.gov.scot/visit/glen-nevis",
+        "title": "Glen Nevis Forest Visitor Guide - Forestry and Land Scotland",
+        "quote": "Spectacular views of Britain's highest mountain",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-d02",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/news/royal-marines-help-blind-man-up-ben-nevis",
+        "quote": "first blind man to climb Britain’s highest mountain",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "society",
+    "topic": "Arts and culture",
+    "style": "single",
+    "question": "In which English county did William Shakespeare grow up, in the town of Stratford-upon-Avon?",
+    "options": [
+      "Kent",
+      "Warwickshire",
+      "Yorkshire",
+      "Devon"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Shakespeare was born in Stratford-upon-Avon in Warwickshire and went to the grammar school there.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.vam.ac.uk/articles/the-story-of-theatre",
+        "title": "The story of theatre - V&A",
+        "quote": "born 1564 in Stratford-upon-Avon, Warwickshire, is England's most famous playwright",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/clarencehouse/speech/speech-hrh-prince-wales-annual-shakespeare-birthday-lecture-swan-theatre-stratford-upon-avon",
+        "title": "Shakespeare Birthday Lecture speech - The Royal Family",
+        "quote": "brought up in this gentle Warwickshire countryside, educated at the Grammar School in Stratford",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-d03",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.vam.ac.uk/articles/the-story-of-theatre",
+        "quote": "born 1564 in Stratford-upon-Avon, Warwickshire, is England's most famous playwright",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "society",
+    "topic": "Patron saints",
+    "style": "single",
+    "question": "Which saint is the patron saint of Wales, remembered each year on 1 March?",
+    "options": [
+      "St Patrick",
+      "St David",
+      "St Andrew",
+      "St George"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "St David's Day on 1 March honours the patron saint of Wales. Welsh people often wear a daffodil or leek that day.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://museum.wales/articles/1183/St-Davids-Day/",
+        "title": "St David's Day in Wales - Museum Wales",
+        "quote": "is celebrated every year on 1 March in honour of St David, the patron saint of Wales",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://blogs.fcdo.gov.uk/chrisallan/2016/03/01/st-davids-day-3/",
+        "title": "St David's day - FCDO Blogs",
+        "quote": "Saint David is the patron of Wales, but who was he?",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-d04",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://museum.wales/articles/1183/St-Davids-Day/",
+        "quote": "is celebrated every year on 1 March in honour of St David, the patron saint of Wales",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "society",
+    "topic": "Patron saints",
+    "style": "single",
+    "question": "On which date is St George's Day, honouring the patron saint of England?",
+    "options": [
+      "1 March",
+      "17 March",
+      "23 April",
+      "30 November"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "St George's Day falls on 23 April each year. The other dates belong to the Welsh, Irish and Scottish patron saints' days.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.english-heritage.org.uk/visit/whats-on/st-georges-day/",
+        "title": "St George's Day - English Heritage",
+        "quote": "The feast day of St George, patron saint of England, is celebrated on 23 April every year.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/the-order-of-the-garter",
+        "title": "The Order of the Garter - The Royal Family",
+        "quote": "if there are vacancies in the Order, appointments are announced on St George's Day (23 April)",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-d05",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.english-heritage.org.uk/visit/whats-on/st-georges-day/",
+        "quote": "The feast day of St George, patron saint of England, is celebrated on 23 April every year.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "society",
+    "topic": "Remembrance",
+    "style": "truefalse",
+    "question": "Remembrance Sunday is held in November, on a Sunday close to Armistice Day (11 November).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "People remember those who died in war on the Sunday nearest 11 November, the day fighting ended in the First World War.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/news/remembrance-day-we-will-remember-them",
+        "title": "Remembrance Day: We will remember them - GOV.UK",
+        "quote": "usually held on the nearest Sunday to 11 November, which was Armistice Day",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/remembrance-events",
+        "title": "Remembrance events - The Royal Family",
+        "quote": "On the second Sunday of each November",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-d08",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/guidance/national-service-of-remembrance-sunday-9-november-2025",
+        "quote": "National Service of Remembrance: Sunday 9 November 2025",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "chapter": "society",
+    "topic": "Religion and festivals",
+    "style": "multi2",
+    "question": "Which TWO of these groups celebrate Diwali, the Festival of Lights?",
+    "options": [
+      "Hindus",
+      "Christians",
+      "Sikhs",
+      "Muslims"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Diwali is marked by Hindus, Sikhs and Jains, and it stands for light winning over darkness.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/news/messages-for-diwali-2014",
+        "title": "Messages for Diwali 2014 - GOV.UK",
+        "quote": "celebrated by Hindus, Jains and Sikhs around the world",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://blog.sciencemuseum.org.uk/happy-diwali/",
+        "title": "Happy Diwali - Science Museum Blog",
+        "quote": "Today Hindus, Jains, Sikhs and Buddhists around the world celebrate the auspicious festival of Diwali.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-d10",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/news/messages-for-diwali-2014",
+        "quote": "The annual festival is celebrated by Hindus, Jains and Sikhs around the world",
+        "accessed": "2026-12-03"
+      }
+    }
+  }
+]
