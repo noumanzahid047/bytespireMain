@@ -46,7 +46,7 @@ nav a:hover{text-decoration:underline}
 
 /* sample report */
 .report{background:var(--bg);border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 50px -28px rgba(16,20,24,.45);padding:clamp(18px,3vw,30px);position:relative}
-.report .tag{position:absolute;top:14px;right:16px;font-size:12px;color:var(--slate)}
+.report .tag{display:block;text-align:right;margin:-6px 0 6px;font-size:12px;color:var(--slate)}
 .rhead{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:18px;font-size:14px}
 .rbody{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;align-items:center}
 .ring{position:relative;width:150px;height:150px}
@@ -113,5 +113,4 @@ footer .legal{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);
   header.top nav{flex-wrap:nowrap;overflow-x:auto;width:100%;gap:18px;font-size:14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
   header.top nav::-webkit-scrollbar{display:none}
   header.top nav a{white-space:nowrap;padding:8px 0}
-  .report .tag{position:static;display:block;text-align:right;margin:-4px 0 8px}
 }
