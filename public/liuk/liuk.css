@@ -105,3 +105,4 @@ nav[aria-label=Breadcrumb] a{padding:0;text-decoration:underline;text-underline-
 .tq details{padding:4px 0}
 .tq summary{font-weight:700;cursor:pointer;color:var(--ink)}
 .tq details p{margin:8px 0 0}
+@media(max-width:640px){.cmp{font-size:13px}.cmp th,.cmp td{padding:8px 6px;hyphens:auto;-webkit-hyphens:auto}}
