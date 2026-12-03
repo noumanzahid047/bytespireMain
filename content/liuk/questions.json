@@ -7615,5 +7615,2184 @@
         "accessed": "2026-12-03"
       }
     }
+  },
+  {
+    "id": "val-o01",
+    "chapter": "values",
+    "topic": "Equality law",
+    "style": "single",
+    "question": "Which law brought together existing equality legislation and protects people from discrimination?",
+    "options": [
+      "The Bill of Rights 1689",
+      "The Equality Act 2010",
+      "The Human Rights Act 1998",
+      "The Scotland Act 1998"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The Equality Act 2010 pulled earlier equality laws into one Act. It is the law that protects people from discrimination at work and in wider society.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.scot/policies/gender-equality/",
+        "title": "Gender equality - gov.scot",
+        "quote": "The Equality Act 2010 brought together existing equality legislation.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/discrimination-your-rights",
+        "title": "Discrimination: your rights - GOV.UK",
+        "quote": "legally protected from discrimination by the Equality Act 2010",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.scot/policies/gender-equality/",
+        "quote": "The Equality Act 2010 brought together existing equality legislation.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-o02",
+    "chapter": "values",
+    "topic": "Protected characteristics",
+    "style": "single",
+    "question": "What does equality law call personal features such as age, disability and race, which people must not be treated unfairly because of?",
+    "options": [
+      "Public duties",
+      "Protected characteristics",
+      "Civil liberties",
+      "Fundamental values"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "These features are known as protected characteristics. Treating someone worse because of one of them can be unlawful discrimination.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/discrimination-your-rights",
+        "title": "Discrimination: your rights - GOV.UK",
+        "quote": "These are called ‘protected characteristics’.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.scot/policies/gender-equality/",
+        "title": "Gender equality - gov.scot",
+        "quote": "It focuses on people with the following protected characteristics",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/discrimination-your-rights",
+        "quote": "These are called ‘protected characteristics’.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-o03",
+    "chapter": "values",
+    "topic": "Protected characteristics",
+    "style": "single",
+    "question": "Which of these is a protected characteristic under UK equality law?",
+    "options": [
+      "Living in a city",
+      "Supporting a particular football club",
+      "Gender reassignment",
+      "Owning a car"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Gender reassignment is on the official list of protected characteristics. The other options are not on that list.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/discrimination-your-rights",
+        "title": "Discrimination: your rights - GOV.UK",
+        "quote": "gender reassignment",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.scot/policies/gender-equality/",
+        "title": "Gender equality - gov.scot",
+        "quote": "age, disability, gender reassignment, marriage or civil partnership, pregnancy or maternity, race, sex, sexual orientation and religion and belief",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/discrimination-your-rights",
+        "quote": "gender reassignment",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-o05",
+    "chapter": "values",
+    "topic": "Protected characteristics",
+    "style": "truefalse",
+    "question": "True or False: Being married or in a civil partnership is a protected characteristic.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Marriage and civil partnership is one of the characteristics on the protected list, so people cannot lawfully be treated unfairly because of it.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/discrimination-your-rights",
+        "title": "Discrimination: your rights - GOV.UK",
+        "quote": "being married or in a civil partnership",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.scot/policies/gender-equality/",
+        "title": "Gender equality - gov.scot",
+        "quote": "age, disability, gender reassignment, marriage or civil partnership, pregnancy or maternity, race, sex, sexual orientation and religion and belief",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/discrimination-your-rights",
+        "quote": "being married or in a civil partnership",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-o06",
+    "chapter": "values",
+    "topic": "Protected characteristics",
+    "style": "truefalse",
+    "question": "True or False: Supporting a particular football club is one of the protected characteristics in equality law.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The protected list covers things like age, disability, race and religion or belief. The team you support is not on it.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/discrimination-your-rights",
+        "title": "Discrimination: your rights - GOV.UK",
+        "quote": "It is against the law to discriminate against anyone because of",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.scot/policies/gender-equality/",
+        "title": "Gender equality - gov.scot",
+        "quote": "age, disability, gender reassignment, marriage or civil partnership, pregnancy or maternity, race, sex, sexual orientation and religion and belief",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/discrimination-your-rights",
+        "quote": "These are called ‘protected characteristics’.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-o07",
+    "chapter": "values",
+    "topic": "Protected characteristics",
+    "style": "multi2",
+    "question": "Which TWO of these are protected characteristics under equality law?",
+    "options": [
+      "Keeping a pet",
+      "Disability",
+      "Being pregnant or on maternity leave",
+      "Having a driving licence"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Pregnancy and maternity, and disability, are both protected characteristics. Having a licence or a pet is not.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/discrimination-your-rights",
+        "title": "Discrimination: your rights - GOV.UK",
+        "quote": "being pregnant or on maternity leave disability",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.scot/policies/gender-equality/",
+        "title": "Gender equality - gov.scot",
+        "quote": "age, disability, gender reassignment, marriage or civil partnership, pregnancy or maternity, race, sex, sexual orientation and religion and belief",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/discrimination-your-rights",
+        "quote": "being pregnant or on maternity leave",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-o08",
+    "chapter": "values",
+    "topic": "Rule of law",
+    "style": "single",
+    "question": "Under the rule of law, how should people be treated in the eyes of the law?",
+    "options": [
+      "Better, if they hold public office",
+      "Differently, depending on their wealth",
+      "Differently, depending on their job",
+      "The same, whoever they are"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Equality before the law means nobody gets special treatment because of who they are. Judges are expected to treat everyone fairly and equally.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://ruleoflaw.campaign.gov.uk/what-is-the-rule-of-law/",
+        "title": "What is the Rule of Law? - Attorney General's Office",
+        "quote": "Everyone is treated the same under the law.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/three-is/",
+        "title": "Three Is: Independence, Impartiality and Integrity - Courts and Tribunals Judiciary",
+        "quote": "The judiciary should treat all members of the public equally and fairly, no matter who they are.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://ruleoflaw.campaign.gov.uk/what-is-the-rule-of-law/",
+        "quote": "Everyone is treated the same under the law.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-o09",
+    "chapter": "values",
+    "topic": "Rule of law",
+    "style": "truefalse",
+    "question": "True or False: Because they are independent, judges are above the law.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Independence means judges decide cases without outside pressure, not that they are exempt from the law. Judges must obey the law like everyone else.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/independence/",
+        "title": "Independence - Courts and Tribunals Judiciary",
+        "quote": "it is not right to say that judges are above the law",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://ruleoflaw.campaign.gov.uk/what-is-the-rule-of-law/",
+        "title": "What is the Rule of Law? - Attorney General's Office",
+        "quote": "No one is above them. Not the government, not big businesses, not anyone.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/independence/",
+        "quote": "it is not right to say that judges are above the law.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-o12",
+    "chapter": "values",
+    "topic": "Protected characteristics",
+    "style": "truefalse",
+    "question": "True or False: Religion or belief is a protected characteristic.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Equality law protects people from unfair treatment because of their religion or belief. This sits alongside the British value of tolerance of different faiths.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/discrimination-your-rights",
+        "title": "Discrimination: your rights - GOV.UK",
+        "quote": "religion or belief",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.scot/policies/gender-equality/",
+        "title": "Gender equality - gov.scot",
+        "quote": "age, disability, gender reassignment, marriage or civil partnership, pregnancy or maternity, race, sex, sexual orientation and religion and belief",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/discrimination-your-rights",
+        "quote": "religion or belief",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-q01",
+    "chapter": "government",
+    "topic": "The Prime Minister and Cabinet",
+    "style": "single",
+    "question": "Who can the Prime Minister choose as government ministers?",
+    "options": [
+      "Members of the House of Commons only",
+      "Members of the House of Commons and the House of Lords",
+      "Members of the devolved parliaments",
+      "Senior judges and civil servants"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Ministers are picked by the Prime Minister from sitting MPs and peers, so the government is drawn from both Houses of Parliament.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/how-government-works",
+        "title": "How government works - GOV.UK",
+        "quote": "Ministers are chosen by the Prime Minister from the members of the House of Commons and House of Lords.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/justice-sys-and-constitution/",
+        "title": "The justice system and the constitution - Courts and Tribunals Judiciary",
+        "quote": "the government (or executive) is made up of MPs and peers who are also members of the legislature",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/how-government-works",
+        "quote": "Ministers are chosen by the Prime Minister from the members of the House of Commons and House of Lords.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-q02",
+    "chapter": "government",
+    "topic": "The Prime Minister and Cabinet",
+    "style": "single",
+    "question": "Which government post does the Lord Chancellor also hold today?",
+    "options": [
+      "Chancellor of the Exchequer",
+      "Speaker of the House of Lords",
+      "Leader of the Opposition",
+      "Secretary of State for Justice"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The same minister holds both titles: Lord Chancellor and Secretary of State for Justice. The Lord Chancellor is no longer the Speaker of the House of Lords.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
+        "title": "Crown Dependencies: Jersey, Guernsey and the Isle of Man - GOV.UK",
+        "quote": "The Lord Chancellor and Secretary of State for Justice is the Privy Counsellor with special responsibility for Island Affairs",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "title": "Crown Dependencies | The Royal Family",
+        "quote": "The Secretary of State for Justice and Lord Chancellor is the Privy Counsellor and the minister responsible for the affairs of the Channel Islands.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/ministers",
+        "quote": "Lord Chancellor and Secretary of State for Justice",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-q04",
+    "chapter": "government",
+    "topic": "Parliament",
+    "style": "single",
+    "question": "In which year were the Houses of Parliament destroyed by fire?",
+    "options": [
+      "1666",
+      "1801",
+      "1834",
+      "1707"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A fire destroyed the old Houses of Parliament in 1834. A new Palace of Westminster was built, and Queen Victoria later attended the first State Opening there.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/royal-residences-buckingham-palace",
+        "title": "Buckingham Palace | The Royal Family",
+        "quote": "the Houses of Parliament were destroyed by fire in 1834",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/victoria_queen.shtml",
+        "title": "Queen Victoria (1819 - 1901) - BBC History",
+        "quote": "The original building had been demolished by fire in 1834.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/royal-residences-buckingham-palace",
+        "quote": "when the Houses of Parliament were destroyed by fire in 1834",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-q05",
+    "chapter": "government",
+    "topic": "The armed forces",
+    "style": "single",
+    "question": "Where is a gun fired in London to mark the start of the two-minute silence on Remembrance Sunday?",
+    "options": [
+      "Horse Guards Parade",
+      "The Tower of London",
+      "Trafalgar Square",
+      "Hyde Park"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A gun on Horse Guards Parade, fired by the King's Troop, signals the start of the national two-minute silence while the service begins at the nearby Cenotaph.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/guidance/national-service-of-remembrance-sunday-8-november-2026",
+        "title": "National Service of Remembrance, Sunday 8 November 2026 - GOV.UK",
+        "quote": "National two-minute silence marked by the firing of guns from King’s Troop on Horse Guards Parade.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/remembrance-events",
+        "title": "Remembrance events | The Royal Family",
+        "quote": "a single gun on Horse Guards Parade is fired",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/guidance/national-service-of-remembrance-sunday-13-november",
+        "quote": "National two-minute silence marked by the firing of guns from King’s Troop on Horse Guards Parade.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-q06",
+    "chapter": "government",
+    "topic": "Parliament",
+    "style": "multi2",
+    "question": "Which TWO parliamentary occasions are days when the Union Flag must be flown on UK government buildings?",
+    "options": [
+      "The Budget statement",
+      "Prime Minister's Questions",
+      "The prorogation of a session of Parliament",
+      "The State Opening of Parliament"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "The Union Flag is flown on the day a session of Parliament is opened and on the day it is prorogued (brought to an end). Budget day and Prime Minister's Questions are not designated days.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "title": "Union Flag flying guidance for UK government buildings - GOV.UK",
+        "quote": "The day of the opening of a Session of the Houses of Parliament by His Majesty",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/union-jack",
+        "title": "Union Jack | The Royal Family",
+        "quote": "on the days of the State Opening and prorogation of Parliament",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "quote": "the day of the prorogation of a Session of the Houses of Parliament",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-q07",
+    "chapter": "government",
+    "topic": "Parliament",
+    "style": "truefalse",
+    "question": "Charles I dissolved Parliament several times and decided to govern without it.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "After repeated quarrels with Parliament over money, politics and religion, Charles I chose to rule without calling it. This was within the monarch's powers at the time but became hugely unpopular.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/charles-i",
+        "title": "King Charles I | Westminster Abbey",
+        "quote": "The King dissolved Parliament several times and decided to govern without it.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/charles-i",
+        "title": "Charles I | The Royal Family",
+        "quote": "Charles's decision to rule without Parliament was technically within the King's royal prerogative",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/charles-i",
+        "quote": "The King dissolved Parliament several times and decided to govern without it.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-q08",
+    "chapter": "government",
+    "topic": "General elections",
+    "style": "single",
+    "question": "Earl Grey led the push for parliamentary reform in the early 1830s. Which party did he lead?",
+    "options": [
+      "The Tories",
+      "The Jacobites",
+      "The Chartists",
+      "The Whigs"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Earl Grey led the Whigs. His government won an election and pushed a reform bill through against Tory and House of Lords opposition.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/william-iv",
+        "title": "William IV | The Royal Family",
+        "quote": "Earl Grey's Whig government won a further election",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/wellington_duke_of.shtml",
+        "title": "Duke of Wellington (1769 - 1852) - BBC History",
+        "quote": "Whig party leader Earl Grey led the calls for reform",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/wellington_duke_of.shtml",
+        "quote": "Whig leader Earl Grey led the charge for reform.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-q09",
+    "chapter": "government",
+    "topic": "The Prime Minister and Cabinet",
+    "style": "single",
+    "question": "Which Prime Minister's government passed the Royal Titles Act that made Queen Victoria Empress of India?",
+    "options": [
+      "Lord Melbourne",
+      "Robert Peel",
+      "William Gladstone",
+      "Benjamin Disraeli"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Disraeli was Prime Minister when Victoria became Empress of India in 1877, and he advised her to accept the title.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/queen-victoria",
+        "title": "Queen Victoria | The Royal Family",
+        "quote": "in 1877 Victoria became Empress of India under the Royal Titles Act passed by Disraeli's government",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/victoria_queen.shtml",
+        "title": "Queen Victoria (1819 - 1901) - BBC History",
+        "quote": "She accepted the title on the advice of her seventh prime minister Benjamin Disraeli",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/queen-victoria",
+        "quote": "Victoria became Empress of India under the Royal Titles Act passed by Disraeli's government.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-q10",
+    "chapter": "government",
+    "topic": "The constitution and monarchy",
+    "style": "single",
+    "question": "Which anti-monarchy movement grew strong during Queen Victoria's reign?",
+    "options": [
+      "The Chartist movement",
+      "The temperance movement",
+      "The Jacobite movement",
+      "The republican movement"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Republicans, who wanted to do away with the monarchy, gained support during Victoria's reign, partly because she kept out of public view for many years after Prince Albert died.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/queen-victoria",
+        "title": "Queen Victoria | The Royal Family",
+        "quote": "quite a strong republican movement developed",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/victoria_queen.shtml",
+        "title": "Queen Victoria (1819 - 1901) - BBC History",
+        "quote": "to stem a growing republican movement in Britain",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/victoria_queen.shtml",
+        "quote": "to stem a growing republican movement in Britain",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-q11",
+    "chapter": "government",
+    "topic": "The monarch's role in government",
+    "style": "multi2",
+    "question": "After Prince Albert died, Queen Victoria withdrew from public life. Which TWO duties did she keep up?",
+    "options": [
+      "Dealing with her official correspondence",
+      "Opening Parliament in person every year",
+      "Chairing meetings of the Cabinet",
+      "Giving audiences to her ministers"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "Victoria kept up her official correspondence and kept meeting her ministers. She opened Parliament in person only rarely, and the monarch does not chair the Cabinet.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/queen-victoria",
+        "title": "Queen Victoria | The Royal Family",
+        "quote": "she never neglected her official Correspondence, and continued to give audiences to her ministers",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/victoria_queen.shtml",
+        "title": "Queen Victoria (1819 - 1901) - BBC History",
+        "quote": "kept up with her correspondence and continued to give audiences to ministers and official visitors",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/queen-victoria",
+        "quote": "she never neglected her official Correspondence, and continued to give audiences to her ministers and official visitors",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-q12",
+    "chapter": "government",
+    "topic": "The Prime Minister and Cabinet",
+    "style": "single",
+    "question": "Which of Henry VIII's advisers served as Lord Chancellor?",
+    "options": [
+      "William Cecil",
+      "Thomas Cranmer",
+      "Thomas Wolsey",
+      "Francis Walsingham"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Wolsey became Lord Chancellor in 1515 and had great influence over Henry's government. Cranmer was an archbishop, while Cecil and Walsingham served Elizabeth I.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/henry-viii",
+        "title": "Henry VIII | The Royal Family",
+        "quote": "Thomas Wolsey, an Ipswich butcher's son, who became Lord Chancellor in 1515",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/justice-sys-and-constitution/",
+        "title": "The justice system and the constitution - Courts and Tribunals Judiciary",
+        "quote": "They include: Thomas á Becket, Cardinal Wolsey, Thomas More and Francis Bacon",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/henry-viii",
+        "quote": "Thomas Wolsey, an Ipswich butcher's son, who became Lord Chancellor in 1515.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-r01",
+    "chapter": "history",
+    "topic": "Stuart monarchs",
+    "style": "single",
+    "question": "Which French princess did King Charles I marry?",
+    "options": [
+      "Eleanor of Aquitaine",
+      "Catherine of Valois",
+      "Marie Antoinette",
+      "Henrietta Maria"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Charles I married Henrietta Maria, a Roman Catholic daughter of the King of France. The marriage made many of his Protestant subjects uneasy.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/charles-i",
+        "title": "Charles I (r. 1625-1649) | The Royal Family",
+        "quote": "he had married a Roman Catholic, Henrietta Maria of France",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/charles-i",
+        "title": "Charles I | Westminster Abbey",
+        "quote": "he married Henrietta Maria, daughter of the King of France",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/charles-i",
+        "quote": "he had married a Roman Catholic, Henrietta Maria of France",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-r02",
+    "chapter": "history",
+    "topic": "Elizabethan England",
+    "style": "multi2",
+    "question": "Which TWO of these were leading ministers of Elizabeth I?",
+    "options": [
+      "Thomas Wolsey",
+      "William Cecil",
+      "Francis Walsingham",
+      "Thomas Cromwell"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Cecil served Elizabeth as Secretary of State, and Walsingham ran her intelligence work. Wolsey and Cromwell had both served her father, Henry VIII.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/elizabeth_i_queen.shtml",
+        "title": "BBC History - Elizabeth I",
+        "quote": "including William Cecil, Lord Burghley as her Secretary of State and Sir Francis Walsingham, in charge of intelligence",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "title": "Elizabeth I (r.1558-1603) | The Royal Family",
+        "quote": "these included William Cecil, later Lord Burghley (Secretary of State), Sir Christopher Hatton (Lord Chancellor) and Sir Francis Walsingham",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "quote": "chose her ministers well; these included William Cecil",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-r03",
+    "chapter": "history",
+    "topic": "Elizabethan England",
+    "style": "single",
+    "question": "Elizabeth I said she did not want to \"make windows into men's souls\". What did she ask of her subjects in religion?",
+    "options": [
+      "A pilgrimage to Canterbury every year",
+      "Daily attendance at Catholic Mass",
+      "An outward show of conformity",
+      "A written oath of loyalty to the Pope"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Elizabeth was content as long as people outwardly followed the Church of England, rather than inquiring into their private beliefs. This helped her church settlement last.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/elizabeth_i_queen.shtml",
+        "title": "BBC History - Elizabeth I",
+        "quote": "was satisfied as long as her subjects gave an outward show of conformity",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "title": "Elizabeth I (r.1558-1603) | The Royal Family",
+        "quote": "she asked for outward uniformity",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "quote": "she asked for outward uniformity",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-r04",
+    "chapter": "history",
+    "topic": "Elizabethan England",
+    "style": "single",
+    "question": "What name was given to the regional tours that Elizabeth I made around her kingdom?",
+    "options": [
+      "Progresses",
+      "Pilgrimages",
+      "Crusades",
+      "Circuits"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Elizabeth made at least 25 tours of the country known as progresses, so that her subjects could see her. She often rode on horseback.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/elizabeth_i_queen.shtml",
+        "title": "BBC History - Elizabeth I",
+        "quote": "She went on 25 regional visits known as ‘progresses’ during her reign",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "title": "Elizabeth I (r.1558-1603) | The Royal Family",
+        "quote": "touring the country in regional visits known as 'progresses'",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "quote": "touring the country in regional visits known as 'progresses'",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-r05",
+    "chapter": "history",
+    "topic": "Tudor monarchs",
+    "style": "truefalse",
+    "question": "Elizabeth I was the last Tudor monarch.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Elizabeth I died without children in 1603, which ended the Tudor line. The throne then passed to James VI of Scotland.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "title": "Elizabeth I (r.1558-1603) | The Royal Family",
+        "quote": "Elizabeth I - the last Tudor monarch - was born at Greenwich",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/elizabeth_i_queen.shtml",
+        "title": "BBC History - Elizabeth I",
+        "quote": "Elizabeth, the last Tudor monarch, was born in Greenwich",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "quote": "Elizabeth I - the last Tudor",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-r06",
+    "chapter": "history",
+    "topic": "Stuart monarchs",
+    "style": "multi2",
+    "question": "Which TWO statements about Queen Anne are correct?",
+    "options": [
+      "She married William of Orange",
+      "She was a daughter of James II (James VII of Scotland)",
+      "She married Prince George of Denmark",
+      "She was a daughter of Charles II"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Anne was the younger daughter of James II and his first wife, Anne Hyde, and she married Prince George of Denmark. William of Orange was her brother-in-law, who married her sister Mary.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/anne-r1702-1714",
+        "title": "Anne (r.1702-1714) | The Royal Family",
+        "quote": "She was married at 18 to Prince George of Denmark",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/anne-r1702-1714",
+        "title": "Anne (r.1702-1714) | The Royal Family",
+        "quote": "the younger daughter of James VII and II by his first wife, Anne Hyde",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/queen-anne",
+        "title": "Queen Anne | Westminster Abbey",
+        "quote": "She married Prince George of Denmark",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/queen-anne",
+        "title": "Queen Anne | Westminster Abbey",
+        "quote": "second daughter of King James II",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/queen-anne",
+        "quote": "She married Prince George of Denmark",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-r07",
+    "chapter": "history",
+    "topic": "Hanoverian monarchs",
+    "style": "single",
+    "question": "Which language did King George I, the first Hanoverian king, speak only a little?",
+    "options": [
+      "German",
+      "English",
+      "French",
+      "Dutch"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "George I came from Hanover and spoke German and French. His English was weak, which helped ministers take a bigger role in running the country.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/george-i",
+        "title": "George I (r. 1714-1727) | The Royal Family",
+        "quote": "George I spoke German and French and a little English",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/george-i",
+        "title": "George I | Westminster Abbey",
+        "quote": "He could not speak very much English",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/george-i",
+        "quote": "George I spoke German and French and a little English",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-r08",
+    "chapter": "history",
+    "topic": "Hanoverian monarchs",
+    "style": "single",
+    "question": "During the reign of George I, a Jacobite rising in 1715 aimed to put the son of which former king on the throne?",
+    "options": [
+      "James II",
+      "Charles II",
+      "Charles I",
+      "William III"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The Jacobites backed James Stuart, the Roman Catholic son of the deposed James II. The 1715 rising was put down.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/george-i",
+        "title": "George I (r. 1714-1727) | The Royal Family",
+        "quote": "James Stuart, Roman Catholic son of James II, who landed in Scotland in 1715",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/george-i",
+        "title": "George I | Westminster Abbey",
+        "quote": "the Jacobite rising in Scotland, in favour of the son of James II",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/george-i",
+        "quote": "James Stuart, Roman Catholic son of James II, who landed in Scotland in 1715",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-r09",
+    "chapter": "history",
+    "topic": "Hanoverian monarchs",
+    "style": "single",
+    "question": "Who was the father of King George III?",
+    "options": [
+      "William, Duke of Cumberland",
+      "Albert, Prince Consort",
+      "Edward, Duke of Kent",
+      "Frederick, Prince of Wales"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "George III was the eldest son of Frederick, Prince of Wales, who died in 1751. George then became heir to his grandfather, George II.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/george-iii",
+        "title": "George III (r. 1760-1820) | The Royal Family",
+        "quote": "the eldest son of Frederick, Prince of Wales, and Princess Augusta of Saxe-Gotha",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/george-iii",
+        "title": "George III | Westminster Abbey",
+        "quote": "George was the eldest son of Frederick Louis, Prince of Wales",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/george-iii",
+        "quote": "the eldest son of Frederick, Prince of Wales",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-r10",
+    "chapter": "history",
+    "topic": "Hanoverian monarchs",
+    "style": "multi2",
+    "question": "Which TWO statements about King William IV are correct?",
+    "options": [
+      "He had a family of children with the actress Mrs Jordan",
+      "He became king in 1837",
+      "He married Princess Adelaide of Saxe-Meiningen in 1818",
+      "His marriage to Queen Adelaide produced several surviving children"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "William married Adelaide in 1818, but their children did not survive. He had earlier had a large family, known as the FitzClarences, with the actress Mrs Jordan. He became king in 1830.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/william-iv",
+        "title": "William IV (r. 1830-1837) | The Royal Family",
+        "quote": "William married Princess Adelaide of Saxe-Meiningen in 1818, but their children died in infancy",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/william-iv",
+        "title": "William IV (r. 1830-1837) | The Royal Family",
+        "quote": "lived with his mistress, the actress Mrs Jordan, and the growing family of their children",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/william-iv",
+        "title": "William IV | Westminster Abbey",
+        "quote": "He married Princess Adelaide of Saxe-Meiningen at Kew Palace on 13th July 1818",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/william-iv",
+        "title": "William IV | Westminster Abbey",
+        "quote": "he had ten children who bore the surname of FitzClarence",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/william-iv",
+        "quote": "William married Princess Adelaide of Saxe-Meiningen in 1818, but their children died in infancy",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-r12",
+    "chapter": "history",
+    "topic": "Norman Conquest",
+    "style": "single",
+    "question": "In which Norman town was William the Conqueror buried?",
+    "options": [
+      "Falaise",
+      "Caen",
+      "Rouen",
+      "Bayeux"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "William died near Rouen in 1087 but was buried at the church of St Stephen in Caen, which he had founded.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/william-the-conqueror",
+        "title": "William I 'The Conqueror' (r. 1066-1087) | The Royal Family",
+        "quote": "William was buried in his abbey foundation of St Stephen at Caen",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/william-i-the-conqueror",
+        "title": "William I (the Conqueror) | Westminster Abbey",
+        "quote": "buried at St Stephen's church in Caen, which he had founded",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/william-the-conqueror",
+        "quote": "William was buried in his abbey foundation of St Stephen at Caen",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-r14",
+    "chapter": "history",
+    "topic": "Tudor England",
+    "style": "truefalse",
+    "question": "Catherine Parr, the last of Henry VIII's six wives, died before him.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Catherine Parr outlived Henry VIII, who died in 1547. She died in 1548.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/henry-viii",
+        "title": "Henry VIII (r.1509-1547) | The Royal Family",
+        "quote": "Catherine Parr (who survived Henry to die in 1548)",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-viii",
+        "title": "Henry VIII | Westminster Abbey",
+        "quote": "Catherine Parr, who survived her husband",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/henry-viii",
+        "quote": "Catherine Parr (who survived Henry to die in 1548)",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-r15",
+    "chapter": "history",
+    "topic": "Tudor England",
+    "style": "single",
+    "question": "What was the main change to church services brought in by the Prayer Book of Edward VI's reign?",
+    "options": [
+      "Latin replaced English",
+      "Services were held only in Welsh",
+      "Church services were banned",
+      "English replaced Latin"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The first English Prayer Book, brought in under Edward VI, replaced Latin services with services in English. It caused rebellions in Cornwall and Devon.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/edward-vi",
+        "title": "Edward VI (r.1547-1553) | The Royal Family",
+        "quote": "The imposition of the Prayer Book (which replaced Latin services with English)",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-vi",
+        "title": "Edward VI | Westminster Abbey",
+        "quote": "the first English Prayer Book when English replaced Latin in church services",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/edward-vi",
+        "quote": "The imposition of the Prayer Book (which replaced Latin services with English)",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-r01",
+    "chapter": "society",
+    "topic": "Architecture",
+    "style": "single",
+    "question": "Before he became best known as an architect, Christopher Wren was a professor of which subject?",
+    "options": [
+      "Astronomy",
+      "Law",
+      "Music",
+      "Medicine"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Wren was a professor of astronomy at Gresham College in London and later at Oxford. His interest in architecture grew from his study of physics and engineering.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/wren_christopher.shtml",
+        "title": "BBC - History - Sir Christopher Wren",
+        "quote": "In 1657, Wren was appointed professor of astronomy at Gresham College in London",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/topics/christopher-wren",
+        "title": "Christopher Wren | Royal Museums Greenwich",
+        "quote": "he was appointed Professor of Astronomy at Gresham College, London",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.rmg.co.uk/stories/topics/christopher-wren",
+        "quote": "appointed Professor of Astronomy at Gresham College, London",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-r02",
+    "chapter": "society",
+    "topic": "Architecture",
+    "style": "single",
+    "question": "After the Great Fire of London in 1666, how many new city churches did Christopher Wren design?",
+    "options": [
+      "11",
+      "21",
+      "101",
+      "51"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Wren designed 51 new churches for the City of London, as well as the new St Paul's Cathedral.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/wren_christopher.shtml",
+        "title": "BBC - History - Sir Christopher Wren",
+        "quote": "Wren did design 51 new city churches",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/topics/christopher-wren",
+        "title": "Christopher Wren | Royal Museums Greenwich",
+        "quote": "Wren designed 51 new churches",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.rmg.co.uk/stories/topics/christopher-wren",
+        "quote": "Wren designed 51 new churches",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-r03",
+    "chapter": "society",
+    "topic": "Architecture",
+    "style": "truefalse",
+    "question": "Sir Christopher Wren is buried in Westminster Abbey.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Wren is buried in St Paul's Cathedral, the church he rebuilt. He has no memorial in Westminster Abbey.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/wren_christopher.shtml",
+        "title": "BBC - History - Sir Christopher Wren",
+        "quote": "His gravestone in St Paul's Cathedral features the Latin inscription",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/sir-christopher-wren",
+        "title": "Sir Christopher Wren | Westminster Abbey",
+        "quote": "the re-building of St Paul's cathedral where he is buried",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/sir-christopher-wren",
+        "quote": "St Paul's cathedral where he is buried",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-r04",
+    "chapter": "society",
+    "topic": "Theatre and literature",
+    "style": "single",
+    "question": "Roughly how many new plays a year did William Shakespeare write for his acting company?",
+    "options": [
+      "About two",
+      "About ten",
+      "About one every five years",
+      "About six"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Shakespeare wrote around two plays a year from about 1594 until around 1611. His company was based at the Globe Theatre.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/shakespeare_william.shtml",
+        "title": "BBC History - William Shakespeare",
+        "quote": "he produced roughly two a year until around 1611",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.vam.ac.uk/articles/the-story-of-theatre",
+        "title": "The story of theatre &middot; V&A",
+        "quote": "He wrote on average two new plays a year for the company",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/shakespeare_william.shtml",
+        "quote": "he produced roughly two a year until around 1611",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-r05",
+    "chapter": "society",
+    "topic": "Science",
+    "style": "multi2",
+    "question": "Which TWO posts did Isaac Newton hold in his later life?",
+    "options": [
+      "Surveyor of the King's Works",
+      "Astronomer Royal",
+      "President of the Royal Society",
+      "Master of the Mint"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "Newton ran the Royal Mint and served as President of the Royal Society. The Astronomer Royal in his day was John Flamsteed, and the Surveyor of the King's Works was Christopher Wren.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/newton_isaac.shtml",
+        "title": "Timeline of the life of Isaac Newton - BBC Teach",
+        "quote": "He was appointed Master of the Mint in 1700 and held the post for the rest of his life",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/newton_isaac.shtml",
+        "title": "Timeline of the life of Isaac Newton - BBC Teach",
+        "quote": "1703 Newton elected president of the Royal Society",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/sir-isaac-newton",
+        "title": "Sir Isaac Newton | Westminster Abbey",
+        "quote": "Newton served as its President from 1705 to 1727. He became Master of the Mint in 1699",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/newton_isaac.shtml",
+        "quote": "Newton elected president of the Royal Society",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-r08",
+    "chapter": "society",
+    "topic": "Science",
+    "style": "single",
+    "question": "Charles Darwin studied at a university in Scotland before moving to Cambridge. Which one?",
+    "options": [
+      "St Andrews",
+      "Edinburgh",
+      "Glasgow",
+      "Aberdeen"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Darwin followed his father and grandfather by going to Edinburgh University in 1825, but he did not take to medicine.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/darwin_charles.shtml",
+        "title": "Charles Darwin: Evolution and the story of our species - BBC Teach",
+        "quote": "Darwin secured a place at Edinburgh University to study medicine",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/charles-darwin",
+        "title": "Charles Darwin | Westminster Abbey",
+        "quote": "He studied with his brother Erasmus at Edinburgh University",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/darwin_charles.shtml",
+        "quote": "Darwin secured a place at Edinburgh",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-r09",
+    "chapter": "society",
+    "topic": "Science",
+    "style": "truefalse",
+    "question": "Charles Darwin is buried in Westminster Abbey.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Darwin was buried in the nave of Westminster Abbey in 1882, close to Isaac Newton.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/darwin_charles.shtml",
+        "title": "Charles Darwin: Evolution and the story of our species - BBC Teach",
+        "quote": "Darwin was buried at Westminster Abbey on 26 April 1882",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/charles-darwin",
+        "title": "Charles Darwin | Westminster Abbey",
+        "quote": "is buried in the north aisle of the nave of Westminster Abbey",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/charles-darwin",
+        "quote": "is buried in the north aisle of the nave of Westminster Abbey",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-r10",
+    "chapter": "society",
+    "topic": "Engineering",
+    "style": "single",
+    "question": "During the Crimean War, Isambard Kingdom Brunel designed a prefabricated version of which building, to be sent to Turkey?",
+    "options": [
+      "A hospital",
+      "A barracks",
+      "A bridge",
+      "A church"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Brunel designed a prefabricated hospital that could be shipped out and quickly built near the war zone.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/who-was-isambard-kingdom-brunel",
+        "title": "Who was Isambard Kingdom Brunel? | Royal Museums Greenwich",
+        "quote": "Brunel was asked by the British Government to make a pre-fabricated hospital",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/isambard-kingdom-brunel",
+        "title": "Isambard Kingdom Brunel | Westminster Abbey",
+        "quote": "During the Crimean War he designed a prefabricated hospital for use in Turkey",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/who-was-isambard-kingdom-brunel",
+        "quote": "Brunel was asked by the British Government to make a pre-fabricated hospital",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-r11",
+    "chapter": "society",
+    "topic": "Engineering",
+    "style": "multi2",
+    "question": "Which TWO of these ships did Isambard Kingdom Brunel design?",
+    "options": [
+      "SS Great Eastern",
+      "Cutty Sark",
+      "SS Great Western",
+      "HMS Victory"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Brunel designed the SS Great Western, the first steamship built for crossing the Atlantic, and the SS Great Eastern, his last project. Victory and Cutty Sark were designed by others.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/isambard-kingdom-brunel",
+        "title": "Isambard Kingdom Brunel | Westminster Abbey",
+        "quote": "steamships such as the largest one of its day, SS Great Western, the iron ship SS Great Britain and the SS Great Eastern",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/who-was-isambard-kingdom-brunel",
+        "title": "Who was Isambard Kingdom Brunel? | Royal Museums Greenwich",
+        "quote": "This led to the construction of the SS Great Western in 1838",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/who-was-isambard-kingdom-brunel",
+        "title": "Who was Isambard Kingdom Brunel? | Royal Museums Greenwich",
+        "quote": "Brunel’s last project was designing the SS Great Eastern",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/who-was-isambard-kingdom-brunel",
+        "quote": "His achievements include the steamships Great Western",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-r12",
+    "chapter": "society",
+    "topic": "Art",
+    "style": "single",
+    "question": "In which year did John Constable first exhibit at the Royal Academy?",
+    "options": [
+      "1799",
+      "1829",
+      "1819",
+      "1802"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Constable exhibited at the Royal Academy from 1802. He entered its schools in 1799 and became a full Royal Academician only in 1829.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.nationalgallery.org.uk/artists/john-constable",
+        "title": "John Constable (1776 - 1837) | National Gallery, London",
+        "quote": "He exhibited from 1802 at the Royal Academy in London",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.tate.org.uk/art/artists/john-constable-108",
+        "title": "John Constable 1776–1837 | Tate",
+        "quote": "He first exhibited at the Royal Academy in 1802",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.tate.org.uk/art/artists/john-constable-108",
+        "quote": "He first exhibited at the Royal Academy in 1802",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-r13",
+    "chapter": "society",
+    "topic": "Literature and history",
+    "style": "single",
+    "question": "Besides his famous diary, Samuel Pepys is remembered for helping to reform which service?",
+    "options": [
+      "The post office",
+      "The police",
+      "The army",
+      "The Royal Navy"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Pepys worked for the navy and as Secretary to the Admiralty, and he made important reforms that helped build a professional naval service.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/pepys_samuel.shtml",
+        "title": "BBC - History - Samuel Pepys",
+        "quote": "He was responsible for some important naval reforms which helped lay the foundations for a professional naval service",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/royal-history/curatorial/londons-burning-samuel-pepys-great-fire-london",
+        "title": "‘London’s Burning’: Samuel Pepys and the Great Fire of London | Royal Museums Greenwich",
+        "quote": "Naval reformer, citizen scientist, serious player on the national stage",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/pepys_samuel.shtml",
+        "quote": "He was responsible for some important naval reforms",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-r14",
+    "chapter": "society",
+    "topic": "Wales",
+    "style": "multi2",
+    "question": "Which TWO plants are traditionally worn on St David's Day in Wales?",
+    "options": [
+      "A daffodil",
+      "A thistle",
+      "A shamrock",
+      "A leek"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "The leek and the daffodil are the two national emblems of Wales, worn on 1 March. The thistle is a Scottish emblem and the shamrock an Irish one.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://museum.wales/articles/1183/St-Davids-Day/",
+        "title": "St David’s Day in Wales: History, Traditions and Symbols | Museum Wales",
+        "quote": "to wear either a leek or a daffodil",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://blogs.fcdo.gov.uk/ukinnorthmacedonia/2015/03/01/dydd-hapus-gwyl-dewi-happy-st-davids-day/",
+        "title": "Dydd Hapus Gŵyl Dewi! – Happy St David’s Day – Foreign, Commonwealth & Development Office Blogs",
+        "quote": "People wear either a daffodil flower or a small leek on their lapel",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://museum.wales/articles/1183/St-Davids-Day/",
+        "quote": "to wear either a leek or a daffodil",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-r15",
+    "chapter": "society",
+    "topic": "Wales",
+    "style": "truefalse",
+    "question": "St David's Day became a national festival in Wales during the 18th century.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "St David was honoured as a saint for centuries, but the day became a national festival of Wales in the 18th century.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://museum.wales/articles/1183/St-Davids-Day/",
+        "title": "St David’s Day in Wales: History, Traditions and Symbols | Museum Wales",
+        "quote": "became a national festival during the 18th century",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://blogs.fcdo.gov.uk/ukinnorthmacedonia/2015/03/01/dydd-hapus-gwyl-dewi-happy-st-davids-day/",
+        "title": "Dydd Hapus Gŵyl Dewi! – Happy St David’s Day – Foreign, Commonwealth & Development Office Blogs",
+        "quote": "from the 18th Century he was adopted as the Patron Saint of Wales",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://museum.wales/articles/1183/St-Davids-Day/",
+        "quote": "the day of his birth became a national festival during the 18th century",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-p02",
+    "chapter": "what-is-uk",
+    "topic": "Capitals of the UK nations",
+    "style": "single",
+    "question": "Which city is the capital of Scotland?",
+    "options": [
+      "Edinburgh",
+      "Dundee",
+      "Aberdeen",
+      "Glasgow"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Edinburgh is Scotland's capital. Glasgow is a major city but not the capital.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/royal-residences-palace-holyroodhouse",
+        "title": "Royal Residences: The Palace of Holyroodhouse | The Royal Family",
+        "quote": "With Edinburgh now recognised as Scotland's capital",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.historicenvironment.scot/visit-a-place/places/edinburgh-castle/history/",
+        "title": "History and stories | Edinburgh Castle | Historic Scotland",
+        "quote": "The oldest surviving building in the Scottish capital is St Margaret’s Chapel",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/royal-residences-palace-holyroodhouse",
+        "quote": "With Edinburgh now recognised as Scotland's capital",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-p03",
+    "chapter": "what-is-uk",
+    "topic": "Flags and patron saints",
+    "style": "truefalse",
+    "question": "True or False: England's flag, the cross of St George, is a blue cross on a white background.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "St George's cross is red on white, so the statement is false. Blue and white is closer to the Scottish saltire colours.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/union-jack",
+        "title": "Union Jack | The Royal Family",
+        "quote": "The cross of St George, patron saint of England since the 1270's, is a red cross on a white ground.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.english-heritage.org.uk/visit/whats-on/st-georges-day/",
+        "title": "St George's Day | English Heritage",
+        "quote": "as iconic as his red and white flag",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/union-jack",
+        "quote": "is a red cross on a white ground",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-p05",
+    "chapter": "what-is-uk",
+    "topic": "Geography of the UK nations",
+    "style": "single",
+    "question": "The city of St David's, named after Wales's patron saint, lies in which part of Wales?",
+    "options": [
+      "South-west Wales, in Pembrokeshire",
+      "North-east Wales, near the English border",
+      "North-west Wales, in Snowdonia",
+      "Mid Wales, in Powys"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "St David settled in the far south-west of Wales and the cathedral city that bears his name sits at the western tip of Pembrokeshire.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://museum.wales/articles/1183/St-Davids-Day/",
+        "title": "St David’s Day in Wales: History, Traditions and Symbols | Museum Wales",
+        "quote": "St David eventually settled at Glyn Rhosyn ( St David's ), in south-west Wales",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://blogs.fcdo.gov.uk/chrisallan/2016/03/01/st-davids-day-3/",
+        "title": "St David’s day – Foreign, Commonwealth & Development Office Blogs",
+        "quote": "right at the westernmost tip of the beautiful Welsh county of Pembrokeshire",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://blogs.fcdo.gov.uk/chrisallan/2016/03/01/st-davids-day-3/",
+        "quote": "westernmost tip of the beautiful Welsh county of Pembrokeshire",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-p06",
+    "chapter": "what-is-uk",
+    "topic": "Great Britain, the UK and Ireland",
+    "style": "single",
+    "question": "Since 1921, which part of the island of Ireland has belonged to the United Kingdom?",
+    "options": [
+      "Northern Ireland",
+      "Connacht",
+      "Munster",
+      "Leinster"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Only the north-east of the island, Northern Ireland, has stayed in the UK since 1921. That is why the full name is the United Kingdom of Great Britain and Northern Ireland.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/union-jack",
+        "title": "Union Jack | The Royal Family",
+        "quote": "although since 1921 only Northern Ireland has been part of the United Kingdom",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "title": "Union Flag flying guidance for UK government buildings - GOV.UK",
+        "quote": "The Union Flag is the national flag of the United Kingdom of Great Britain and Northern Ireland",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/union-jack",
+        "quote": "since 1921 only Northern Ireland has been part of the United Kingdom",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-p07",
+    "chapter": "what-is-uk",
+    "topic": "The Union Flag",
+    "style": "truefalse",
+    "question": "True or False: The Union Flag must be flown on UK government buildings on the day Parliament is opened for a new session.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The opening of a parliamentary session is one of the designated days for flying the Union Flag, as is the day it ends.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/union-jack",
+        "title": "Union Jack | The Royal Family",
+        "quote": "and on the days of the State Opening and prorogation of Parliament",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "title": "Union Flag flying guidance for UK government buildings - GOV.UK",
+        "quote": "The day of the opening of a Session of the Houses of Parliament by His Majesty",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "quote": "The day of the opening of a Session of the Houses of Parliament by His Majesty",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-p08",
+    "chapter": "what-is-uk",
+    "topic": "Welsh traditions",
+    "style": "single",
+    "question": "What do children in Wales traditionally wear on St David's Day?",
+    "options": [
+      "Wellington boots",
+      "A red poppy",
+      "Kilts and tartan",
+      "The national costume of Wales"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Welsh national costume is the custom for children on 1 March. The red poppy is worn in November for remembrance.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://museum.wales/articles/1183/St-Davids-Day/",
+        "title": "St David’s Day in Wales: History, Traditions and Symbols | Museum Wales",
+        "quote": "for children to wear the national costume",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://blogs.fcdo.gov.uk/ukinnorthmacedonia/2015/03/01/dydd-hapus-gwyl-dewi-happy-st-davids-day/",
+        "title": "Dydd Hapus Gŵyl Dewi! – Happy St David’s Day – Foreign, Commonwealth & Development Office Blogs",
+        "quote": "Welsh traditional costume of red woollen dress, white blouse, black checked scarf and tall traditional black hat",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://museum.wales/articles/1183/St-Davids-Day/",
+        "quote": "for children to wear the national costume",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-p02",
+    "chapter": "values",
+    "topic": "Equality law and protected characteristics",
+    "style": "single",
+    "question": "What did the Equality Act 2010 do to the many earlier anti-discrimination laws?",
+    "options": [
+      "It left them separate but renamed them",
+      "It replaced them with a single Act",
+      "It applied them only to the workplace",
+      "It repealed them without replacement"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The 2010 Act pulled earlier equality laws into one Act, which made the rules easier to follow.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/guidance/equality-act-2010-guidance",
+        "title": "Equality Act 2010: guidance - GOV.UK",
+        "quote": "It replaced previous anti-discrimination laws with a single act",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.scot/policies/gender-equality/",
+        "title": "Gender equality - gov.scot",
+        "quote": "The Equality Act 2010 brought together existing equality legislation.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/guidance/equality-act-2010-guidance",
+        "quote": "It replaced previous anti-discrimination laws with a single act",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-p03",
+    "chapter": "values",
+    "topic": "Rule of law",
+    "style": "truefalse",
+    "question": "True or False: Under the rule of law in the UK, judges are above the law and do not have to obey it.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Nobody is above the law, and that includes judges, who must obey it like any other citizen.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/independence/",
+        "title": "Independence - Courts and Tribunals Judiciary",
+        "quote": "Judges are subject to the law in the same way as any other citizen.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://ruleoflaw.campaign.gov.uk/what-is-the-rule-of-law/",
+        "title": "What is the Rule of Law? From the Attorney General's Office",
+        "quote": "It means everyone follows the same rules. No one is above them.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/independence/",
+        "quote": "it is not right to say that judges are above the law",
+        "accessed": "2026-12-03"
+      }
+    }
   }
 ]
