@@ -97,7 +97,81 @@
     const pct = Math.max(0.08, Math.min(1, 1 - (r.fitnessAge - 18) / 72));
     arc.style.setProperty('--to', `${Math.round(283 * pct)} 400`);
     show(5);
+    drawShare(r);
   }
+
+  // ---------- share card (drawn in the browser; nothing is uploaded) ----------
+  const shareUrl = `${location.origin}/fitness-age?utm_source=share`;
+  let shareText = '', shareBlob = null;
+  async function drawShare(r) {
+    const d = r.difference;
+    shareText = d <= -1 ? `My fitness age is ${r.fitnessAge}, ${-d} year${d === -1 ? '' : 's'} younger than my real age. What's yours?`
+      : `My fitness age is ${r.fitnessAge}. What's yours?`;
+    try { await document.fonts.load('800 100px Manrope'); } catch {}
+    const c = document.createElement('canvas'); c.width = c.height = 1080;
+    const g = c.getContext('2d');
+    const font = (w, px) => `${w} ${px}px Manrope, system-ui, sans-serif`;
+    g.fillStyle = '#101418'; g.fillRect(0, 0, 1080, 1080);
+    // Logo and name.
+    g.fillStyle = '#ffd84a'; g.beginPath(); g.roundRect(90, 90, 72, 72, 18); g.fill();
+    g.fillStyle = '#101418'; [[9, 14, 4, 8], [14, 9, 4, 13], [19, 17, 4, 5]].forEach(([x, y, w, h]) => g.fillRect(90 + x * 2.25, 90 + y * 2.25, w * 2.25, h * 2.25));
+    g.fillStyle = '#eef1f4'; g.font = font(800, 46); g.textBaseline = 'middle'; g.fillText('Bytespire', 186, 128);
+    // Ring.
+    const cx = 540, cy = 470, rad = 200, pct = Math.max(0.08, Math.min(1, 1 - (r.fitnessAge - 18) / 72));
+    g.lineWidth = 38; g.lineCap = 'round';
+    g.strokeStyle = '#2a323b'; g.beginPath(); g.arc(cx, cy, rad, 0, Math.PI * 2); g.stroke();
+    g.strokeStyle = '#ffd84a'; g.beginPath(); g.arc(cx, cy, rad, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * pct); g.stroke();
+    g.textAlign = 'center';
+    g.fillStyle = '#a9b3be'; g.font = font(700, 40); g.fillText('My fitness age', cx, cy - 92);
+    g.fillStyle = '#eef1f4'; g.font = font(800, 180); g.fillText(String(r.fitnessAge), cx, cy + 22);
+    if (d <= -1) { g.fillStyle = '#ffd84a'; g.font = font(800, 46); g.fillText(`${-d} year${d === -1 ? '' : 's'} younger than my real age`, cx, 765); }
+    g.fillStyle = '#eef1f4'; g.font = font(800, 60); g.fillText("What's yours?", cx, 880);
+    g.fillStyle = '#a9b3be'; g.font = font(700, 38); g.fillText(`${location.host === 'bytespire.store' ? 'bytespire.store' : location.host}/fitness-age`, cx, 960);
+    shareBlob = await new Promise((res) => c.toBlob(res, 'image/png'));
+    $('share-img').src = URL.createObjectURL(shareBlob);
+    $('share-msg').textContent = '';
+  }
+  const shareMsg = (t) => { $('share-msg').textContent = t; };
+  async function copyLink() {
+    try { await navigator.clipboard.writeText(`${shareText} ${shareUrl}`); shareMsg('Link copied. Paste it anywhere to share.'); }
+    catch { shareMsg(`Copy this link: ${shareUrl}`); }
+  }
+  function saveCard() {
+    if (!shareBlob) return;
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(shareBlob); a.download = 'my-fitness-age.png'; a.click();
+  }
+  $('share').addEventListener('click', async () => {
+    const file = shareBlob && new File([shareBlob], 'my-fitness-age.png', { type: 'image/png' });
+    try {
+      if (file && navigator.canShare?.({ files: [file] })) await navigator.share({ files: [file], text: `${shareText} ${shareUrl}` });
+      else if (navigator.share) await navigator.share({ text: shareText, url: shareUrl });
+      else await copyLink();
+    } catch (e) { if (e.name !== 'AbortError') await copyLink(); }
+  });
+  $('save-card').addEventListener('click', saveCard);
+  $('copy-link').addEventListener('click', copyLink);
+
+  // ---------- email capture (no health data is sent) ----------
+  async function subscribe() {
+    const btn = $('sub-send');
+    $('sub-err').textContent = '';
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($('sub-email').value.trim())) { $('sub-err').textContent = 'Please enter a valid email address.'; return; }
+    if (!$('sub-consent').checked) { $('sub-err').textContent = 'Please tick the box so we can email you.'; return; }
+    btn.disabled = true;
+    try {
+      const res = await fetch('/api/liuk?a=subscribe', {
+        method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ email: $('sub-email').value, consent: true, source: 'fitness-result' }),
+      });
+      const j = await res.json();
+      if (!res.ok) throw new Error(j.error);
+      $('sub').innerHTML = '<h3>Check your inbox</h3><p>We have emailed your free 4-week starter plan.</p>';
+    } catch (ex) { $('sub-err').textContent = ex.message || 'Sorry, something went wrong.'; btn.disabled = false; }
+  }
+  $('sub-send').addEventListener('click', subscribe);
+  // The capture sits inside the quiz form: Enter must not resubmit the quiz.
+  $('sub-email').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); subscribe(); } });
 
   form.addEventListener('click', (e) => {
     const t = e.target.closest('button');

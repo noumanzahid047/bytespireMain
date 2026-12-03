@@ -16,8 +16,8 @@
 .field legend small{font-weight:600;color:var(--slate)}
 .lbl-row{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .hint{color:var(--slate);font-size:13px}
-input[type=number]{font:inherit;font-size:18px;width:100%;max-width:260px;min-height:48px;padding:0 14px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
-input[type=number]:focus{outline:none;border-color:var(--ink)}
+input[type=number],input[type=email]{font:inherit;font-size:18px;width:100%;max-width:260px;min-height:48px;padding:0 14px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+input[type=number]:focus,input[type=email]:focus{outline:none;border-color:var(--ink)}
 input:disabled{opacity:.45}
 .pair{display:flex;gap:10px;max-width:260px}
 .units{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;font-weight:600}
@@ -76,3 +76,11 @@ button.btn:disabled{opacity:.6;cursor:progress}
 .pay-body{overflow:auto;padding:8px 4px 16px;min-height:320px}
 .pay-loading{text-align:center;padding:40px 16px;margin:0 auto}
 @media(max-width:560px){.pay{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0;border:0}}
+/* Fitness result: share card and email capture */
+.extras{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-bottom:18px}
+.extra{border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,24px);min-width:0}
+.extra h3{margin-top:0}
+.share-img{display:block;border:1px solid var(--line);width:100%;max-width:300px;height:auto;aspect-ratio:1;border-radius:14px;margin:4px 0 10px;background:#101418}
+.extra .nav{flex-wrap:wrap}
+.extra .field{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}.extra input[type=email]{max-width:none}
+.extra .ok-msg{font-weight:700;margin:8px 0 0}.extra .ok-msg:empty{display:none}

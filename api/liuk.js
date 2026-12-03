@@ -8,7 +8,7 @@ import {
 } from '../lib/liuk.js';
 import { db, enc, authUser, customerForUser, activeEntitlements, findCustomerByEmail, magicLink } from '../lib/supa.js';
 import { grantAccess, addPartner, accessEntitlement, AccessError } from '../lib/liuk-access.js';
-import { sendAccessLink, sendStudySheet, sendReportNotice, sendResultAndPlan, sendAdminLink } from '../lib/liuk-email.js';
+import { sendAccessLink, sendStudySheet, sendReportNotice, sendResultAndPlan, sendAdminLink, sendFitnessPlan } from '../lib/liuk-email.js';
 import { classifySource, buildStats, isAdmin } from '../lib/liuk-stats.js';
 import { buildStudySheet } from '../lib/liuk-pdf.js';
 
@@ -212,8 +212,13 @@ const ACTIONS = {
         body: JSON.stringify({ email: clean, unsubscribed: false }),
       }).catch((e) => console.error('[audience]', e));
     }
+    const unsubscribeUrl = `${site}/api/liuk?a=unsubscribe&token=${row.unsubscribe_token}`;
+    if (String(source || '').startsWith('fitness')) {
+      await sendFitnessPlan({ to: clean, unsubscribeUrl, site });
+      return json({ ok: true });
+    }
     const r = result && Number.isInteger(result.right) && Number.isInteger(result.total) && result.total <= 24 ? result : null;
-    await sendResultAndPlan({ to: clean, result: r, unsubscribeUrl: `${site}/api/liuk?a=unsubscribe&token=${row.unsubscribe_token}`, site });
+    await sendResultAndPlan({ to: clean, result: r, unsubscribeUrl, site });
     return json({ ok: true });
   },
 

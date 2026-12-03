@@ -183,6 +183,23 @@
       <p class="err" role="alert"></p>
       <div class="nav"><button type="button" class="btn pri" id="buy">Get my full report – £3.99</button><button type="button" class="btn" id="restart">Start again</button></div>
     </div>
+    <div class="extras">
+      <div class="extra">
+        <h3>Share your result</h3>
+        <img id="share-img" class="share-img" alt="Share card showing your fitness age" width="540" height="540">
+        <p class="small muted">The card shows only your fitness age, never your answers.</p>
+        <div class="nav"><button type="button" class="btn pri" id="share">Share</button><button type="button" class="btn" id="save-card">Save image</button><button type="button" class="btn" id="copy-link">Copy link</button></div>
+        <p class="small ok-msg" id="share-msg" role="status"></p>
+      </div>
+      <div class="extra" id="sub">
+        <h3>Get a free 4-week starter plan</h3>
+        <p class="small muted">A simple plan to start improving your fitness age, by email. It does not include your answers or result.</p>
+        <label class="field"><span class="small">Email address</span><input type="email" id="sub-email" autocomplete="email"></label>
+        <label class="check"><input type="checkbox" id="sub-consent"><span>Yes, email me the starter plan and occasional fitness tips from Bytespire. I can unsubscribe at any time. See the <a href="/privacy" target="_blank">privacy policy</a>.</span></label>
+        <p class="err" id="sub-err" role="alert"></p>
+        <button type="button" class="btn" id="sub-send">Send my plan</button>
+      </div>
+    </div>
     <p class="small muted">General wellbeing guidance only, not medical advice.</p>
   </section>
 
