@@ -21,6 +21,7 @@
 
   async function finish(answers) {
     $('quiz-run').innerHTML = '<p class="muted">Marking your quiz…</p>';
+    window.bsTrack?.('quiz_finish', chapter);
     try {
       const r = await fetch('/api/liuk?a=score', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ kind: 'quiz', chapter, answers }) });
       const res = await r.json();
@@ -35,7 +36,7 @@
     } catch { $('quiz-run').innerHTML = '<p class="err">Sorry, we could not mark your quiz. Please try again.</p>'; }
   }
 
-  $('quiz-start').addEventListener('click', start);
+  $('quiz-start').addEventListener('click', () => { window.bsTrack?.('quiz_start', chapter); start(); });
   $('quiz-again').addEventListener('click', () => show('quiz-intro'));
   let inProgress = null; try { inProgress = sessionStorage.getItem(KEY); } catch {}
   if (inProgress) start();

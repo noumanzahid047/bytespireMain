@@ -114,6 +114,7 @@ ${faqs.length ? faqHtml(faqs) : ''}
   <p class="legal">Bytespire is a trading name of Bytespire Ltd, registered in England and Wales, company number 17453521. Registered office: Office 21156, 182–184 High Street North, London E6 2JA. VAT number GB 532 2910 17. © 2026 Bytespire Ltd.</p>
 </div></footer>
 ${quiz ? '<script src="/liuk/quiz.js" defer></script>\n<script src="/liuk/chapter.js" defer></script>\n' : ''}<script src="/liuk/buy.js" defer></script>
+<script src="/track.js" defer></script>
 </body>
 </html>
 `;

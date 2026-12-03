@@ -83,3 +83,17 @@ select.btn:focus-visible{outline:3px solid var(--y);outline-offset:2px}
 .guide .faq details{border-bottom:1px solid var(--line);padding:10px 0}
 nav[aria-label=Breadcrumb]{display:block;margin-bottom:10px}
 nav[aria-label=Breadcrumb] a{padding:0;text-decoration:underline;text-underline-offset:3px}
+/* admin */
+.kpis{grid-template-columns:repeat(4,minmax(0,1fr))}
+.admin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.admin-grid .card{margin:0}
+.admin-grid .wide{grid-column:1/-1}
+.admin-grid h2{font-size:18px;margin:0 0 10px}
+.cmp.mini{font-size:14px}
+.hbars{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.hbars li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;font-size:14px}
+.hbars span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hbars i{grid-column:1/-1;height:6px;border-radius:3px;background:var(--y)}
+.chart.daily i{position:relative;max-width:none}
+.chart.daily em{position:absolute;top:-18px;left:50%;transform:translateX(-50%);font-style:normal;font-size:11px;font-weight:800;color:var(--y)}
+@media(max-width:760px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-grid{grid-template-columns:minmax(0,1fr)}}

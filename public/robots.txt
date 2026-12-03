@@ -7,6 +7,7 @@ Disallow: /api/
 Disallow: /liuk/
 Disallow: /auth/
 Disallow: /fitness-age-report
+Disallow: /admin
 
 # AI search and retrieval (answers that cite and link to us)
 User-agent: OAI-SearchBot
@@ -22,6 +23,7 @@ Disallow: /api/
 Disallow: /liuk/
 Disallow: /auth/
 Disallow: /fitness-age-report
+Disallow: /admin
 
 # AI training crawlers: allowed by default (owner's choice).
 # To opt out of AI training, change "Allow: /" to "Disallow: /" in this block.
@@ -34,5 +36,6 @@ Disallow: /api/
 Disallow: /liuk/
 Disallow: /auth/
 Disallow: /fitness-age-report
+Disallow: /admin
 
 Sitemap: https://bytespire.store/sitemap.xml

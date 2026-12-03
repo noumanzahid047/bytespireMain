@@ -5,7 +5,7 @@ import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 
 const pub = new URL('../public/', import.meta.url).pathname;
-const SKIP = /^(liuk|auth)\/|^fitness-age-report\.html$/; // app pages, not indexed
+const SKIP = /^(liuk|auth)\/|^(fitness-age-report|admin)\.html$/; // app and admin pages, not indexed
 const files = [];
 (function walk(dir) {
   for (const f of readdirSync(dir)) {

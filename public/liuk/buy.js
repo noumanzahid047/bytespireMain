@@ -35,6 +35,7 @@ const LIUK_PLAN_TEXT = {
       const d = ensureDialog();
       const plan = LIUK_PLAN_TEXT[btn.dataset.plan] ? btn.dataset.plan : 'solo';
       [d.querySelector('#liuk-pay-title').textContent, d.querySelector('#liuk-pay-sub').textContent] = LIUK_PLAN_TEXT[plan];
+      window.bsTrack?.('checkout_open', plan);
       const canEmbed = typeof d.showModal === 'function';
       const auth = plan === 'mocks10' && window.LiukSession ? await window.LiukSession.authHeaders() : {};
       const res = await fetch('/api/liuk?a=checkout', { method: 'POST', headers: { 'content-type': 'application/json', ...auth }, body: JSON.stringify({ embedded: canEmbed, plan }) });

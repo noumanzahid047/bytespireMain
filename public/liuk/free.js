@@ -23,6 +23,7 @@
 
   async function finish(answers, seconds, { timeUp }) {
     $('run').innerHTML = '<p class="muted">Marking your test…</p>';
+    window.bsTrack?.('free_finish');
     try {
       const r = await fetch('/api/liuk?a=score', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ kind: 'free', answers, seconds }) });
       const res = await r.json();
@@ -81,7 +82,7 @@
     } catch (ex) { $('sub-err').textContent = ex.message || 'Sorry, something went wrong.'; btn.disabled = false; }
   });
 
-  $('start').addEventListener('click', start);
+  $('start').addEventListener('click', () => { window.bsTrack?.('free_start'); start(); });
   $('again').addEventListener('click', () => { try { sessionStorage.removeItem(RESULT); } catch {} show('intro'); });
 
   // Back from a refresh: resume an unfinished test or show the last result.

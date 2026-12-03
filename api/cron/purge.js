@@ -1,10 +1,14 @@
-// Weekly retention jobs (privacy policy):
+// Weekly jobs (Mondays). Retention (privacy policy):
 // 1. Fitness reports: delete stored answers from orders older than 12 months.
 // 2. Life in the UK: delete accounts, answers and scores 24 months after access ends,
-//    and question reports older than 24 months.
+//    and question reports and page-count rows older than 24 months.
+// Then: email the owner last week's stats.
 import { stripe, PRODUCT } from '../../lib/stripe.js';
 import { json } from '../../lib/http.js';
 import { db, enc, deleteAuthUser } from '../../lib/supa.js';
+import { buildStats, adminEmails } from '../../lib/liuk-stats.js';
+import { sendWeeklyStats } from '../../lib/liuk-email.js';
+import { siteUrl } from '../../lib/http.js';
 
 const DAY = 864e5;
 
@@ -36,6 +40,7 @@ async function purgeLiuk() {
     customers++;
   }
   const reports = await db(`question_reports?created_at=lt.${enc(cutoff)}`, { method: 'DELETE', headers: { prefer: 'return=representation' } });
+  await db(`site_events?created_at=lt.${enc(cutoff)}`, { method: 'DELETE', headers: { prefer: 'return=minimal' } });
   return { customers, reports: reports.length };
 }
 
@@ -43,6 +48,13 @@ export default {
   async fetch(request) {
     const secret = process.env.CRON_SECRET;
     if (!secret || request.headers.get('authorization') !== `Bearer ${secret}`) return json({ error: 'Unauthorised' }, 401);
-    return json({ purged: await purgeFitness(), liuk: await purgeLiuk() });
+    const result = { purged: await purgeFitness(), liuk: await purgeLiuk(), statsEmailed: 0 };
+    if (process.env.SUPABASE_URL) {
+      const stats = await buildStats(7);
+      for (const to of adminEmails()) {
+        try { await sendWeeklyStats({ to, stats, site: siteUrl() }); result.statsEmailed++; } catch (e) { console.error('[weekly stats]', e); }
+      }
+    }
+    return json(result);
   },
 };

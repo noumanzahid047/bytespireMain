@@ -8,7 +8,8 @@ import {
 } from '../lib/liuk.js';
 import { db, enc, authUser, customerForUser, activeEntitlements, findCustomerByEmail, magicLink } from '../lib/supa.js';
 import { grantAccess, addPartner, accessEntitlement, AccessError } from '../lib/liuk-access.js';
-import { sendAccessLink, sendStudySheet, sendReportNotice, sendResultAndPlan } from '../lib/liuk-email.js';
+import { sendAccessLink, sendStudySheet, sendReportNotice, sendResultAndPlan, sendAdminLink } from '../lib/liuk-email.js';
+import { classifySource, buildStats, isAdmin } from '../lib/liuk-stats.js';
 import { buildStudySheet } from '../lib/liuk-pdf.js';
 
 const CONSENT =
@@ -141,9 +142,13 @@ const ACTIONS = {
 
   // Email a sign-in link. Same reply whether or not the email has access, so it can't be used to look people up.
   async 'POST login'(req) {
-    const { email } = await readJson(req);
+    const { email, to } = await readJson(req);
     const clean = String(email || '').trim().toLowerCase();
     if (!EMAIL_RE.test(clean)) return json({ error: 'Please enter a valid email address.' }, 400);
+    if (to === 'admin') {
+      if (isAdmin(clean)) await sendAdminLink({ to: clean, link: await magicLink(clean, `${originOf(req)}/auth/callback?next=/admin`) });
+      return json({ ok: true });
+    }
     const c = await findCustomerByEmail(clean);
     const ent = c && accessEntitlement(await activeEntitlements(c.id));
     if (ent) {
@@ -151,6 +156,28 @@ const ACTIONS = {
       await sendAccessLink({ to: clean, link, expiresAt: ent.expires_at, purchase: false });
     }
     return json({ ok: true });
+  },
+
+  // Cookieless funnel counting: page, coarse source and time only.
+  async 'POST event'(req) {
+    let body = {};
+    try { body = await readJson(req, 2000); } catch {}
+    const name = String(body.name || '');
+    if (!['view', 'free_start', 'free_finish', 'quiz_start', 'quiz_finish', 'checkout_open'].includes(name)) return new Response(null, { status: 204 });
+    const path = String(body.path || '').split(/[?#]/)[0].replace(/[^a-z0-9/_-]/gi, '').slice(0, 120);
+    const detail = body.detail ? String(body.detail).replace(/[^a-z0-9_-]/gi, '').slice(0, 40) : null;
+    try {
+      await db('site_events', { method: 'POST', headers: { prefer: 'return=minimal' }, body: { name, path, detail, source: classifySource(body.ref, body.utm) } });
+    } catch (e) { console.error('[event]', e.message); }
+    return new Response(null, { status: 204 });
+  },
+
+  async 'GET admin'(req, url) {
+    const user = await authUser(req);
+    if (!user) return json({ error: 'Please sign in.', code: 'signin' }, 401);
+    if (!isAdmin(user.email)) return json({ error: 'This account is not an admin.', code: 'notadmin' }, 403);
+    const days = [1, 7, 30, 90, 365].includes(+url.searchParams.get('days')) ? +url.searchParams.get('days') : 30;
+    return json(await buildStats(days), 200, { 'cache-control': 'no-store' });
   },
 
   async 'POST report'(req) {
