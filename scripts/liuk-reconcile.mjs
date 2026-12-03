@@ -20,6 +20,12 @@ const verified = [], rejected = [];
 for (const q of drafts) {
   const c = checks[q.id];
   const sites = new Set((q.sources || []).map((s) => sourceDomain(s.url)).filter(Boolean));
+  // The blind checker found its own source without seeing the answer. If it is on a
+  // site the writer didn't use, it counts as the second site (its quote is still
+  // machine-checked against the live page by liuk-accept).
+  const checkSite = c && sourceDomain(c.source?.url);
+  const useCheck = sites.size === 1 && checkSite && !sites.has(checkSite);
+  if (useCheck) sites.add(checkSite);
   let why = null;
   if (!c) why = 'not checked';
   else if (c.flags?.length) why = `flagged: ${c.flags.join(', ')}`;
@@ -30,7 +36,8 @@ for (const q of drafts) {
   verified.push({
     ...q,
     status: 'verified',
-    sources: q.sources.map((s) => ({ ...s, accessed })),
+    sources: [...q.sources.filter((s) => sourceDomain(s.url)), ...(useCheck ? [{ url: c.source.url, title: c.source.title || new URL(c.source.url).hostname, quote: c.source.quote, foundBy: 'checker' }] : [])]
+      .map((s) => ({ ...s, accessed })),
     check: { source: { ...c.source, accessed } },
   });
 }

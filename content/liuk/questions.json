@@ -9794,5 +9794,1445 @@
         "accessed": "2026-12-03"
       }
     }
+  },
+  {
+    "id": "val-s02",
+    "chapter": "values",
+    "topic": "Equality law",
+    "style": "truefalse",
+    "question": "True or False: Sexual orientation is one of the protected characteristics listed in equality law.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Sexual orientation is on the list of protected characteristics, so people must not be discriminated against because of it.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/discrimination-your-rights",
+        "title": "Discrimination: your rights",
+        "quote": "religion or belief sex sexual orientation These are called ‘protected characteristics’.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.scot/policies/gender-equality/",
+        "title": "Gender equality - gov.scot",
+        "quote": "age, disability, gender reassignment, marriage or civil partnership, pregnancy or maternity, race, sex, sexual orientation and religion and belief",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/discrimination-your-rights",
+        "quote": "sex sexual orientation These are called ‘protected characteristics’.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-s03",
+    "chapter": "values",
+    "topic": "Equality law",
+    "style": "multi2",
+    "question": "Which TWO of these are covered by \"race\" in the list of protected characteristics?",
+    "options": [
+      "Ethnic or national origin",
+      "Type of job",
+      "Nationality",
+      "Level of education"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Race in equality law includes nationality and ethnic or national origin as well as colour. Education level and job type are not part of it.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/discrimination-your-rights",
+        "title": "Discrimination: your rights",
+        "quote": "race including colour, nationality, ethnic or national origin",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.scot/policies/race-equality/",
+        "title": "Race equality - gov.scot",
+        "quote": "We work to the definition of race that is contained within the Equality Act 2010",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/discrimination-your-rights",
+        "quote": "race including colour, nationality, ethnic or national origin",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-s04",
+    "chapter": "values",
+    "topic": "Rule of law",
+    "style": "truefalse",
+    "question": "True or False: Under the rule of law, the government is allowed to ignore laws that everyone else must follow.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The rule of law means everyone follows the same rules, and the government is not above them. Courts also protect citizens against unlawful acts by government.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://ruleoflaw.campaign.gov.uk/what-is-the-rule-of-law/",
+        "title": "What is the Rule of Law?",
+        "quote": "No one is above them. Not the government, not big businesses, not anyone.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/independence/",
+        "title": "Independence - Courts and Tribunals Judiciary",
+        "quote": "The responsibility of the judiciary to protect citizens against unlawful acts of government has thus increased",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://ruleoflaw.campaign.gov.uk/what-is-the-rule-of-law/",
+        "quote": "Everyone is treated the same under the law.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-u01",
+    "chapter": "government",
+    "topic": "Union of 1707",
+    "style": "single",
+    "question": "Which of these did Scotland keep as its own after the Union of 1707?",
+    "options": [
+      "Its own legal system",
+      "Its own Parliament sitting in Edinburgh",
+      "A separate flag for the new united kingdom",
+      "Its own coinage"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "When the two kingdoms united, Scotland held on to its own legal system. The new kingdom shared a flag and coinage, and the two Parliaments were merged into one.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/justice-sys-and-constitution/",
+        "title": "The justice system and the constitution - Courts and Tribunals Judiciary",
+        "quote": "retained their own legal systems and traditions under the Acts of Union 1707 and 1800",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/queen-anne",
+        "title": "Queen Anne | The Royal Family",
+        "quote": "Scotland would, however, retain its own established Church and its legal and educational systems",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/justice-sys-and-constitution/",
+        "quote": "both Scotland and Ireland, and later Northern Ireland, retained their own legal systems and traditions under the Acts of Union 1707 and 1800",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-u03",
+    "chapter": "government",
+    "topic": "Early government: Alfred the Great",
+    "style": "single",
+    "question": "Which of these did Alfred the Great put in place to help govern his kingdom?",
+    "options": [
+      "An elected Parliament with MPs",
+      "A written code of laws",
+      "A national census recorded in a Domesday Book",
+      "A system of income tax"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Alfred gathered earlier laws together and had them written down as a legal code, giving his kingdom a clear body of Anglo-Saxon law.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/alfred_the_great.shtml",
+        "title": "BBC - History - Alfred the Great",
+        "quote": "established a code of laws and a reformed coinage",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/alfred-great-r-871-899",
+        "title": "Alfred the Great (r. 871-899) | The Royal Family",
+        "quote": "Alfred established a legal code",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/alfred-great-r-871-899",
+        "quote": "Alfred established a legal code; he assembled the laws of Offa and other predecessors",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-u04",
+    "chapter": "government",
+    "topic": "Prime Ministers: Wellington",
+    "style": "single",
+    "question": "Which office did the Duke of Wellington hold when his Tory government lost the general election of August 1830?",
+    "options": [
+      "Speaker of the House of Commons",
+      "Lord Chief Justice",
+      "Archbishop of Canterbury",
+      "Prime Minister"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "George IV asked Wellington to become Prime Minister in 1828. His Tory government then lost the 1830 general election, in the reign of William IV.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/wellington_duke_of.shtml",
+        "title": "BBC - History - Duke of Wellington",
+        "quote": "In 1828, George IV asked Wellington to become prime minister.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/william-iv",
+        "title": "William IV (r. 1830-1837) | The Royal Family",
+        "quote": "Duke of Wellington's Tory government",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/wellington_duke_of.shtml",
+        "quote": "1828 - Prime minister",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-u05",
+    "chapter": "government",
+    "topic": "Prime Ministers: Walpole",
+    "style": "single",
+    "question": "Robert Walpole took charge of the government after the South Sea Bubble crisis of 1720. Which office is he known for holding?",
+    "options": [
+      "Prime Minister",
+      "Speaker of the House of Commons",
+      "Archbishop of Canterbury",
+      "Lord Chief Justice"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Walpole led the government for over twenty years and is known as the first Prime Minister.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/george-i",
+        "title": "George I (r. 1714-1727) | The Royal Family",
+        "quote": "known as the first 'Prime Minister'",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.vam.ac.uk/articles/the-story-of-theatre",
+        "title": "The story of theatre | V&A",
+        "quote": "then Prime Minister Robert Walpole",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/george-i",
+        "quote": "known as the first 'Prime Minister'",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-t02",
+    "chapter": "what-is-uk",
+    "topic": "Crown Dependencies",
+    "style": "single",
+    "question": "Which of these places is NOT in the Channel Islands?",
+    "options": [
+      "Guernsey",
+      "Alderney",
+      "Isle of Man",
+      "Jersey"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The Channel Islands are the Bailiwicks of Jersey and Guernsey, and Alderney belongs to the Guernsey Bailiwick. The Isle of Man is a separate Crown Dependency in the Irish Sea.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "title": "Crown Dependencies | The Royal Family",
+        "quote": "The Channel Islands is comprised of two Crown Dependencies: The Bailiwicks of Jersey and Guernsey.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
+        "title": "Crown Dependencies: Jersey, Guernsey and the Isle of Man - GOV.UK",
+        "quote": "the Bailiwick of Guernsey (which includes the jurisdictions of Guernsey, Alderney and Sark) and the Isle of Man",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "quote": "the Bailiwicks of Jersey and Guernsey which make up Channel Islands, and the Isle of Man",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-t04",
+    "chapter": "what-is-uk",
+    "topic": "Union Flag",
+    "style": "truefalse",
+    "question": "True or False: The Welsh dragon does not appear on the Union Flag because Wales was already united with England when the first Union Flag was created in 1606.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The 1606 flag joined the flags of England and Scotland. Wales was by then already united with England, so it was not given a separate place on the flag.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/union-jack",
+        "title": "Union Jack | The Royal Family",
+        "quote": "when the first Union Flag was created in 1606, the Principality of Wales by that time was already united with England",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "title": "Union Flag flying guidance for UK government buildings - GOV.UK",
+        "quote": "The first Union Flag was created in 1606 and combined the flags of England and Scotland",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/union-jack",
+        "quote": "when the first Union Flag was created in 1606, the Principality of Wales by that time was already united with England",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-t05",
+    "chapter": "what-is-uk",
+    "topic": "Devolved governments",
+    "style": "multi2",
+    "question": "Which TWO of these are devolved governments in the UK?",
+    "options": [
+      "The Cornish Government",
+      "The Yorkshire Government",
+      "The Welsh Government",
+      "The Scottish Government"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "Scotland and Wales each have their own devolved government. Cornwall and Yorkshire do not have devolved governments.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/devolution-guidance-for-civil-servants/devolution-guidance-for-civil-servants",
+        "title": "Devolution: Guidance for civil servants - GOV.UK",
+        "quote": "known as the devolved governments, as follows: the Scottish Government ; the Welsh Government ; and the Northern Ireland Executive",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://senedd.wales/how-we-work/our-role/",
+        "title": "Our Role",
+        "quote": "We make laws, set taxes and oversee the work of the Welsh Government.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.parliament.scot/about/how-parliament-works",
+        "title": "How Parliament works | Scottish Parliament Website",
+        "quote": "The Scottish Parliament and the Scottish Government are separate organisations with different remits.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/publications/devolution-guidance-for-civil-servants/devolution-guidance-for-civil-servants",
+        "quote": "the Welsh Government",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-v01",
+    "chapter": "history",
+    "topic": "Norman Conquest",
+    "style": "single",
+    "question": "Shortly before the Battle of Hastings in 1066, King Harold's army defeated an invading force from which country at Stamford Bridge?",
+    "options": [
+      "Scotland",
+      "Norway",
+      "Denmark",
+      "France"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Harold beat the Norwegian invaders in the north of England in late September 1066, then had to march south to meet William of Normandy.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/william-the-conqueror",
+        "title": "William I 'The Conqueror' (r. 1066-1087) | The Royal Family",
+        "quote": "Having defeated an earlier invasion by the King of Norway at the Battle of Stamford Bridge near York in late September",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/william-i-the-conqueror",
+        "title": "William I (the Conqueror) | Westminster Abbey",
+        "quote": "the English army had defeated an invading Norwegian force in the north of England in late September",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/william-the-conqueror",
+        "quote": "Having defeated an earlier invasion by the King of Norway at the Battle of Stamford Bridge",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-v02",
+    "chapter": "history",
+    "topic": "Charles I and Parliament",
+    "style": "single",
+    "question": "Before the English Civil War, what did King Charles I decide to do about Parliament?",
+    "options": [
+      "Hand all his powers to it",
+      "Make it elected by all adults",
+      "Move it to Edinburgh",
+      "Rule without it"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Charles dissolved Parliament several times and chose to govern without it, which increased the tension that led to civil war.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/charles-i",
+        "title": "Charles I (r. 1625-1649) | The Royal Family",
+        "quote": "Charles's decision to rule without Parliament was technically within the King's royal prerogative",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/charles-i",
+        "title": "Charles I | Westminster Abbey",
+        "quote": "The King dissolved Parliament several times and decided to govern without it.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/charles-i",
+        "quote": "Charles's decision to rule without Parliament was technically within the King's royal prerogative",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-v03",
+    "chapter": "history",
+    "topic": "English Civil War",
+    "style": "single",
+    "question": "In which year did civil war break out in England between supporters of Charles I and Parliament?",
+    "options": [
+      "1605",
+      "1660",
+      "1688",
+      "1642"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Fighting between the Royalists and the Parliamentarians (Roundheads) began in 1642.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/charles-i",
+        "title": "Charles I | Westminster Abbey",
+        "quote": "The Royalist and Parliamentary (Roundhead) forces met many times from 1642.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.vam.ac.uk/articles/the-story-of-theatre",
+        "title": "The story of theatre &middot; V&A",
+        "quote": "In 1642 civil war broke out in England between supporters of King Charles I and the Parliamentarians",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/charles-i",
+        "quote": "and then England (1642-46 and 1648)",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-v04",
+    "chapter": "history",
+    "topic": "Tudors",
+    "style": "single",
+    "question": "Which of Henry VIII's wives was the mother of his son, the future Edward VI?",
+    "options": [
+      "Catherine Parr",
+      "Anne Boleyn",
+      "Jane Seymour",
+      "Anne of Cleves"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Jane Seymour gave Henry the male heir he wanted in 1537 but died shortly after the birth.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/henry-viii",
+        "title": "Henry VIII (r.1509-1547) | The Royal Family",
+        "quote": "Henry's third wife Jane Seymour, finally bore him a son, who was later to become Edward VI",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-vi",
+        "title": "Edward VI | Westminster Abbey",
+        "quote": "the son of Henry VIII and Jane Seymour",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/henry-viii",
+        "quote": "Henry's third wife Jane Seymour, finally bore him a son, who was later to become Edward VI",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-v05",
+    "chapter": "history",
+    "topic": "Alfred the Great",
+    "style": "single",
+    "question": "In 871, King Alfred defeated a Viking army at which battle?",
+    "options": [
+      "Naseby",
+      "Hastings",
+      "Bannockburn",
+      "Ashdown"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Alfred's victory at Ashdown in Berkshire was an early success against the Danes. Hastings, Bannockburn and Naseby belong to other centuries.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/alfred_the_great.shtml",
+        "title": "BBC - History - Alfred the Great",
+        "quote": "In 871 AD, Alfred defeated the Danes at the Battle of Ashdown in Berkshire.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/alfred-great-r-871-899",
+        "title": "Alfred 'The Great' (r. 871-899) | The Royal Family",
+        "quote": "At the battle of Ashdown in 871, Alfred routed the Viking army",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/alfred-great-r-871-899",
+        "quote": "At the battle of Ashdown in 871, Alfred routed the Viking army",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-v06",
+    "chapter": "history",
+    "topic": "Alfred the Great",
+    "style": "single",
+    "question": "Alfred the Great was a keen scholar. Which language did he learn in his late thirties?",
+    "options": [
+      "Latin",
+      "Welsh",
+      "Greek",
+      "French"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Alfred learnt Latin late in life so that he could read and arrange the translation of important books.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/alfred_the_great.shtml",
+        "title": "BBC - History - Alfred the Great",
+        "quote": "learnt Latin in his late thirties",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/alfred-great-r-871-899",
+        "title": "Alfred 'The Great' (r. 871-899) | The Royal Family",
+        "quote": "learnt Latin in his late thirties",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/alfred-great-r-871-899",
+        "quote": "learnt Latin in his late thirties",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-v07",
+    "chapter": "history",
+    "topic": "Danelaw",
+    "style": "single",
+    "question": "Under the peace made with the Vikings, the area of England under Danish control became known as what?",
+    "options": [
+      "The Weald",
+      "The Danelaw",
+      "The Pale",
+      "The Marches"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The Danish-held territory in the north and east of England was called the Danelaw.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/alfred_the_great.shtml",
+        "title": "BBC - History - Alfred the Great",
+        "quote": "declared to be Danish territory - later known as the 'Danelaw'",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/alfred-great-r-871-899",
+        "title": "Alfred 'The Great' (r. 871-899) | The Royal Family",
+        "quote": "an area known as 'Danelaw'",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/alfred_the_great.shtml",
+        "quote": "later known as the 'Danelaw'",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-v08",
+    "chapter": "history",
+    "topic": "Elizabeth I",
+    "style": "single",
+    "question": "At which palace did Elizabeth I die in March 1603?",
+    "options": [
+      "Windsor Castle",
+      "Hampton Court Palace",
+      "Richmond Palace",
+      "Holyrood Palace"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Elizabeth died at Richmond Palace on 24 March 1603, ending the Tudor line and leading to the Stuart succession.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "title": "Elizabeth I (r.1558-1603) | The Royal Family",
+        "quote": "She died at Richmond Palace on 24 March 1603",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/elizabeth_i_queen.shtml",
+        "title": "BBC History - Elizabeth I",
+        "quote": "Elizabeth died at Richmond Palace on 24 March 1603",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "quote": "She died at Richmond Palace on 24 March 1603",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-v09",
+    "chapter": "history",
+    "topic": "Elizabeth I",
+    "style": "single",
+    "question": "Who was the young courtier, the 2nd Earl of Essex, who enjoyed Elizabeth I's favour in the later part of her reign?",
+    "options": [
+      "Thomas Wolsey",
+      "Arthur Wellesley",
+      "Robert Devereux",
+      "John Churchill"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Robert Devereux, Earl of Essex, was one of Elizabeth's favourites in her later years. The other names belong to different periods.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.rmg.co.uk/stories/royal-history/young-female-powerful-was-elizabeth-i-feminist",
+        "title": "Young, female and powerful: Was Elizabeth I a feminist? | Royal Museums Greenwich",
+        "quote": "Towards the latter half of her reign, Elizabeth showed favour towards a young and gallant courtier, Robert Devereux, the 2nd Earl of Essex",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/elizabeth-i",
+        "title": "Elizabeth I | Westminster Abbey",
+        "quote": "one of her favourites, Robert Devereux, Earl of Essex",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.rmg.co.uk/stories/royal-history/young-female-powerful-was-elizabeth-i-feminist",
+        "quote": "a young and gallant courtier, Robert Devereux, the 2nd Earl of Essex",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-v10",
+    "chapter": "history",
+    "topic": "Elizabeth I",
+    "style": "truefalse",
+    "question": "Elizabeth I never married.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Elizabeth had many admirers but always refused to marry, which is why she was known as the Virgin Queen.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/elizabeth_i_queen.shtml",
+        "title": "BBC History - Elizabeth I",
+        "quote": "Elizabeth always refused to marry",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/elizabeth-i",
+        "title": "Elizabeth I | Westminster Abbey",
+        "quote": "she had many admirers but never married",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/elizabeth_i_queen.shtml",
+        "quote": "Elizabeth always refused to marry and provide an heir",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-v11",
+    "chapter": "history",
+    "topic": "Norman Conquest",
+    "style": "truefalse",
+    "question": "At the Battle of Hastings, William's forces killed King Edward the Confessor.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The king killed at Hastings was Harold, who had taken the throne after Edward the Confessor died.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.english-heritage.org.uk/visit/places/1066-battle-of-hastings-abbey-and-battlefield/history-and-stories/history/significance/",
+        "title": "Significance of Battle Abbey and battlefield | English Heritage",
+        "quote": "killed the king, Harold, and seized the throne",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/william-the-conqueror",
+        "title": "William I 'The Conqueror' (r. 1066-1087) | The Royal Family",
+        "quote": "Harold was killed - hit by an arrow and then mowed down by the sword of a mounted knight",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/william-the-conqueror",
+        "quote": "During a Norman assault, Harold was killed",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-v13",
+    "chapter": "history",
+    "topic": "Henry VIII's wives",
+    "style": "multi2",
+    "question": "Which TWO of Henry VIII's wives were executed?",
+    "options": [
+      "Katherine Howard",
+      "Catherine Parr",
+      "Anne Boleyn",
+      "Jane Seymour"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Anne Boleyn was executed in 1536 and Katherine Howard in 1542. Jane Seymour died after childbirth and Catherine Parr outlived Henry.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/henry-viii",
+        "title": "Henry VIII (r.1509-1547) | The Royal Family",
+        "quote": "she was executed in 1536",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-viii",
+        "title": "Henry VIII | Westminster Abbey",
+        "quote": "Catherine Howard (beheaded), and Catherine Parr, who survived her husband",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/henry-viii",
+        "quote": "Katherine Howard (executed on grounds of adultery in 1542)",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-v14",
+    "chapter": "history",
+    "topic": "George IV",
+    "style": "multi2",
+    "question": "Which TWO of these statements about the marriages of George IV are correct?",
+    "options": [
+      "He secretly and illegally married Mrs Fitzherbert in 1785",
+      "He never married",
+      "He officially married Princess Caroline of Brunswick in 1795",
+      "He married Adelaide of Saxe-Meiningen in 1818"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "George's secret marriage to the Roman Catholic Mrs Fitzherbert was illegal, and he later married Caroline of Brunswick. The 1818 marriage to Adelaide was his brother William's.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/encyclopedia/george-iv-r-1820-1830",
+        "title": "George IV (r. 1820-1830) | The Royal Family",
+        "quote": "He had secretly and illegally married a Roman Catholic, Mrs Fitzherbert, in 1785.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/george-iv",
+        "title": "George IV | Westminster Abbey",
+        "quote": "He married his first cousin Princess Caroline of Brunswick on 8th April 1795",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/encyclopedia/george-iv-r-1820-1830",
+        "quote": "He had secretly and illegally married a Roman Catholic, Mrs Fitzherbert, in 1785.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-v15",
+    "chapter": "history",
+    "topic": "Elizabethan explorers",
+    "style": "multi2",
+    "question": "Which TWO of these men made voyages of discovery in the reign of Elizabeth I?",
+    "options": [
+      "Francis Drake",
+      "Walter Raleigh",
+      "Horatio Nelson",
+      "Captain James Cook"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Drake and Raleigh were Elizabethan seafarers; Raleigh sponsored the first English colony in America. Cook and Nelson lived in the 18th century.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "title": "Elizabeth I (r.1558-1603) | The Royal Family",
+        "quote": "many brave voyages of discovery, including those of Francis Drake, Walter Raleigh and Humphrey Gilbert",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/drake_francis.shtml",
+        "title": "BBC - History - Sir Francis Drake",
+        "quote": "Drake was an Elizabethan sailor and navigator, and the first Englishman to circumnavigate the globe.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "quote": "many brave voyages of discovery, including those of Francis Drake, Walter Raleigh and Humphrey Gilbert",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-v01",
+    "chapter": "society",
+    "topic": "Welsh landmarks",
+    "style": "single",
+    "question": "At which Welsh castle have ceremonies been held to invest the Prince of Wales, including in 1911 and 1969?",
+    "options": [
+      "Caernarfon Castle",
+      "Cardiff Castle",
+      "Conwy Castle",
+      "Harlech Castle"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Investitures of the Prince of Wales took place at Caernarfon Castle in 1911 and on 1 July 1969.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://museum.wales/articles/1183/St-Davids-Day/",
+        "title": "St David’s Day in Wales: History, Traditions and Symbols | Museum Wales",
+        "quote": "used it in ceremonies in 1911 to mark the investiture of the Prince of Wales at Caernarfon",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/charles-iii",
+        "title": "Charles III | Westminster Abbey",
+        "quote": "his investiture did not take place until 1st July 1969 at Caernarfon Castle",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://museum.wales/articles/1183/St-Davids-Day/",
+        "quote": "to mark the investiture of the Prince of Wales at Caernarfon",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-v03",
+    "chapter": "society",
+    "topic": "Visual arts",
+    "style": "single",
+    "question": "Jeremy Deller won which prestigious award for visual artists in 2004?",
+    "options": [
+      "The Turner Prize",
+      "The Brit Award",
+      "The Booker Prize",
+      "The Mercury Prize"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The Turner Prize is Britain's best-known contemporary art award. The Booker is for fiction and the Mercury and Brits are music awards.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.tate.org.uk/art/turner-prize",
+        "title": "The Turner Prize | Tate",
+        "quote": "The Turner Prize 2004 was awarded to Jeremy Deller",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/art-and-culture-at-stonehenge/",
+        "title": "Arts and Culture | English Heritage",
+        "quote": "Turner Prize winning artist Jeremy Deller",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.tate.org.uk/art/turner-prize",
+        "quote": "Winner: Jeremy Deller",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-v04",
+    "chapter": "society",
+    "topic": "Architecture and theatre",
+    "style": "single",
+    "question": "Which architect designed the Queen's House at Greenwich and also collaborated with the playwright Ben Jonson on court masques?",
+    "options": [
+      "Inigo Jones",
+      "Nicholas Hawksmoor",
+      "Christopher Wren",
+      "John Nash"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Inigo Jones designed the Queen's House in the 17th century and worked with Ben Jonson on masques.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.rmg.co.uk/stories/royal-history/queen-elizabeth-iis-visits-greenwich",
+        "title": "Queen Elizabeth's visits to Greenwich in photos | Royal Museums Greenwich",
+        "quote": "it was designed by Inigo Jones in the 17th century",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.vam.ac.uk/articles/the-story-of-theatre",
+        "title": "The story of theatre &middot; V&A",
+        "quote": "collaborated with the playwright and poet Ben Jonson",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.rmg.co.uk/stories/royal-history/queen-elizabeth-iis-visits-greenwich",
+        "quote": "it was designed by Inigo Jones in the 17th century",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-v05",
+    "chapter": "society",
+    "topic": "Literature and diaries",
+    "style": "single",
+    "question": "Which famous diarist attended Charles II's coronation and described the service in his diary?",
+    "options": [
+      "Christopher Wren",
+      "Samuel Pepys",
+      "Isaac Newton",
+      "Robert Hooke"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Samuel Pepys's diary recorded the coronation, the plague of 1665 and the Great Fire of London.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/charles-ii",
+        "title": "Charles II | Westminster Abbey",
+        "quote": "Samuel Pepys, the famous diarist, was at the ceremony and detailed the service in his diary.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/pepys_samuel.shtml",
+        "title": "BBC - History - Samuel Pepys",
+        "quote": "Charles II's coronation",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/pepys_samuel.shtml",
+        "quote": "the Great Fire of London and Charles II's coronation",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-v06",
+    "chapter": "society",
+    "topic": "Arts and crafts",
+    "style": "single",
+    "question": "Grinling Gibbons, who worked with Christopher Wren, was famous as what?",
+    "options": [
+      "A silversmith",
+      "A clockmaker",
+      "A glass painter",
+      "A wood carver"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Grinling Gibbons was a celebrated wood carver whose work decorates royal residences such as Windsor Castle.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/wren_christopher.shtml",
+        "title": "BBC - History - Sir Christopher Wren",
+        "quote": "master plasterer John Groves and wood carver Grinling Gibbons",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/royal-residences-windsor-castle",
+        "title": "Royal Residences: Windsor Castle | The Royal Family",
+        "quote": "the famous wood-carver Grinling Gibbons",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/wren_christopher.shtml",
+        "quote": "wood carver Grinling Gibbons",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-v07",
+    "chapter": "society",
+    "topic": "National parks",
+    "style": "single",
+    "question": "Northumberland National Park stretches northwards from which Roman monument?",
+    "options": [
+      "The Antonine Wall",
+      "Offa's Dyke",
+      "Hadrian's Wall",
+      "Wat's Dyke"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The park runs from Hadrian's Wall north to the Cheviot Hills. Offa's Dyke and Wat's Dyke are on the Welsh border, and the Antonine Wall is in Scotland.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/organisations/northumberland-national-park-authority",
+        "title": "Northumberland National Park Authority - GOV.UK",
+        "quote": "stretching from Hadrian’s Wall northwards to the Cheviot Hills",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.english-heritage.org.uk/visit/places/hadrians-wall/hadrians-wall-history-and-stories/history/significance/",
+        "title": "Significance of Hadrian’s Wall | English Heritage",
+        "quote": "Sycamore Gap, near Steel Rigg in Northumberland, is one of the best-known landscapes along the Wall",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/organisations/northumberland-national-park-authority",
+        "quote": "stretching from Hadrian’s Wall northwards to the Cheviot Hills",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-v09",
+    "chapter": "society",
+    "topic": "Painting",
+    "style": "single",
+    "question": "The landscape painter John Constable married which woman in 1816, after opposition from her father?",
+    "options": [
+      "Anne Hathaway",
+      "Emma Wedgwood",
+      "Maria Bicknell",
+      "Catherine Hogarth"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Constable married Maria Bicknell in 1816. The other names belong to Darwin, Shakespeare and Dickens.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/constable_john.shtml",
+        "title": "BBC - History - John Constable",
+        "quote": "In 1816, after much opposition from her father, Constable married Maria Bicknell.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.tate.org.uk/art/artists/john-constable-108",
+        "title": "John Constable 1776–1837 | Tate",
+        "quote": "Constable began to see his future wife, Maria Bicknell",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/constable_john.shtml",
+        "quote": "after much opposition from her father, Constable married Maria Bicknell",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-v10",
+    "chapter": "society",
+    "topic": "Charles Darwin",
+    "style": "truefalse",
+    "question": "Charles Darwin's grandfather, Erasmus Darwin, was a doctor who also published ideas on evolution.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Erasmus Darwin was a doctor and inventor whose book Zoonomia set out some of his ideas on evolution.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/charles-darwin",
+        "title": "Charles Darwin | Westminster Abbey",
+        "quote": "His grandfather was Erasmus Darwin (1731-1802) who was a doctor, inventor",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/darwin_charles.shtml",
+        "title": "Charles Darwin: Evolution and the story of our species - BBC Teach",
+        "quote": "Erasmus Darwin, a doctor whose book ‘Zoonomia’",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/charles-darwin",
+        "quote": "Erasmus Darwin (1731-1802) who was a doctor",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-v11",
+    "chapter": "society",
+    "topic": "Charles Darwin",
+    "style": "truefalse",
+    "question": "Charles Darwin published The Descent of Man in 1859.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The Descent of Man appeared in 1871. The year 1859 is when On the Origin of Species was published.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.english-heritage.org.uk/visit/places/home-of-charles-darwin-down-house/history/collection/ettys-box/",
+        "title": "Etty’s box: a Family Treasure at Down House | English Heritage",
+        "quote": "during the preparation of The Descent of Man (1871)",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/darwin_charles.shtml",
+        "title": "Charles Darwin: Evolution and the story of our species - BBC Teach",
+        "quote": "February 1871 - Darwin publishes",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/darwin_charles.shtml",
+        "quote": "February 1871 - Darwin publishes",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-v13",
+    "chapter": "society",
+    "topic": "Architecture",
+    "style": "multi2",
+    "question": "Which TWO of these buildings are linked to the architect Christopher Wren?",
+    "options": [
+      "Hampton Court Palace",
+      "Edinburgh Castle",
+      "Caernarfon Castle",
+      "The Royal Observatory at Greenwich"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "Wren designed the Royal Observatory in 1675 and worked on Hampton Court Palace. Edinburgh and Caernarfon castles are medieval fortresses.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/wren_christopher.shtml",
+        "title": "BBC - History - Sir Christopher Wren",
+        "quote": "In 1675, Wren was commissioned to design the Royal Observatory at Greenwich.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/topics/christopher-wren",
+        "title": "Christopher Wren | Royal Museums Greenwich",
+        "quote": "South Front of Hampton Court Palace",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.rmg.co.uk/stories/topics/christopher-wren",
+        "quote": "South Front of Hampton Court Palace",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-v14",
+    "chapter": "society",
+    "topic": "Literature",
+    "style": "multi2",
+    "question": "Which TWO of these writers were working in Elizabethan England?",
+    "options": [
+      "Edmund Spenser",
+      "Charles Dickens",
+      "William Wordsworth",
+      "William Shakespeare"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "Shakespeare and Spenser wrote during Elizabeth I's reign. Dickens and Wordsworth lived in the 19th century.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/elizabeth_i_queen.shtml",
+        "title": "BBC History - Elizabeth I",
+        "quote": "Shakespeare, Spenser and Marlowe created poetry and drama",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/elizabeth-i",
+        "title": "Elizabeth I | Westminster Abbey",
+        "quote": "writers such as William Shakespeare and Edmund Spenser",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/elizabeth_i_queen.shtml",
+        "quote": "Shakespeare, Spenser and Marlowe created poetry and drama",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "soc-v15",
+    "chapter": "society",
+    "topic": "Music",
+    "style": "multi2",
+    "question": "Which TWO composers worked in Elizabeth I's court and at the Chapel Royal?",
+    "options": [
+      "George Frideric Handel",
+      "Thomas Tallis",
+      "Edward Elgar",
+      "William Byrd"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "Byrd and Tallis were leading Tudor composers at Elizabeth's court. Handel and Elgar came much later.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "title": "Elizabeth I (r.1558-1603) | The Royal Family",
+        "quote": "Composers such as William Byrd and Thomas Tallis worked in Elizabeth's court and at the Chapel Royal",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/elizabeth_i_queen.shtml",
+        "title": "BBC History - Elizabeth I",
+        "quote": "composers such as Byrd and Tallis worked in Elizabeth’s court",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "quote": "Composers such as William Byrd and Thomas Tallis worked in Elizabeth's court",
+        "accessed": "2026-12-03"
+      }
+    }
   }
 ]
