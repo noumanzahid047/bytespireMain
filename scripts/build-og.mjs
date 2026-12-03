@@ -8,6 +8,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { TOPICS } from './liuk-topics.mjs';
 
 const SITE = 'https://bytespire.store';
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
@@ -33,6 +34,8 @@ const IMAGES = [
   chapter('history', 'A long and illustrious history'),
   chapter('modern-society', 'A modern, thriving society'),
   chapter('government-and-law', 'The UK government, the law and your role'),
+  { path: '/life-in-the-uk-test/questions', eyebrow: 'Life in the UK test · Free questions', title: 'Practice questions by topic', sub: 'Free questions with answers and plain-English explanations, checked against official sources.', chips: LIUK_CHIPS, art: 'bars' },
+  ...TOPICS.map((t) => ({ path: `/life-in-the-uk-test/questions/${t.slug}`, eyebrow: 'Life in the UK test · Free questions', title: t.name.replace(/:.*$/, ''), sub: '10 free practice questions with answers and plain-English explanations.', chips: LIUK_CHIPS, art: 'bars' })),
   { path: '/fitness-age', eyebrow: 'Free in about 5 minutes', title: 'What is your fitness age?', sub: 'Answer a few questions for your estimated fitness age. Full report £3.99 once.', chips: ['Free headline result', 'Full report £3.99', 'No subscription'], art: 'gauge' },
 ];
 

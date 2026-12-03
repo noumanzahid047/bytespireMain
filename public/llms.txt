@@ -12,6 +12,17 @@
 - [/life-in-the-uk-test/history](https://bytespire.store/life-in-the-uk-test/history): A long and illustrious history: what this Life in the UK chapter covers, with a free quiz.
 - [/life-in-the-uk-test/modern-society](https://bytespire.store/life-in-the-uk-test/modern-society): A modern, thriving society: what this Life in the UK chapter covers, with a free quiz.
 - [/life-in-the-uk-test/government-and-law](https://bytespire.store/life-in-the-uk-test/government-and-law): The UK government, the law and your role: what this Life in the UK chapter covers, with a free quiz.
+- [/life-in-the-uk-test/questions](https://bytespire.store/life-in-the-uk-test/questions): Free Life in the UK test practice questions grouped by topic, with answers and explanations.
+- [/life-in-the-uk-test/questions/courts-and-the-law](https://bytespire.store/life-in-the-uk-test/questions/courts-and-the-law): Free practice questions with answers: Courts and the law.
+- [/life-in-the-uk-test/questions/british-values-and-rights](https://bytespire.store/life-in-the-uk-test/questions/british-values-and-rights): Free practice questions with answers: British values, rights and equality.
+- [/life-in-the-uk-test/questions/early-britain-and-the-middle-ages](https://bytespire.store/life-in-the-uk-test/questions/early-britain-and-the-middle-ages): Free practice questions with answers: Early Britain and the Middle Ages.
+- [/life-in-the-uk-test/questions/tudors-and-stuarts](https://bytespire.store/life-in-the-uk-test/questions/tudors-and-stuarts): Free practice questions with answers: The Tudors and Stuarts.
+- [/life-in-the-uk-test/questions/georgian-victorian-and-modern-britain](https://bytespire.store/life-in-the-uk-test/questions/georgian-victorian-and-modern-britain): Free practice questions with answers: Georgian, Victorian and modern Britain.
+- [/life-in-the-uk-test/questions/parliament-and-elections](https://bytespire.store/life-in-the-uk-test/questions/parliament-and-elections): Free practice questions with answers: Parliament, government and elections.
+- [/life-in-the-uk-test/questions/famous-british-people](https://bytespire.store/life-in-the-uk-test/questions/famous-british-people): Free practice questions with answers: Famous British people: science, arts and literature.
+- [/life-in-the-uk-test/questions/landmarks-and-buildings](https://bytespire.store/life-in-the-uk-test/questions/landmarks-and-buildings): Free practice questions with answers: Landmarks, buildings and places.
+- [/life-in-the-uk-test/questions/festivals-and-traditions](https://bytespire.store/life-in-the-uk-test/questions/festivals-and-traditions): Free practice questions with answers: Festivals, national days and traditions.
+- [/life-in-the-uk-test/questions/uk-nations-flags-and-patron-saints](https://bytespire.store/life-in-the-uk-test/questions/uk-nations-flags-and-patron-saints): Free practice questions with answers: UK nations, flags and patron saints.
 - [/life-in-the-uk-test/how-we-write-questions](https://bytespire.store/life-in-the-uk-test/how-we-write-questions): How Bytespire writes and checks its Life in the UK practice questions.
 
 ## Other

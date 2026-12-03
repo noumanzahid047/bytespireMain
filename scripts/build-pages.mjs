@@ -6,6 +6,7 @@
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { LIUK_PLANS } from '../lib/liuk.js';
+import { TOPICS, topicSamples } from './liuk-topics.mjs';
 
 const SITE = 'https://bytespire.store';
 const UPDATED = '2026-12-03';
@@ -37,6 +38,7 @@ const guideLinks = () => `<nav class="card guides" aria-labelledby="more-h"><h2 
   <li><a href="/life-in-the-uk-test/free-practice-test">Free Life in the UK practice test (24 questions)</a></li>
   <li><a href="/life-in-the-uk-test/format-and-pass-mark">Life in the UK test format, pass mark and cost</a></li>
   <li><a href="/life-in-the-uk-test/how-to-pass">How to pass the Life in the UK test</a></li>
+  <li><a href="/life-in-the-uk-test/questions">Life in the UK test questions by topic</a></li>
   ${CHAPTER_PAGES.map((c) => `<li><a href="/life-in-the-uk-test/${c.slug}">${esc(c.name)}: guide and free quiz</a></li>`).join('\n  ')}
   <li><a href="/life-in-the-uk-test/how-we-write-questions">How we write our questions</a></li>
 </ul></nav>`;
@@ -108,7 +110,7 @@ ${faqs.length ? faqHtml(faqs) : ''}
   <p class="disclaimer"><strong>Bytespire is an independent practice resource. Not affiliated with or endorsed by the Home Office or the UK Government.</strong> Book the official test at ${GOVUK}. We do not give immigration advice.</p>
   <div class="cols">
     <div><a class="brand" href="/" style="color:var(--ink)">Bytespire</a><p class="small" style="margin-top:6px">Online assessments and practice tests. One-off prices, no subscriptions.</p></div>
-    <div><strong style="color:var(--ink)">Life in the UK</strong><a href="/life-in-the-uk-test/free-practice-test">Free practice test</a><a href="/life-in-the-uk-test/format-and-pass-mark">Format and pass mark</a><a href="/life-in-the-uk-test/how-to-pass">How to pass</a><a href="/life-in-the-uk-test/how-we-write-questions">How we write questions</a></div>
+    <div><strong style="color:var(--ink)">Life in the UK</strong><a href="/life-in-the-uk-test/free-practice-test">Free practice test</a><a href="/life-in-the-uk-test/format-and-pass-mark">Format and pass mark</a><a href="/life-in-the-uk-test/how-to-pass">How to pass</a><a href="/life-in-the-uk-test/questions">Questions by topic</a><a href="/life-in-the-uk-test/how-we-write-questions">How we write questions</a></div>
     <div><strong style="color:var(--ink)">Company</strong><a href="/about">About Bytespire</a><a href="/terms">Terms &amp; conditions</a><a href="/privacy">Privacy policy</a><a href="/refunds">Refund policy</a></div>
   </div>
   <p class="legal">Bytespire is a trading name of Bytespire Ltd, registered in England and Wales, company number 17453521. Registered office: Office 21156, 182–184 High Street North, London E6 2JA. VAT number GB 532 2910 17. © 2026 Bytespire Ltd.</p>
@@ -277,6 +279,13 @@ const CHAPTER_CONTENT = {
   },
 };
 
+const relatedTopics = (c) => {
+  const ts = TOPICS.filter((t) => t.chapter === c.slug);
+  return ts.length ? `<div class="card"><h2>Practice questions with answers</h2><ul class="ticks">
+${ts.map((t) => `  <li><a href="/life-in-the-uk-test/questions/${t.slug}">${esc(t.name)}</a></li>`).join('\n')}
+</ul></div>` : '';
+};
+
 function chapterPage(c) {
   const k = CHAPTER_CONTENT[c.chapter];
   const path = `/life-in-the-uk-test/${c.slug}`;
@@ -289,6 +298,7 @@ function chapterPage(c) {
   <div id="quiz-res" hidden><p class="score"><span class="big" id="quiz-score"></span></p><p id="quiz-msg"></p><p><button type="button" class="btn" id="quiz-again">Try again</button></p></div>
 </section>
 ${k.sections}
+${relatedTopics(c)}
 ${cta()}
 ${guideLinks()}`;
   return page({
@@ -458,6 +468,86 @@ const aboutPage = () => page({
 <p>Email <a href="mailto:info@bytespire.store">info@bytespire.store</a>. We reply within two working days.</p>`,
 });
 
+
+// ---------- topic question pages ----------
+// Static sample questions with answers, explanations and sources, so each topic can rank for
+// searches such as "Life in the UK test Tudors questions". The sample is fixed per bank.
+const TOPIC_INTRO = {
+  'courts-and-the-law': 'Questions on courts and the law test whether you know which court deals with which kind of case, who sits on a jury and how magistrates differ from judges. Criminal and civil law are easy to mix up, so read each option carefully.',
+  'british-values-and-rights': 'The test expects you to know the shared values of life in the UK: democracy, the rule of law, individual liberty, tolerance of different faiths and beliefs, and taking part in community life. It also asks about equality law and the rights everyone has.',
+  'early-britain-and-the-middle-ages': 'History questions often start long before the Tudors. Expect questions on the Norman Conquest, Alfred the Great, the Vikings and the events that shaped medieval England, Scotland and Wales.',
+  'tudors-and-stuarts': 'The Tudors and Stuarts are among the most tested parts of the history chapter: Henry VIII and the Reformation, Elizabeth I, the Civil War, the Restoration, the Glorious Revolution and the union of England and Scotland.',
+  'georgian-victorian-and-modern-britain': 'This period covers the Hanoverian kings, the first Prime Ministers, the Napoleonic Wars, the abolition of the slave trade, Queen Victoria and the 20th century. Dates and the order of monarchs come up often.',
+  'parliament-and-elections': 'You need to know how the UK is governed: the two Houses of Parliament, the Prime Minister and Cabinet, the devolved governments in Scotland, Wales and Northern Ireland, and who can vote in which elections.',
+  'famous-british-people': 'The test asks about well-known British scientists, inventors, engineers, painters, writers and composers, and what each is remembered for. Linking each name to one achievement is the quickest way to revise.',
+  'landmarks-and-buildings': 'Questions on landmarks cover royal palaces, castles, cathedrals and famous architects, and where well-known places are. Many link a building to a monarch or a historical event.',
+  'festivals-and-traditions': 'Expect questions on religious festivals, bank holidays, the national days of the four nations and Remembrance. Dates and what each festival celebrates are the details most often tested.',
+  'uk-nations-flags-and-patron-saints': 'This topic covers the countries that make up the UK, their capitals, the Union Flag, the patron saints and the Crown Dependencies. The differences between Great Britain, the UK and the British Isles are a common trap.',
+};
+const SAMPLES = topicSamples();
+const topicPath = (t) => `/life-in-the-uk-test/questions/${t.slug}`;
+const LETTERS = 'ABCD';
+const hint = (q) => (q.style === 'multi2' ? 'Choose TWO answers.' : q.style === 'truefalse' ? 'True or false?' : 'Choose ONE answer.');
+
+function topicQuestion(q, i) {
+  const ans = q.correct.map((c) => `${LETTERS[c]}. ${esc(q.options[c])}`).join(' and ');
+  const src = q.sources?.[0];
+  return `<li class="tq" id="q${i + 1}">
+  <p class="tq-q"><strong>${esc(q.question)}</strong> <span class="small muted">${hint(q)}</span></p>
+  <ol class="tq-opts" type="A">${q.options.map((o) => `<li>${esc(o)}</li>`).join('')}</ol>
+  <details><summary>Show answer</summary>
+    <p><strong>Answer: ${ans}</strong></p>
+    <p>${esc(q.explanation)}</p>
+    ${src ? `<p class="small muted">Source: <a href="${esc(src.url)}" rel="noopener">${esc(src.title.replace(/ [-–|] .*$/, ''))}</a></p>` : ''}
+  </details>
+</li>`;
+}
+
+function topicPage(t) {
+  const { sample, total } = SAMPLES[t.slug];
+  const chapter = CHAPTER_PAGES.find((c) => c.slug === t.chapter);
+  const others = TOPICS.filter((x) => x !== t);
+  const body = `<p>${TOPIC_INTRO[t.slug]}</p>
+<p>Below are ${sample.length} free practice questions on this topic, written by Bytespire in our own words and checked against official public sources. Try each one, then open the answer to see the explanation. Our full bank has ${total} questions on this topic.</p>
+<section aria-labelledby="tq-h"><h2 id="tq-h">${sample.length} practice questions: ${esc(t.name)}</h2>
+<ol class="tq-list">
+${sample.map(topicQuestion).join('\n')}
+</ol></section>
+<div class="card"><h2>Keep practising</h2>
+<p>Take the <a href="/life-in-the-uk-test/free-practice-test">free 24-question mock test</a> under real test conditions, or read the <a href="/life-in-the-uk-test/${chapter.slug}">${esc(chapter.name)}</a> guide and try its free chapter quiz.</p></div>
+${cta()}
+<nav class="card guides" aria-labelledby="topics-h"><h2 id="topics-h">More Life in the UK questions by topic</h2><ul>
+${others.map((x) => `  <li><a href="${topicPath(x)}">${esc(x.name)}</a></li>`).join('\n')}
+</ul></nav>`;
+  const quiz = {
+    '@type': 'Quiz', name: `Life in the UK test practice questions: ${t.name}`, educationalLevel: 'Adult', isAccessibleForFree: true,
+    about: { '@type': 'Thing', name: t.name }, provider: { '@id': `${SITE}/#org` },
+    hasPart: sample.map((q) => ({
+      '@type': 'Question', eduQuestionType: q.style === 'multi2' ? 'Checkbox' : 'Multiple choice', learningResourceType: 'Practice problem', text: q.question,
+      suggestedAnswer: q.options.map((o, i) => ({ '@type': 'Answer', position: i, text: o })).filter((a) => !q.correct.includes(a.position)),
+      acceptedAnswer: q.correct.map((c) => ({ '@type': 'Answer', position: c, text: q.options[c], answerExplanation: { '@type': 'Comment', text: q.explanation } })),
+    })),
+  };
+  const short = t.name.replace(/:.*$/, '');
+  return page({
+    path: topicPath(t), title: `Life in the UK Test Questions: ${short}`.slice(0, 60),
+    desc: `Free Life in the UK test questions: ${short}. Answers and plain-English explanations, checked against official sources.`.slice(0, 155),
+    h1: `Life in the UK test questions: ${t.name}`, crumbs: [HUB, { name: 'Questions by topic', path: '/life-in-the-uk-test/questions' }], body, ld: [quiz],
+  });
+}
+
+const topicsHub = () => page({
+  path: '/life-in-the-uk-test/questions', title: 'Life in the UK Test Questions by Topic (Free)',
+  desc: 'Free Life in the UK test practice questions grouped by topic, from the Tudors to Parliament, each with the answer and a plain-English explanation.',
+  h1: 'Life in the UK test questions by topic', crumbs: [HUB],
+  body: `<p>Pick a topic to practise. Each page has up to 10 free questions with answers, explanations and the official source we checked them against. When you are ready, take the <a href="/life-in-the-uk-test/free-practice-test">free 24-question mock test</a> to see how you would do on the real thing.</p>
+<ul class="ticks">
+${TOPICS.map((t) => `  <li><a href="${topicPath(t)}">${esc(t.name)}</a> <span class="small muted">(${SAMPLES[t.slug].sample.length} free questions)</span></li>`).join('\n')}
+</ul>
+${cta()}
+${guideLinks()}`,
+});
+
 // ---------- write ----------
 const out = [
   ['life-in-the-uk-test/format-and-pass-mark.html', formatPage()],
@@ -465,6 +555,8 @@ const out = [
   ['life-in-the-uk-test/how-we-write-questions.html', howWePage()],
   ['about.html', aboutPage()],
   ...CHAPTER_PAGES.map((c) => [`life-in-the-uk-test/${c.slug}.html`, chapterPage(c)]),
+  ['life-in-the-uk-test/questions.html', topicsHub()],
+  ...TOPICS.map((t) => [`life-in-the-uk-test/questions/${t.slug}.html`, topicPage(t)]),
 ];
 for (const [file, html] of out) {
   mkdirSync(dirname(join(pub, file)), { recursive: true });
@@ -479,6 +571,8 @@ const PUBLIC = [
   ['/life-in-the-uk-test/format-and-pass-mark', 'Life in the UK test format: 24 questions, 45 minutes, pass mark 18, £50 fee.'],
   ['/life-in-the-uk-test/how-to-pass', 'How to pass the Life in the UK test: 4-week study plan and test-day tips.'],
   ...CHAPTER_PAGES.map((c) => [`/life-in-the-uk-test/${c.slug}`, `${c.name}: what this Life in the UK chapter covers, with a free quiz.`]),
+  ['/life-in-the-uk-test/questions', 'Free Life in the UK test practice questions grouped by topic, with answers and explanations.'],
+  ...TOPICS.map((t) => [`/life-in-the-uk-test/questions/${t.slug}`, `Free practice questions with answers: ${t.name}.`]),
   ['/life-in-the-uk-test/how-we-write-questions', 'How Bytespire writes and checks its Life in the UK practice questions.'],
   ['/fitness-age', 'Free fitness age test with an optional detailed report.'],
   ['/about', 'About Bytespire Ltd, a UK company, with contact details.'],

@@ -97,3 +97,11 @@ nav[aria-label=Breadcrumb] a{padding:0;text-decoration:underline;text-underline-
 .chart.daily i{position:relative;max-width:none}
 .chart.daily em{position:absolute;top:-18px;left:50%;transform:translateX(-50%);font-style:normal;font-size:11px;font-weight:800;color:var(--y)}
 @media(max-width:760px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-grid{grid-template-columns:minmax(0,1fr)}}
+.tq-list{padding-left:22px;margin:12px 0 0}
+.tq{margin:0 0 22px;padding:0 0 18px;border-bottom:1px solid var(--line)}
+.tq-q{margin:0 0 8px}
+.tq-opts{margin:0 0 8px;padding-left:22px}
+.tq-opts li{margin:0 0 4px}
+.tq details{padding:4px 0}
+.tq summary{font-weight:700;cursor:pointer;color:var(--ink)}
+.tq details p{margin:8px 0 0}
