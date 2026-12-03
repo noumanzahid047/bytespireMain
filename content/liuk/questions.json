@@ -2565,5 +2565,2328 @@
         "accessed": "2026-12-03"
       }
     }
+  },
+  {
+    "id": "gov-j01",
+    "chapter": "government",
+    "topic": "Constitution and monarchy",
+    "style": "single",
+    "question": "In the UK's constitutional monarchy, which body holds the ability to make and pass legislation?",
+    "options": [
+      "The Supreme Court",
+      "The Sovereign",
+      "The Civil Service",
+      "An elected Parliament"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The monarch is Head of State, but making and passing laws is the job of an elected Parliament.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/the-role-of-the-monarchy",
+        "title": "The role of the Monarchy | The Royal Family",
+        "quote": "the ability to make and pass legislation resides with an elected Parliament",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/government/how-government-works",
+        "title": "How government works - GOV.UK",
+        "quote": "Laws go through several stages before they are passed by Parliament.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/the-role-of-the-monarchy",
+        "quote": "the ability to make and pass legislation resides with an elected Parliament",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-j02",
+    "chapter": "government",
+    "topic": "Parliament",
+    "style": "multi2",
+    "question": "The State Opening of Parliament brings together the three elements of the legislature. Which TWO of these are among them, alongside the Sovereign?",
+    "options": [
+      "The Supreme Court",
+      "The House of Commons",
+      "The Cabinet",
+      "The House of Lords"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "The Crown in Parliament is made up of the Sovereign, the House of Commons and the House of Lords. Acts of Parliament need approval from all three.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/state-opening-parliament",
+        "title": "State Opening of Parliament | The Royal Family",
+        "quote": "the three elements of legislature – the House of Lords, the House of Commons and the Sovereign",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/government/how-government-works",
+        "title": "How government works - GOV.UK",
+        "quote": "These are bills which have been approved by the Commons, the Lords, and the King.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/state-opening-parliament",
+        "quote": "the House of Lords, the House of Commons and the Sovereign",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-j03",
+    "chapter": "government",
+    "topic": "Prime Minister and Cabinet",
+    "style": "truefalse",
+    "question": "In the UK, the monarch leads the government, supported by the Cabinet and ministers.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "It is the Prime Minister who leads the government with the Cabinet and ministers. The Sovereign no longer has a political or executive role.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/the-role-of-the-monarchy",
+        "title": "The role of the Monarchy | The Royal Family",
+        "quote": "The Sovereign no longer has a political or executive role",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/government/how-government-works",
+        "title": "How government works - GOV.UK",
+        "quote": "In the UK, the Prime Minister leads the government with the support of the Cabinet and ministers.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/how-government-works",
+        "quote": "the Prime Minister leads the government with the support of the Cabinet and ministers",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-j06",
+    "chapter": "government",
+    "topic": "Courts",
+    "style": "single",
+    "question": "By what everyday name is the Central Criminal Court better known?",
+    "options": [
+      "The Tower Court",
+      "The Royal Courts",
+      "The Old Bailey",
+      "Whitehall Court"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The Old Bailey is the popular name for the Central Criminal Court, which is a Crown Court.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/crown-court/",
+        "title": "Crown Court - Courts and Tribunals Judiciary",
+        "quote": "the Central Criminal Court, more commonly known as the Old Bailey",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/guidance/broadcasting-crown-court-sentencing",
+        "title": "Broadcasting Crown court sentencing - GOV.UK",
+        "quote": "the Central Criminal Court (Old Bailey)",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/crown-court/",
+        "quote": "the Central Criminal Court, more commonly known as the Old Bailey",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-j07",
+    "chapter": "government",
+    "topic": "Courts (juries)",
+    "style": "truefalse",
+    "question": "A Crown Court jury is made up of 9 members of the public.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A Crown Court jury has 12 members of the public, not 9.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/crown-court/",
+        "title": "Crown Court - Courts and Tribunals Judiciary",
+        "quote": "sits with a jury of 12 members of the public",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/guidance/hmcts-whos-who-crown-court",
+        "title": "HMCTS who's who: Crown Court - GOV.UK",
+        "quote": "The jury is made up of 12 members of the public.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/guidance/hmcts-whos-who-crown-court",
+        "quote": "The jury is made up of 12 members of the public.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-j09",
+    "chapter": "government",
+    "topic": "Criminal vs civil law",
+    "style": "single",
+    "question": "Which organisation usually decides to prosecute someone for an alleged crime in England and Wales?",
+    "options": [
+      "The jury",
+      "The Citizens Advice Witness Service",
+      "The Crown Prosecution Service",
+      "The probation service"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Criminal cases normally come to court after the Crown Prosecution Service decides to prosecute. Its lawyers then present the case against the defendant.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/the-justice-system/jurisdictions/criminal-jurisdiction/",
+        "title": "Criminal - Courts and Tribunals Judiciary",
+        "quote": "a decision has been made by, usually the Crown Prosecution Service, to prosecute someone",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/guidance/hmcts-whos-who-magistrates-court",
+        "title": "HMCTS who's who: magistrates' court - GOV.UK",
+        "quote": "presents the case independently on behalf of the Crown Prosecution Service",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/about-the-judiciary/the-justice-system/jurisdictions/criminal-jurisdiction/",
+        "quote": "usually the Crown Prosecution Service, to prosecute someone for an alleged crime",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-j14",
+    "chapter": "government",
+    "topic": "Citizen roles (volunteering)",
+    "style": "multi2",
+    "question": "Which TWO statements about magistrates are correct?",
+    "options": [
+      "They are paid a full-time salary",
+      "They are unpaid volunteers",
+      "They hear cases in their local community",
+      "They must hold a law degree"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Magistrates are unpaid volunteers who hear cases in their own community. They do not need legal qualifications because a legal adviser helps them.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/magistrates-courts/magistrates-court/",
+        "title": "About magistrates' courts - Courts and Tribunals Judiciary",
+        "quote": "Magistrates are trained, unpaid members of their local community, who work part-time",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/become-magistrate",
+        "title": "Become a magistrate: What magistrates do - GOV.UK",
+        "quote": "Magistrates are volunteers who hear cases in courts in their community.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/judicial-roles/magistrates/",
+        "quote": "The role is unpaid and many magistrates are employed alongside their role.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-j15",
+    "chapter": "government",
+    "topic": "Courts (family)",
+    "style": "multi2",
+    "question": "Which TWO things can magistrates in a family court do?",
+    "options": [
+      "Set the rate of Income Tax",
+      "Help prevent domestic abuse",
+      "Enforce child maintenance orders",
+      "Try murder cases"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Family court magistrates deal with matters about children and families, including enforcing child maintenance and helping prevent domestic abuse.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/magistrates/",
+        "title": "Magistrates - Courts and Tribunals Judiciary",
+        "quote": "enforce child maintenance orders and help prevent domestic abuse",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/become-magistrate",
+        "title": "Become a magistrate: What magistrates do - GOV.UK",
+        "quote": "enforce child maintenance orders",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/become-magistrate",
+        "title": "Become a magistrate: What magistrates do - GOV.UK",
+        "quote": "make court orders to prevent domestic abuse",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/judicial-roles/magistrates/",
+        "quote": "enforce child maintenance orders and help prevent domestic abuse",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-j16",
+    "chapter": "government",
+    "topic": "Courts (appeals)",
+    "style": "single",
+    "question": "Which court hears appeals against Crown Court convictions and sentences?",
+    "options": [
+      "A magistrates' court",
+      "The County Court",
+      "The Court of Appeal Criminal Division",
+      "The Family Court"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "An appeal from the Crown Court goes to the Court of Appeal (Criminal Division), usually once permission to appeal has been granted.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/appeal-against-crown-court-verdict",
+        "title": "Appeal a Crown Court decision: Appeal a Crown Court decision - GOV.UK",
+        "quote": "Your appeal will be heard by the Court of Appeal Criminal Division.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/the-justice-system/jurisdictions/criminal-jurisdiction/",
+        "title": "Criminal - Courts and Tribunals Judiciary",
+        "quote": "Appeals from the Crown Court are heard by the Court of Appeal (Criminal Division).",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/about-the-judiciary/the-justice-system/jurisdictions/criminal-jurisdiction/",
+        "quote": "Appeals from the Crown Court are heard by the Court of Appeal (Criminal Division).",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-j17",
+    "chapter": "government",
+    "topic": "Devolved parliaments",
+    "style": "single",
+    "question": "In which year did a referendum in Scotland vote in favour of a new Scottish Parliament?",
+    "options": [
+      "1967",
+      "2007",
+      "1997",
+      "1987"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Scots voted for a Parliament again in 1997. The Scotland Act 1998 then set it up, and it first met in 1999.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.parliament.scot/about/history-of-the-scottish-parliament",
+        "title": "History of the Scottish Parliament | Scottish Parliament Website",
+        "quote": "In 1997 there was a referendum where the Scottish people voted for Scotland to have a Parliament again.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/devolution-guidance-for-civil-servants/devolution-guidance-for-civil-servants",
+        "title": "Devolution: Guidance for civil servants - GOV.UK",
+        "quote": "In September 1997, referendums were held in Scotland and Wales",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.parliament.scot/about/history-of-the-scottish-parliament",
+        "quote": "In 1997 there was a referendum where the Scottish people voted for Scotland to have a Parliament again.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-j18",
+    "chapter": "government",
+    "topic": "Devolved parliaments",
+    "style": "single",
+    "question": "In which year did the original Parliament of Scotland close, when a Parliament of Great Britain was created at Westminster?",
+    "options": [
+      "1603",
+      "1999",
+      "1707",
+      "1801"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The old Scottish Parliament existed from the early 13th century until 1707, when Scotland and England were united under the Acts of Union.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.parliament.scot/about/history-of-the-scottish-parliament",
+        "title": "History of the Scottish Parliament | Scottish Parliament Website",
+        "quote": "It existed from the early 13th century until 1707.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/queen-anne",
+        "title": "Anne (r. 1702-1714) | The Royal Family",
+        "quote": "form a Union Parliament which would sit at Westminster from 1707",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.parliament.scot/about/history-of-the-scottish-parliament",
+        "quote": "the Parliament of Scotland was closed and a Parliament of Great Britain was created, at Westminster in London",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "gov-j19",
+    "chapter": "government",
+    "topic": "Devolved parliaments",
+    "style": "single",
+    "question": "Which body can pass laws on matters that are devolved to Scotland?",
+    "options": [
+      "The Scottish Parliament",
+      "The Cabinet Office",
+      "The Crown Court",
+      "The UK Supreme Court"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Devolution gives the Scottish Parliament the power to make laws on devolved matters such as health and education.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.parliament.scot/about/how-parliament-works",
+        "title": "How Parliament works | Scottish Parliament Website",
+        "quote": "The Scottish Parliament can pass laws on matters devolved to Scotland.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/government/how-government-works",
+        "title": "How government works - GOV.UK",
+        "quote": "their Parliaments/Assemblies have law-making powers for those areas.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.parliament.scot/about/how-parliament-works",
+        "quote": "The Scottish Parliament can pass laws on matters devolved to Scotland.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "topic": "Painters",
+    "style": "single",
+    "question": "In which English county was the landscape painter John Constable born?",
+    "options": [
+      "Cumbria",
+      "Suffolk",
+      "Northumberland",
+      "Cornwall"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Constable was born at East Bergholt in Suffolk and spent much of his career painting the countryside he grew up in.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.nationalgallery.org.uk/artists/john-constable",
+        "title": "John Constable (1776 - 1837) | National Gallery, London",
+        "quote": "Constable was born in East Bergholt, Suffolk.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.tate.org.uk/art/artists/john-constable-108",
+        "title": "John Constable 1776–1837 | Tate",
+        "quote": "Constable was born at East Bergholt, Suffolk",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-i03",
+    "chapter": "society",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/constable_john.shtml",
+        "quote": "John Constable was born on 11 June 1776 in East Bergholt in Suffolk",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "topic": "Science and inventions",
+    "style": "single",
+    "question": "Isaac Newton is best known for his work on which scientific idea?",
+    "options": [
+      "Smallpox vaccination",
+      "The discovery of penicillin",
+      "The theory of evolution",
+      "Universal gravitation"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Newton is most commonly known for his law of universal gravitation. Evolution was Darwin's field, vaccination was Jenner's, and penicillin was found by Fleming.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/sir-isaac-newton",
+        "title": "Sir Isaac Newton | Westminster Abbey",
+        "quote": "Newton is most commonly known for his conception of the law of universal gravitation",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/newton_isaac.shtml",
+        "title": "Timeline of the life of Isaac Newton - BBC Teach",
+        "quote": "he discovered the laws of gravity and motion and invented calculus",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-i04",
+    "chapter": "society",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/newton_isaac.shtml",
+        "quote": "he discovered the laws of gravity and motion and invented calculus",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "topic": "Science and inventions",
+    "style": "single",
+    "question": "Which scientist is best known for discovering penicillin?",
+    "options": [
+      "James Watt",
+      "Edward Jenner",
+      "Alexander Fleming",
+      "Michael Faraday"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Alexander Fleming, a Scottish bacteriologist, discovered penicillin. Jenner is linked to vaccination, Faraday to electromagnetism and Watt to the steam engine.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/fleming_alexander.shtml",
+        "title": "BBC - History - Alexander Fleming",
+        "quote": "best known for his discovery of penicillin",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/government/news/celebrating-st-andews-day-in-uzbekistan",
+        "title": "Celebrating St Andrew's Day in Uzbekistan - GOV.UK",
+        "quote": "penicillin was discovered by another Fleming",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-i06",
+    "chapter": "society",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/fleming_alexander.shtml",
+        "quote": "best known for his discovery of penicillin",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "topic": "Bank holidays and traditions",
+    "style": "single",
+    "question": "On which Sunday is Remembrance Sunday held each year?",
+    "options": [
+      "The second Sunday of May",
+      "The first Sunday of October",
+      "The last Sunday of December",
+      "The second Sunday of November"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Remembrance Sunday falls on the second Sunday in November, close to Armistice Day on 11 November.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/remembrance-events",
+        "title": "Remembrance events | The Royal Family",
+        "quote": "On the second Sunday of each November",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "title": "Union Flag flying guidance for UK government buildings - GOV.UK",
+        "quote": "Remembrance Day (second Sunday in November)",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-i08",
+    "chapter": "society",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/remembrance-events",
+        "quote": "On the second Sunday of each November, The King leads the nation in remembering",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "topic": "Science and inventions",
+    "style": "single",
+    "question": "Edward Jenner pioneered vaccination against which disease?",
+    "options": [
+      "Smallpox",
+      "Measles",
+      "Tuberculosis",
+      "Polio"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Jenner showed that infection with mild cowpox protected people from the far deadlier smallpox.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/jenner_edward.shtml",
+        "title": "BBC - History - Edward Jenner",
+        "quote": "Jenner was an English doctor, the pioneer of smallpox vaccination",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/curatorial/lord-nelson-smallpox-question-vaccination",
+        "title": "Early attitudes to vaccination: Lord Nelson & smallpox",
+        "quote": "by infecting a person with the mild cowpox disease, they could be protected against the far more deadly smallpox",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-i09",
+    "chapter": "society",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/jenner_edward.shtml",
+        "quote": "the pioneer of smallpox vaccination and the father of immunology",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "topic": "Architects",
+    "style": "single",
+    "question": "Isambard Kingdom Brunel and his father worked on a pioneering tunnel under which river?",
+    "options": [
+      "The Mersey",
+      "The Tyne",
+      "The Thames",
+      "The Severn"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The Thames Tunnel ran between Rotherhithe and Wapping in London and was the first tunnel to run under the river.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/isambard-kingdom-brunel",
+        "title": "Isambard Kingdom Brunel | Westminster Abbey",
+        "quote": "worked on the Rotherhithe tunnel, the first to run under the river Thames",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/who-was-isambard-kingdom-brunel",
+        "title": "Who was Isambard Kingdom Brunel? | Royal Museums Greenwich",
+        "quote": "Isambard had begun working with his father on the ground-breaking Thames Tunnel between Rotherhithe and Wapping",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-i10",
+    "chapter": "society",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/who-was-isambard-kingdom-brunel",
+        "quote": "Isambard had begun working with his father on the ground-breaking Thames Tunnel between Rotherhithe and Wapping",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "topic": "Bank holidays and traditions",
+    "style": "single",
+    "question": "Which flower is worn in the UK each November as a symbol of remembrance?",
+    "options": [
+      "The poppy",
+      "The rose",
+      "The daffodil",
+      "The thistle"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The red poppy is worn for Remembrance and is linked to the war poem 'In Flanders Fields'.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/remembrance-events",
+        "title": "Remembrance events | The Royal Family",
+        "quote": "The iconic red poppy, worn by members of the Royal Family and millions of others each November, symbolises both remembrance and hope",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/government/news/remembrance-day-we-will-remember-them",
+        "title": "Remembrance Day: We will remember them - GOV.UK",
+        "quote": "Why do we wear a poppy? The poppy has a long association with Remembrance Day.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-i12",
+    "chapter": "society",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/remembrance-events",
+        "quote": "The iconic red poppy, worn by members of the Royal Family and millions of others each November",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "topic": "Science and inventions",
+    "style": "single",
+    "question": "What was the name of the house where Charles Darwin lived until his death in 1882?",
+    "options": [
+      "Chartwell",
+      "Kelmscott House",
+      "Osborne House",
+      "Down House"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Darwin lived at Down House in Kent for about 40 years, and it is where he developed his theory of evolution by natural selection.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/charles-darwin",
+        "title": "Charles Darwin | Westminster Abbey",
+        "quote": "He died at Down House on 19th April 1882.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.english-heritage.org.uk/visit/places/home-of-charles-darwin-down-house/history/collection/ettys-box/",
+        "title": "Etty’s box: a Family Treasure at Down House | English Heritage",
+        "quote": "Charles Darwin's home for 40 years until his death in 1882",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-i13",
+    "chapter": "society",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/charles-darwin",
+        "quote": "He died at Down House on 19th April 1882.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "topic": "Science and inventions",
+    "style": "single",
+    "question": "Which famous book by Charles Darwin was published in 1859?",
+    "options": [
+      "Principia Mathematica",
+      "On the Origin of Species",
+      "The Pickwick Papers",
+      "Zoonomia"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Darwin's 'The Origin of Species by natural selection' came out in 1859. It became a worldwide bestseller.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/charles-darwin",
+        "title": "Charles Darwin | Westminster Abbey",
+        "quote": "His famous work \"The Origin of Species by natural selection\" was published in 1859",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/darwin_charles.shtml",
+        "title": "Charles Darwin: Evolution and the story of our species - BBC Teach",
+        "quote": "Origin of Species was a bestseller worldwide and went into multiple editions.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-i14",
+    "chapter": "society",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/charles-darwin",
+        "quote": "\"The Origin of Species by natural selection\" was published in 1859",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "topic": "Science and inventions",
+    "style": "single",
+    "question": "At which Cambridge college did Isaac Newton study?",
+    "options": [
+      "St John's College",
+      "King's College",
+      "Trinity College",
+      "Magdalene College"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Newton was educated at Trinity College, Cambridge, and later became a Fellow there.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/sir-isaac-newton",
+        "title": "Sir Isaac Newton | Westminster Abbey",
+        "quote": "He was educated in Grantham and at Trinity College Cambridge.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/newton_isaac.shtml",
+        "title": "Timeline of the life of Isaac Newton - BBC Teach",
+        "quote": "Newton enrolled at Trinity College, Cambridge.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-i15",
+    "chapter": "society",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/newton_isaac.shtml",
+        "quote": "Newton enrolled at Trinity College, Cambridge.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "topic": "Science and inventions",
+    "style": "truefalse",
+    "question": "Charles Darwin was born in Bristol.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "False. Darwin was born in Shrewsbury in 1809.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/charles-darwin",
+        "title": "Charles Darwin | Westminster Abbey",
+        "quote": "He was born in Shrewsbury on 12th February 1809",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/darwin_charles.shtml",
+        "title": "Charles Darwin: Evolution and the story of our species - BBC Teach",
+        "quote": "Charles Robert Darwin was born in Shrewsbury, Shropshire",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-i17",
+    "chapter": "society",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/darwin_charles.shtml",
+        "quote": "Charles Robert Darwin was born in Shrewsbury, Shropshire",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "topic": "Science and inventions",
+    "style": "truefalse",
+    "question": "Isaac Newton was born in Lincolnshire.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "True. Newton was born at Woolsthorpe in Lincolnshire on Christmas Day 1642.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/sir-isaac-newton",
+        "title": "Sir Isaac Newton | Westminster Abbey",
+        "quote": "Isaac Newton was born at Woolsthorpe in the parish of Colsterworth, Lincolnshire",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/newton_isaac.shtml",
+        "title": "Timeline of the life of Isaac Newton - BBC Teach",
+        "quote": "Newton was born prematurely on Christmas morning, in Woolsthorpe, Lincolnshire.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-i18",
+    "chapter": "society",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/newton_isaac.shtml",
+        "quote": "Newton was born prematurely on Christmas morning, in Woolsthorpe, Lincolnshire",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "topic": "Architects",
+    "style": "truefalse",
+    "question": "Isambard Kingdom Brunel was chief engineer of the Great Western Railway.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "True. Brunel was appointed chief engineer of the Great Western Railway in 1833.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/who-was-isambard-kingdom-brunel",
+        "title": "Who was Isambard Kingdom Brunel? | Royal Museums Greenwich",
+        "quote": "In 1833, Brunel was appointed as chief engineer of the Great Western Railway.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/isambard-kingdom-brunel",
+        "title": "Isambard Kingdom Brunel | Westminster Abbey",
+        "quote": "engineer of the Great Western Railway",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-i19",
+    "chapter": "society",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/who-was-isambard-kingdom-brunel",
+        "quote": "In 1833, Brunel was appointed as chief engineer of the Great Western Railway.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "topic": "Patron saints",
+    "style": "truefalse",
+    "question": "St Andrew is the patron saint of Wales.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "False. St Andrew is the patron saint of Scotland. The patron saint of Wales is St David.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/news/celebrating-st-andews-day-in-uzbekistan",
+        "title": "Celebrating St Andrew's Day in Uzbekistan - GOV.UK",
+        "quote": "St Andrew is the Patron Saint of Scotland",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/union-jack",
+        "title": "Union Jack | The Royal Family",
+        "quote": "The cross saltire of St Andrew, patron saint of Scotland",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-i20",
+    "chapter": "society",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://museum.wales/articles/1183/St-Davids-Day/",
+        "quote": "in honour of St David, the patron saint of Wales",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "topic": "Patron saints",
+    "style": "multi2",
+    "question": "Which TWO saints are the patron saints of England and Scotland?",
+    "options": [
+      "St Andrew",
+      "St George",
+      "St Patrick",
+      "St David"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "St George is England's patron saint and St Andrew is Scotland's. St David is linked to Wales and St Patrick to Ireland.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.english-heritage.org.uk/visit/whats-on/st-georges-day/",
+        "title": "St George's Day | English Heritage",
+        "quote": "The feast day of St George, patron saint of England",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/government/news/celebrating-st-andews-day-in-uzbekistan",
+        "title": "Celebrating St Andrew's Day in Uzbekistan - GOV.UK",
+        "quote": "St Andrew is the Patron Saint of Scotland",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/union-jack",
+        "title": "Union Jack | The Royal Family",
+        "quote": "The cross saltire of St Andrew, patron saint of Scotland",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-i24",
+    "chapter": "society",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/news/celebrating-st-andews-day-in-uzbekistan",
+        "quote": "St Andrew is the Patron Saint of Scotland",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "topic": "Bank holidays and traditions",
+    "style": "multi2",
+    "question": "Which TWO statements about the National Service of Remembrance are correct?",
+    "options": [
+      "It takes place every year on 5 November",
+      "It is held at Trafalgar Square",
+      "It includes a two-minute silence",
+      "It is held at the Cenotaph in Whitehall, London"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "The service is held at the Cenotaph in Whitehall, with a two-minute silence at 11am, on Remembrance Sunday.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/remembrance-events",
+        "title": "Remembrance events | The Royal Family",
+        "quote": "held annually on Remembrance Sunday at the Cenotaph in Whitehall, London",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/guidance/national-service-of-remembrance-sunday-13-november",
+        "title": "National Service of Remembrance, Sunday 13 November 2022 - GOV.UK",
+        "quote": "11:00: National two-minute silence",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/remembrance-events",
+        "title": "Remembrance events | The Royal Family",
+        "quote": "two minutes of complete silence is held in remembrance of all lost in war",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "id": "soc-i25",
+    "chapter": "society",
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/guidance/national-service-of-remembrance-sunday-9-november-2025",
+        "quote": "11:00: National two-minute silence marked by the firing of guns from King’s Troop on Horse Guards Parade.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-g01",
+    "chapter": "what-is-uk",
+    "topic": "patron saints",
+    "style": "single",
+    "question": "Which saint is the patron saint of Scotland?",
+    "options": [
+      "St Patrick",
+      "St George",
+      "St Andrew",
+      "St David"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "St Andrew is Scotland's patron saint, and his white diagonal cross on a blue background is the Scottish flag.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/news/celebrating-st-andews-day-in-uzbekistan",
+        "title": "Celebrating St Andrew's Day in Uzbekistan - GOV.UK",
+        "quote": "St Andrew is the Patron Saint of Scotland",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/union-jack",
+        "title": "Union Jack | The Royal Family",
+        "quote": "The cross saltire of St Andrew, patron saint of Scotland, is a diagonal white cross on a blue ground.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/news/celebrating-st-andews-day-in-uzbekistan",
+        "quote": "St Andrew is the Patron Saint of Scotland",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-g02",
+    "chapter": "what-is-uk",
+    "topic": "geography",
+    "style": "single",
+    "question": "Which mountain is described as the highest in Britain?",
+    "options": [
+      "Slieve Donard",
+      "Snowdon",
+      "Scafell Pike",
+      "Ben Nevis"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Ben Nevis, in Scotland, is the highest mountain in Britain.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-154646",
+        "title": "'Ben Nevis, from the end of the Caledonian Canal, 1843' [Scotland] | Royal Museums Greenwich",
+        "quote": "Ben Nevis at the western end of the Grampians. At 1344 m (4409 ft) it is the highest mountain of the British Isles",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/government/news/royal-marines-help-blind-man-up-ben-nevis",
+        "title": "Royal Marines help blind man up Ben Nevis - GOV.UK",
+        "quote": "Scott Cunningham has become the first blind man to climb Britain’s highest mountain",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://forestryandland.gov.scot/visit/glen-nevis",
+        "quote": "Spectacular views of Britain's highest mountain",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-g03",
+    "chapter": "what-is-uk",
+    "topic": "Great Britain",
+    "style": "single",
+    "question": "The Acts of Union 1707 joined the kingdoms of Scotland and England under what name?",
+    "options": [
+      "United Kingdom of Great Britain and Ireland",
+      "Kingdom of Great Britain",
+      "Kingdom of Albion",
+      "British Isles"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "In 1707 Scotland and England merged to form the Kingdom of Great Britain, with one parliament at Westminster. Ireland joined the union later, in 1801.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.parliament.scot/about/history-of-the-scottish-parliament",
+        "title": "History of the Scottish Parliament | Scottish Parliament Website",
+        "quote": "the Kingdom of Scotland merged with the Kingdom of England under the Acts of Union 1707 to form the Kingdom of Great Britain",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/anne-r1702-1714",
+        "title": "Anne (r.1702-1714) | The Royal Family",
+        "quote": "the Scottish Parliament agreed that henceforth the kingdoms of Scotland and England would be united as Great Britain, with one parliament",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.parliament.scot/about/history-of-the-scottish-parliament",
+        "quote": "merged with the Kingdom of England under the Acts of Union 1707 to form the Kingdom of Great Britain",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-g04",
+    "chapter": "what-is-uk",
+    "topic": "Crown Dependencies",
+    "style": "single",
+    "question": "Which UK government department manages the UK's constitutional relationship with the Crown Dependencies?",
+    "options": [
+      "Ministry of Justice",
+      "Ministry of Defence",
+      "Foreign, Commonwealth and Development Office",
+      "Home Office"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The Ministry of Justice looks after the link between the UK and Jersey, Guernsey and the Isle of Man, and its Secretary of State is the minister for their affairs.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
+        "title": "Crown Dependencies: Jersey, Guernsey and the Isle of Man - GOV.UK",
+        "quote": "The Ministry of Justice manages the UK’s constitutional relationship with the Crown Dependencies.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "title": "Crown Dependencies | The Royal Family",
+        "quote": "The Secretary of State for Justice and Lord Chancellor is the United Kingdom Government Minister who has responsibility for the Isle of Man",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
+        "quote": "The Ministry of Justice manages the UK’s constitutional relationship with the Crown Dependencies.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-g05",
+    "chapter": "what-is-uk",
+    "topic": "Union Flag",
+    "style": "truefalse",
+    "question": "True or False: The present design of the Union Flag dates from 1801.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The first Union Flag came in 1606, but the version we know today was created in 1801 when Ireland's cross was added.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "title": "Union Flag flying guidance for UK government buildings - GOV.UK",
+        "quote": "the present Union Flag dates from 1801",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/union-jack",
+        "title": "Union Jack | The Royal Family",
+        "quote": "Scotland on 1 January 1801, to create the Union Flag that has been flown ever since.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/union-jack",
+        "quote": "When the present design was made official in 1801",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-g06",
+    "chapter": "what-is-uk",
+    "topic": "Union of the Crowns",
+    "style": "truefalse",
+    "question": "True or False: The Union of the Crowns, which brought Scotland and England under one monarch, took place in 1707.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The crowns were united in 1603. The year 1707 is when the two kingdoms merged under the Acts of Union.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.historicenvironment.scot/visit-a-place/places/stirling-castle/history/",
+        "title": "History and stories | Stirling Castle | Historic Scotland",
+        "quote": "Until the Union of the Crowns in 1603, almost every Scottish monarch had either lived in the castle",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/james-i-and-anne-of-denmark",
+        "title": "James I and Anne of Denmark | Westminster Abbey",
+        "quote": "took place on 25th July 1603, uniting the two kingdoms of Scotland and England",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/union-jack",
+        "quote": "James I who originated the first union in 1603",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-g08",
+    "chapter": "what-is-uk",
+    "topic": "Crown Dependencies",
+    "style": "multi2",
+    "question": "Which TWO of these islands belong to the Bailiwick of Guernsey?",
+    "options": [
+      "Isle of Man",
+      "Jersey",
+      "Sark",
+      "Alderney"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "The Bailiwick of Guernsey covers Guernsey, Alderney and Sark (and Herm). Jersey is its own Bailiwick, and the Isle of Man is a separate Crown Dependency.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
+        "title": "Crown Dependencies: Jersey, Guernsey and the Isle of Man - GOV.UK",
+        "quote": "the Bailiwick of Guernsey (which includes the jurisdictions of Guernsey, Alderney and Sark)",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "title": "Crown Dependencies | The Royal Family",
+        "quote": "The Bailiwick of Guernsey is comprised of the Islands of Guernsey, Alderney, Sark, and Herm.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "quote": "The Bailiwick of Guernsey is comprised of the Islands of Guernsey, Alderney, Sark, and Herm.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "uk-g10",
+    "chapter": "what-is-uk",
+    "topic": "Union Flag",
+    "style": "single",
+    "question": "Which UK government department issues the guidance on days when the Union Flag must be flown on government buildings?",
+    "options": [
+      "Ministry of Defence",
+      "Department for Culture, Media and Sport",
+      "Home Office",
+      "Cabinet Office"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The Department for Culture, Media and Sport decides how the Union Flag is flown on public buildings and publishes the list of designated days.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/union-jack",
+        "title": "Union Jack | The Royal Family",
+        "quote": "The flying of the Union Flag on public buildings is decided by the Department for Culture, Media and Sport",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "title": "Union Flag flying guidance for UK government buildings - GOV.UK",
+        "quote": "DCMS may issue ad-hoc guidance encouraging UK government buildings to fly such flags throughout the year",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/union-jack",
+        "quote": "decided by the Department for Culture, Media and Sport",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-g01",
+    "chapter": "values",
+    "topic": "community life",
+    "style": "truefalse",
+    "question": "True or False: Magistrates in England and Wales are unpaid volunteers who hear cases in their local community.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Magistrates give their time without a salary, which is a good example of people taking part in community life.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/become-magistrate",
+        "title": "Become a magistrate: What magistrates do - GOV.UK",
+        "quote": "Magistrates are volunteers who hear cases in courts in their community.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/judicial-roles/magistrates/",
+        "title": "Magistrates - Courts and Tribunals Judiciary",
+        "quote": "The role is unpaid and many magistrates are employed alongside their role.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/magistrates/",
+        "quote": "The role is unpaid and many magistrates are employed alongside their role.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-g02",
+    "chapter": "values",
+    "topic": "fair trial",
+    "style": "single",
+    "question": "How many magistrates usually hear a case together in a magistrates' court?",
+    "options": [
+      "12",
+      "6",
+      "1",
+      "3"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Cases are normally heard by a panel of three magistrates, rather than a single person or a jury.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/become-magistrate",
+        "title": "Become a magistrate: What magistrates do - GOV.UK",
+        "quote": "Each case is usually heard by 3 magistrates, including a magistrate who is trained to act as a chairperson.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/the-justice-system/jurisdictions/criminal-jurisdiction/",
+        "title": "Criminal - Courts and Tribunals Judiciary",
+        "quote": "either by a panel of three Magistrates or by a District Judge",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/about-the-judiciary/the-justice-system/jurisdictions/criminal-jurisdiction/",
+        "quote": "by a panel of three Magistrates or by a District Judge",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-g07",
+    "chapter": "values",
+    "topic": "rule of law",
+    "style": "multi2",
+    "question": "Which TWO of these crimes must a magistrates' court pass on to the Crown Court?",
+    "options": [
+      "Murder",
+      "Minor criminal damage",
+      "Robbery",
+      "Most motoring offences"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Murder and robbery are among the most serious crimes and go to the Crown Court. Motoring offences and minor criminal damage are normally dealt with by magistrates.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/become-magistrate",
+        "title": "Become a magistrate: What magistrates do - GOV.UK",
+        "quote": "Magistrates pass the most serious crimes (for example murder, rape and robbery) to the Crown Court.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/magistrates-courts/magistrates-court/",
+        "title": "About magistrates' courts - Courts and Tribunals Judiciary",
+        "quote": "Indictable-only offences, such as murder, manslaughter, rape and robbery. These must be heard at a Crown Court.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/magistrates-courts/magistrates-court/",
+        "quote": "Indictable-only offences, such as murder, manslaughter, rape and robbery. These must be heard at a Crown Court.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-g08",
+    "chapter": "values",
+    "topic": "rule of law",
+    "style": "multi2",
+    "question": "Which TWO of these are punishments that magistrates can give?",
+    "options": [
+      "A 10-year prison sentence for one crime",
+      "A life sentence",
+      "A fine",
+      "Unpaid work in the community"
+    ],
+    "correct": [
+      2,
+      3
+    ],
+    "explanation": "Magistrates can fine people or order community work. Their prison powers are limited to 12 months for one crime, so longer sentences go to the Crown Court.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/courts",
+        "title": "Criminal courts: Magistrates' courts - GOV.UK",
+        "quote": "Courts can also give a combination of punishments - for example a fine and unpaid work in the community.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/the-justice-system/jurisdictions/criminal-jurisdiction/",
+        "title": "Criminal - Courts and Tribunals Judiciary",
+        "quote": "a judge or magistrate can order a community punishment, or impose a fine",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/about-the-judiciary/who-are-the-judiciary/magistrates/",
+        "quote": "they can impose fines, community penalties (including unpaid work or addiction rehabilitation)",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-g11",
+    "chapter": "values",
+    "topic": "democracy",
+    "style": "truefalse",
+    "question": "True or False: In the UK's constitutional monarchy, the Sovereign makes and passes laws without needing Parliament.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The power to make and pass laws lies with an elected Parliament, not the Sovereign.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/the-role-of-the-monarchy",
+        "title": "The role of the Monarchy | The Royal Family",
+        "quote": "the ability to make and pass legislation resides with an elected Parliament",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.gov.uk/government/how-government-works",
+        "title": "How government works - GOV.UK",
+        "quote": "debate issues and pass new laws",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/the-role-of-the-monarchy",
+        "quote": "the ability to make and pass legislation resides with an elected Parliament",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-g12",
+    "chapter": "values",
+    "topic": "tolerance of faiths",
+    "style": "single",
+    "question": "Over how many days does the Diwali celebration typically extend?",
+    "options": [
+      "5",
+      "1",
+      "3",
+      "10"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Diwali is a five-day festival, with its main night falling in the middle of the celebrations.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/news/messages-for-diwali-2014",
+        "title": "Messages for Diwali 2014 - GOV.UK",
+        "quote": "Preparations and rituals for Diwali typically extended over a 5 day period",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://blog.sciencemuseum.org.uk/happy-diwali/",
+        "title": "Happy Diwali - Science Museum Blog",
+        "quote": "culmination of a five day celebration",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://blog.sciencemuseum.org.uk/happy-diwali/",
+        "quote": "a culmination of a five day celebration",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "val-g15",
+    "chapter": "values",
+    "topic": "fair trial",
+    "style": "single",
+    "question": "What is a judge responsible for during a Crown Court trial?",
+    "options": [
+      "Making sure the trial is conducted fairly",
+      "Presenting the prosecution's evidence",
+      "Collecting evidence from witnesses before the trial",
+      "Deciding the verdict alone"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The judge oversees the trial and makes sure everyone can present their case fairly. The jury decides the verdict.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/guidance/hmcts-whos-who-crown-court",
+        "title": "HMCTS who's who: Crown Court - GOV.UK",
+        "quote": "The judge oversees the trial and makes sure everyone involved is given the opportunity to present their case fairly.",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/crown-court/",
+        "title": "Crown Court - Courts and Tribunals Judiciary",
+        "quote": "The judge is responsible for ensuring that the trial is conducted fairly",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/about-the-judiciary/the-justice-system/jurisdictions/criminal-jurisdiction/",
+        "quote": "the judge is responsible for ensuring the trial is conducted fairly",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-h01",
+    "chapter": "history",
+    "topic": "Norman Conquest",
+    "style": "single",
+    "question": "In which year did William, Duke of Normandy, win the Battle of Hastings?",
+    "options": [
+      "1215",
+      "1066",
+      "1016",
+      "1415"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "William of Normandy defeated King Harold's army at Hastings in 1066, which began Norman rule of England.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/normans",
+        "title": "The Normans | The Royal Family",
+        "quote": "the Battle of Hastings in 1066",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.english-heritage.org.uk/visit/places/1066-battle-of-hastings-abbey-and-battlefield/history-and-stories/history/significance/",
+        "title": "Significance of Battle Abbey and battlefield | English Heritage",
+        "quote": "1066 is the date of the last successful invasion of England, the year in which William, Duke of Normandy, defeated England’s Saxon army",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/normans",
+        "quote": "the Battle of Hastings in 1066",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-h02",
+    "chapter": "history",
+    "topic": "Tudors",
+    "style": "single",
+    "question": "Which Spanish king launched the Armada against England in the reign of Elizabeth I?",
+    "options": [
+      "Charles V",
+      "Philip II",
+      "Ferdinand II",
+      "Philip IV"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Philip II of Spain sent the great fleet known as the Armada to overthrow Elizabeth I and restore Catholicism.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/elizabeth_i_queen.shtml",
+        "title": "BBC History - Elizabeth I",
+        "quote": "Philip II of Spain launched a great fleet of ships, known as the Spanish Armada",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "title": "Elizabeth I (r.1558-1603) | The Royal Family",
+        "quote": "The Spanish Armada was intended to overthrow the Queen and re-establish Roman Catholicism by conquest, as Philip II believed he",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "quote": "The Spanish Armada was intended to overthrow the Queen and re-establish Roman Catholicism by conquest, as Philip II believed",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-h03",
+    "chapter": "history",
+    "topic": "Union of the Crowns",
+    "style": "single",
+    "question": "Who became king of England after Elizabeth I died in 1603?",
+    "options": [
+      "Charles I",
+      "James VI of Scotland",
+      "William of Orange",
+      "Edward VI"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Elizabeth I died in 1603 and the Scottish king James VI took the English throne as James I, joining the two crowns.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/elizabeth_i_queen.shtml",
+        "title": "BBC History - Elizabeth I",
+        "quote": "was succeeded by the Protestant James VI of Scotland",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/charles-i",
+        "title": "Charles I (r. 1625-1649) | The Royal Family",
+        "quote": "James VI of Scotland (from 1603 also James I of England)",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/elizabeth-i",
+        "quote": "James VI of Scotland was Elizabeth's successor and became James I of England.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-h06",
+    "chapter": "history",
+    "topic": "Abolition of the slave trade",
+    "style": "single",
+    "question": "In which year was the British transatlantic slave trade abolished?",
+    "options": [
+      "1833",
+      "1807",
+      "1914",
+      "1688"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The trade in enslaved people was abolished in 1807. Those already enslaved were not freed until later, in the 1830s.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/wilberforce_william.shtml",
+        "title": "BBC - History - William Wilberforce",
+        "quote": "In 1807, the slave trade was finally abolished",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/maritime-history/greenwich-walking-tours-enslavement-abolition",
+        "title": "Greenwich Walking Tours | History of slave trade and abolition | Royal Museums Greenwich",
+        "quote": "the abolition of the British transatlantic slave trade in 1807",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/wilberforce_william.shtml",
+        "quote": "In 1807, the slave trade was finally abolished",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-h08",
+    "chapter": "history",
+    "topic": "Glorious Revolution",
+    "style": "single",
+    "question": "In 1688, William of Orange accepted an invitation to come to England and replace which king?",
+    "options": [
+      "Charles I",
+      "George I",
+      "James II",
+      "Charles II"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Protestant leaders feared the Catholic James II, so they invited his son-in-law William of Orange to take the throne in 1688.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/william-ii-and-iii-r-1689-1702-and-mary-ii-r1689-1694",
+        "title": "William II and III (r. 1689-1702) and Mary II (r.1689-1694) | The Royal Family",
+        "quote": "he was prepared to accept the British invitation to displace his father-in-law in 1688",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/mary-ii",
+        "title": "Mary II | Westminster Abbey",
+        "quote": "the English authorities called on William to come to England to safeguard the Protestant succession",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/william-iii",
+        "quote": "in 1688 they called on William to come to England and march against James",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-h11",
+    "chapter": "history",
+    "topic": "Mary I",
+    "style": "single",
+    "question": "Which Tudor queen restored the Pope's authority in England and persecuted Protestants?",
+    "options": [
+      "Queen Anne",
+      "Elizabeth I",
+      "Queen Victoria",
+      "Mary I"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Mary I brought back papal supremacy and Roman Catholic bishops, and hundreds of Protestants were persecuted in her reign.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/mary-i",
+        "title": "Mary I (r.1553-1558) | The Royal Family",
+        "quote": "Mary restored papal supremacy in England",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/mary-i",
+        "title": "Mary I | Westminster Abbey",
+        "quote": "Her reign saw the persecution of hundreds of Protestants",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/mary-i",
+        "quote": "Mary restored papal supremacy in England",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-h12",
+    "chapter": "history",
+    "topic": "Alfred the Great",
+    "style": "single",
+    "question": "Which Anglo-Saxon king defeated the Danes at the Battle of Edington in 878?",
+    "options": [
+      "Canute",
+      "Alfred the Great",
+      "William I",
+      "Harold II"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Alfred the Great beat the Danish army at Edington in 878, which led to peace and the baptism of the Danish king Guthrum.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/alfred_the_great.shtml",
+        "title": "BBC - History - Alfred the Great",
+        "quote": "In 878 AD, he again defeated the Danes in the Battle of Edington",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/alfred-great-r-871-899",
+        "title": "Alfred 'The Great' (r. 871-899) | The Royal Family",
+        "quote": "In May 878, Alfred's army defeated the Danes at the battle of Edington.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/alfred-great-r-871-899",
+        "quote": "In May 878, Alfred's army defeated the Danes at the battle of Edington.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-h14",
+    "chapter": "history",
+    "topic": "Edward VIII",
+    "style": "single",
+    "question": "In which year did King Edward VIII abdicate?",
+    "options": [
+      "1910",
+      "1901",
+      "1952",
+      "1936"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Edward VIII gave up the throne in December 1936 so that he could marry Wallis Simpson, who was twice divorced.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/edward-viii",
+        "title": "Edward VIII (Jan-Dec 1936) | The Royal Family",
+        "quote": "On 10 December 1936, Edward VIII executed an Instrument of Abdication",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-viii",
+        "title": "Edward VIII | Westminster Abbey",
+        "quote": "he abdicated the throne on 10th December 1936",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/edward-viii",
+        "quote": "On 10 December 1936, Edward VIII executed an Instrument of Abdication",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-h15",
+    "chapter": "history",
+    "topic": "Queen Victoria",
+    "style": "single",
+    "question": "Which British monarch was proclaimed Empress of India in 1877?",
+    "options": [
+      "Queen Anne",
+      "Elizabeth I",
+      "Queen Victoria",
+      "Mary II"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Victoria became Empress of India in 1877, after the government of India passed from the East India Company to the Crown.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/queen-victoria",
+        "title": "Queen Victoria | Westminster Abbey",
+        "quote": "she was proclaimed Empress of India in 1877",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.royal.uk/queen-victoria",
+        "title": "Victoria (r. 1837-1901) | The Royal Family",
+        "quote": "in 1877 Victoria became Empress of India under the Royal Titles Act",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/queen-victoria",
+        "quote": "in 1877 Victoria became Empress of India under the Royal Titles Act",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-h17",
+    "chapter": "history",
+    "topic": "Samuel Pepys",
+    "style": "truefalse",
+    "question": "Samuel Pepys wrote about the Great Fire of London in his diary.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "True. Pepys's diary gives a famous eyewitness account of the fire of 1666 as well as the plague of 1665.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/pepys_samuel.shtml",
+        "title": "BBC - History - Samuel Pepys",
+        "quote": "detailed observations of events in 17th century England - such as the plague of 1665, the Great Fire of London",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.rmg.co.uk/stories/royal-history/curatorial/londons-burning-samuel-pepys-great-fire-london",
+        "title": "‘London’s Burning’: Samuel Pepys and the Great Fire of London | Royal Museums Greenwich",
+        "quote": "Samuel Pepys’s description of those four days and nights when the fire raged across the city is unmatched.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/pepys_samuel.shtml",
+        "quote": "the plague of 1665, the Great Fire of London and Charles II's coronation",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-h19",
+    "chapter": "history",
+    "topic": "Charles I",
+    "style": "truefalse",
+    "question": "King Charles II was executed in 1649.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "False. It was his father, Charles I, who was executed in 1649. Charles II later returned as king in 1660.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/charles-ii",
+        "title": "Charles II (r. 1660-1685) | The Royal Family",
+        "quote": "The Scots were horrified when Charles I was executed in 1649",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/charles-ii",
+        "title": "Charles II | Westminster Abbey",
+        "quote": "He escaped to the continent before his father was beheaded on 30th January 1649.",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/charles-ii",
+        "quote": "before his father was beheaded on 30th January 1649",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-h20",
+    "chapter": "history",
+    "topic": "William Wallace",
+    "style": "truefalse",
+    "question": "Robert the Bruce led the Scots to victory over the English at the Battle of Stirling Bridge in 1297.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "False. William Wallace won at Stirling Bridge in 1297. Robert the Bruce's famous win over the English was at Bannockburn in 1314.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/wallace_william.shtml",
+        "title": "BBC - History - William Wallace",
+        "quote": "Wallace led the Scottish rebellion against Edward I and inflicted a famous defeat on the English army at Stirling Bridge",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.historicenvironment.scot/visit-a-place/places/stirling-castle/history/",
+        "title": "History and stories | Stirling Castle | Historic Scotland",
+        "quote": "Wallace’s great victory over English forces at Stirling Bridge (1297)",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.bbc.co.uk/history/historic_figures/wallace_william.shtml",
+        "quote": "In September 1297, Wallace defeated a much larger English force at the Battle of Stirling Bridge.",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-h22",
+    "chapter": "history",
+    "topic": "Henry VIII",
+    "style": "multi2",
+    "question": "Which TWO of these are linked to the reign of Henry VIII?",
+    "options": [
+      "The Act of Supremacy of 1534",
+      "The defeat of the Spanish Armada",
+      "The title Defender of the Faith",
+      "The signing of Magna Carta"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "The 1534 Act of Supremacy made Henry head of the Church of England, and the Pope gave him the title Defender of the Faith. The Armada came under Elizabeth I.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/henry-viii",
+        "title": "Henry VIII (r.1509-1547) | The Royal Family",
+        "quote": "an Act of Supremacy (1534) which recognised that the king was 'the only supreme head of the Church of England called Anglicana Ecclesia'",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/henry-viii",
+        "title": "Henry VIII | Westminster Abbey",
+        "quote": "gained him the new title Fidei Defensor (Defender of the Faith)",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/henry-viii",
+        "quote": "an Act of Supremacy (1534) which recognised that the king was 'the only supreme head of the Church of England",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-h23",
+    "chapter": "history",
+    "topic": "Isaac Newton",
+    "style": "multi2",
+    "question": "Which TWO are linked to Isaac Newton?",
+    "options": [
+      "The theory of evolution by natural selection",
+      "His book the Principia",
+      "A reflecting telescope that used mirrors",
+      "The discovery of penicillin"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Newton wrote the Principia and invented the reflecting telescope. Penicillin was discovered by Fleming and evolution was Darwin's theory.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/sir-isaac-newton",
+        "title": "Sir Isaac Newton | Westminster Abbey",
+        "quote": "the invention of the reflecting telescope (1668), and his revelation in his Principia of the mathematical ordering of the universe",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.bbc.co.uk/history/historic_figures/newton_isaac.shtml",
+        "title": "Timeline of the life of Isaac Newton - BBC Teach",
+        "quote": "By using mirrors instead of lenses, Newton was able to create a more powerful instrument",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/sir-isaac-newton",
+        "quote": "the invention of the reflecting telescope (1668), and his revelation in his Principia",
+        "accessed": "2026-12-03"
+      }
+    }
+  },
+  {
+    "id": "hist-h24",
+    "chapter": "history",
+    "topic": "1066",
+    "style": "multi2",
+    "question": "Which TWO events took place in England in 1066?",
+    "options": [
+      "William of Normandy landed at Pevensey",
+      "The Spanish Armada was defeated",
+      "William was crowned in Westminster Abbey",
+      "The Great Fire of London"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "William landed at Pevensey in September 1066 and was crowned in Westminster Abbey on Christmas Day. The Armada and the Great Fire came centuries later.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/william-the-conqueror",
+        "title": "William I 'The Conqueror' (r. 1066-1087) | The Royal Family",
+        "quote": "On 28 September 1066, with a favourable wind, William landed unopposed at Pevensey",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/william-i-the-conqueror",
+        "title": "William I (the Conqueror) | Westminster Abbey",
+        "quote": "was crowned in Westminster Abbey on Christmas Day 1066",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/william-the-conqueror",
+        "quote": "William was crowned on Christmas Day 1066 in Westminster Abbey.",
+        "accessed": "2026-12-03"
+      }
+    }
   }
 ]
