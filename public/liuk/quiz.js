@@ -127,7 +127,7 @@
     st.elapsed += st.savedAt && !st.paused ? Math.max(0, (Date.now() - st.savedAt) / 1000) : 0;
     const origSave = save;
     const timer = limit ? setInterval(tick, 1000) : null;
-    window.addEventListener('beforeunload', () => { st.savedAt = Date.now(); origSave(); });
+    window.addEventListener('beforeunload', () => { if (finished) return; st.savedAt = Date.now(); origSave(); });
     delete st.savedAt;
     render();
     tick();

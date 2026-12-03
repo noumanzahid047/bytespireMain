@@ -4,6 +4,8 @@
   const $ = (id) => document.getElementById(id);
   const KEY = 'bytespire.liuk.free';
   const RESULT = 'bytespire.liuk.free.result';
+  const DONE = 'bytespire.liuk.free.done'; // remembered across visits: this browser has finished the free mock
+  const done = { get() { try { return JSON.parse(localStorage.getItem(DONE) || 'null'); } catch { return null; } }, set(v) { try { localStorage.setItem(DONE, JSON.stringify(v)); } catch {} } };
   const Q = window.LiukQuiz;
   let lastResult = null;
 
@@ -30,6 +32,7 @@
       if (!r.ok) throw new Error(res.error);
       res.timeUp = timeUp;
       try { sessionStorage.setItem(RESULT, JSON.stringify(res)); } catch {}
+      done.set({ right: res.right, total: res.total, at: new Date().toISOString() });
       render(res);
     } catch { $('run').innerHTML = '<p class="err">Sorry, we could not mark your test. Please try again.</p>'; }
   }
@@ -83,10 +86,21 @@
   });
 
   $('start').addEventListener('click', () => { window.bsTrack?.('free_start'); start(); });
-  $('again').addEventListener('click', () => { try { sessionStorage.removeItem(RESULT); } catch {} show('intro'); });
+  // Returning visitors who already finished: lead with the upgrade, keep the retake as a small link.
+  function intro() {
+    const d = done.get();
+    $('taken').hidden = !d; $('start-row').hidden = Boolean(d);
+    if (d) {
+      const when = new Date(d.at).toLocaleDateString('en-GB', { day: 'numeric', month: 'long' });
+      $('taken-p').textContent = `Your score on ${when} was ${d.right}/${d.total}${d.right >= 18 ? ', a pass' : `, ${18 - d.right} short of the pass mark of 18`}.`;
+    }
+    show('intro');
+  }
+  $('retake').addEventListener('click', () => { window.bsTrack?.('free_start', 'retake'); start(); });
+  $('again').addEventListener('click', () => { try { sessionStorage.removeItem(RESULT); } catch {} intro(); });
 
   // Back from a refresh: resume an unfinished test or show the last result.
   let saved = null; try { saved = JSON.parse(sessionStorage.getItem(RESULT) || 'null'); } catch {}
   let inProgress = null; try { inProgress = sessionStorage.getItem(KEY); } catch {}
-  if (inProgress) start(); else if (saved) render(saved);
+  if (inProgress) start(); else if (saved) render(saved); else intro();
 })();

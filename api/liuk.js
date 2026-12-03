@@ -160,6 +160,8 @@ const ACTIONS = {
 
   // Cookieless funnel counting: page, coarse source and time only.
   async 'POST event'(req) {
+    // Only the live site counts; local and preview traffic would pollute the shared database.
+    if (process.env.VERCEL_ENV !== 'production' && process.env.TRACK_EVENTS !== '1') return new Response(null, { status: 204 });
     let body = {};
     try { body = await readJson(req, 2000); } catch {}
     const name = String(body.name || '');

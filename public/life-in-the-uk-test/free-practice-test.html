@@ -42,7 +42,15 @@
       <li>No account needed. We don't save your answers.</li>
     </ul>
     <p class="note-line">Questions are written by Bytespire and checked against official public sources. Spot a mistake? Report it and we'll fix it.</p>
-    <div class="btns"><button type="button" class="btn pri" id="start">Start the free mock test</button></div>
+    <div class="card y" id="taken" hidden>
+      <h2 style="margin-top:0;font-size:22px">You have already taken the free mock</h2>
+      <p id="taken-p"></p>
+      <p>The free mock always has the same 24 questions. For new questions, explanations for every answer and topic practice, get full access.</p>
+      <div class="btns"><button type="button" class="btn pri" data-liuk-buy data-plan="solo">Full access – £6.99</button><button type="button" class="btn" data-liuk-buy data-plan="duo">For 2 people – £9.99</button></div>
+      <p class="err buy-err" role="alert"></p>
+      <p class="small"><button type="button" class="linkbtn" id="retake">Retake the same 24 questions</button> · <a href="/life-in-the-uk-test#guides">Try a free chapter quiz instead</a></p>
+    </div>
+    <div class="btns" id="start-row"><button type="button" class="btn pri" id="start">Start the free mock test</button></div>
     <p class="err" id="start-err" role="alert"></p>
     <p class="small muted">Updated 3 December 2026. Bytespire is an independent practice resource, not affiliated with or endorsed by the Home Office or the UK Government.</p>
   </section>
@@ -78,7 +86,7 @@
       <div class="row"><button type="button" class="btn" id="share">Share</button><button type="button" class="btn" id="copy">Copy link</button></div>
       <p class="small muted" id="share-msg" role="status"></p>
     </div>
-    <p><button type="button" class="btn" id="again">Take the free mock again</button></p>
+    <p><button type="button" class="btn" id="again">Back to the free mock page</button></p>
   </section>
 </div></main>
 
