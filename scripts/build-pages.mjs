@@ -9,6 +9,7 @@ import { LIUK_PLANS } from '../lib/liuk.js';
 import { TOPICS, topicSamples } from './liuk-topics.mjs';
 import { ENGLISH_PAGES, ENGLISH_HUB_PAGE, ENGLISH_HUB } from './liuk-english.mjs';
 import { isLiukPath, liukify, bytespirify, publicUrl, LIUK, LIUK_NAME } from './liuk-domain.mjs';
+import { themeify } from './theme-head.mjs';
 
 const SITE = 'https://bytespire.store';
 const UPDATED = '2026-12-03';
@@ -614,7 +615,7 @@ const out = [
 ];
 for (const [file, html] of out) {
   mkdirSync(dirname(join(pub, file)), { recursive: true });
-  writeFileSync(join(pub, file), file.startsWith('life-in-the-uk-test') ? liukify(html) : bytespirify(html));
+  writeFileSync(join(pub, file), themeify(file.startsWith('life-in-the-uk-test') ? liukify(html) : bytespirify(html)));
 }
 
 // sitemap.xml and llms.txt: every public, indexable page.

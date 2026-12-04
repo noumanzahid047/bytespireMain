@@ -5,7 +5,7 @@ PICTURE: a sample report card (score ring, percentile bar, three findings) as th
 COLOUR and TYPE: white ground, ink #101418, one warm-yellow slab #ffd84a behind the key figure, slate support; Manrope throughout.
 LAYOUT: hero report card with plain offer beside it; product rows with prices; how it works; promise band; legal footer.
 */
-:root{color-scheme:light dark;
+:root{color-scheme:light;
 --bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--soft:light-dark(#f3f5f7,#181e24);
 --line:light-dark(#dfe3e8,#2a323b);--slate:light-dark(#4a5562,#a9b3be);--y:#ffd84a;--yink:#101418}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -28,6 +28,9 @@ p{margin:0 0 1em;max-width:68ch}
 /* header */
 header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:12px max(5vw,16px)}
+header.top nav{margin-left:auto}
+.theme-btn{order:2;display:inline-grid;place-items:center;width:38px;height:38px;padding:0;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);cursor:pointer}.theme-btn:hover{background:var(--soft)}.theme-btn:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+@media(min-width:641px){header.top .wrap{flex-wrap:nowrap}.theme-btn,header.top .brand{flex-shrink:0}header.top nav{justify-content:flex-end}}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none}
 .brand svg{width:28px;height:28px}
 nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px}
@@ -38,6 +41,7 @@ nav a:hover{text-decoration:underline}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
 .hero .lead{font-size:18px;color:var(--slate)}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{justify-content:center;text-align:center;line-height:1.3}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
 .btn.pri{background:var(--ink);color:var(--bg)}
 .ticks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:8px;font-size:15px}
@@ -108,9 +112,11 @@ footer .legal{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);
 .status.live{background:var(--y);color:var(--yink);border-color:var(--y)}
 /* phones: one-line scrolling nav, header not pinned, example tag above the card content */
 @media(max-width:640px){
+  .btns .btn{flex:1 1 100%}
   header.top{position:static}
   header.top .wrap{padding:10px 16px;gap:2px}
-  header.top nav{flex-wrap:nowrap;overflow-x:auto;width:100%;gap:18px;font-size:14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .theme-btn{order:1;margin-left:auto;width:36px;height:36px}
+  header.top nav{order:2;margin-left:0;flex-wrap:nowrap;overflow-x:auto;width:100%;gap:18px;font-size:14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
   header.top nav::-webkit-scrollbar{display:none}
-  header.top nav a{white-space:nowrap;padding:8px 0}
+  header.top nav a{white-space:nowrap;padding:8px 0;flex-shrink:0}
 }
