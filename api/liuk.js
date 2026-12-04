@@ -376,11 +376,15 @@ const ACTIONS = {
     if (buf.length < 2000) return json({ error: 'We could not hear a recording. Please try again.' }, 400);
     const used = (await speakingOf(a.customer.id, a.ent.created_at)).length;
     if (used >= LIUK_PLANS.english.speaking) return json({ error: 'You have used all your speaking feedback attempts.', code: 'limit' }, 403);
-    const transcript = await transcribe(buf, type);
-    let feedback;
-    try { feedback = await speakingFeedback(task, transcript); } catch (e) {
+    // If speech-to-text or the AI service fails (outage, used-up allowance), no attempt is used.
+    let transcript, feedback;
+    try {
+      transcript = await transcribe(buf, type);
+      feedback = await speakingFeedback(task, transcript);
+    } catch (e) {
       if (e instanceof SpeechError) return json({ error: e.message }, 422);
-      throw e;
+      console.error('english-speak failed:', e.message);
+      return json({ error: 'Speaking feedback is busy right now. Please try again later. This attempt has not been used.', code: 'busy' }, 503);
     }
     const [row] = await db('english_speaking_attempts', {
       method: 'POST', headers: { prefer: 'return=representation' },
