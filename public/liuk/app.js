@@ -8,6 +8,7 @@
 
   function fail(e) {
     if (e.code === 'signin') { location.replace('/liuk/login'); return; }
+    if (e.code === 'noaccess' && !fail.tried) { fail.tried = true; S.api('english-me').then(() => location.replace('/liuk/english')).catch(() => fail(e)); return; }
     $('loading').hidden = true;
     $('fatal').hidden = false;
     $('fatal').innerHTML = e.code === 'noaccess'
@@ -23,6 +24,7 @@
 
   async function dashboard() {
     const me = await S.api('me');
+    if (me.english && !$('eng-card')) $('who').insertAdjacentHTML('afterend', '<p id="eng-card" class="card small"><strong>English speaking and listening practice:</strong> <a href="/liuk/english">open your English pack</a></p>');
     const until = new Date(me.expiresAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
     $('who').textContent = `Signed in as ${me.email}. Access until ${until}.`;
     $('s-ready').textContent = me.readiness === null ? '–' : `${me.readiness}%`;

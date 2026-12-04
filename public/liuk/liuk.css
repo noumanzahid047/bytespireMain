@@ -129,3 +129,12 @@ main p a:not(.btn),main li a:not(.btn),main td a{color:var(--a)}
 .lq-dots button[aria-current=step]{border-color:var(--a)}
 input[type=radio],input[type=checkbox]{accent-color:var(--a)}
 .field input[type=email]:focus,.btn:focus-visible,select.btn:focus-visible{outline-color:var(--a)}
+/* English pack */
+.sp-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin:14px 0}
+.sp-task{display:flex;flex-direction:column;gap:4px;text-align:left;font:inherit;color:inherit;background:var(--bg,transparent);cursor:pointer}
+.sp-task:hover{border-color:var(--a)}
+.sp-rec{margin:16px 0}.sp-time{font-variant-numeric:tabular-nums;font-weight:700}
+.sp-fb h3{margin:18px 0 6px;font-size:17px}
+ul.plain{list-style:none;padding:0}
+.tbl{overflow-x:auto}.tbl table{border-collapse:collapse;width:100%;font-size:15px}.tbl th,.tbl td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+.lt-wrap{margin:10px 0}.lt-wrap>summary{cursor:pointer;font-weight:700;padding:10px 0}

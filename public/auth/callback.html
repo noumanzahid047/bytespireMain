@@ -26,7 +26,8 @@
 <script>
 (() => {
   const s = window.LiukSession.fromHash(location.hash);
-  const next = new URLSearchParams(location.search).get('next') === '/admin' ? '/admin' : '/liuk/app';
+  const want = new URLSearchParams(location.search).get('next');
+  const next = ['/admin', '/liuk/english'].includes(want) ? want : '/liuk/app';
   history.replaceState(null, '', location.pathname); // keep tokens out of history
   if (s && !s.error) { location.replace(next); return; }
   document.getElementById('msg').textContent = 'That sign-in link has expired or was already used';

@@ -588,8 +588,12 @@ const listeningPage = () => {
 ${free.filter((t) => t.level === 'B1').map(listeningTask).join('\n')}
 <h2>B2 practice</h2>
 ${free.filter((t) => t.level === 'B2').map(listeningTask).join('\n')}
-<div class="card"><h2>More listening tasks coming soon</h2>
-<p>${more.length} more B1 and B2 tasks, including ${more.slice(0, 3).map((t) => esc(t.title.toLowerCase())).join(', ')} and more, are coming with our English speaking practice. See the <a href="${ENGLISH_HUB}">guide to the English test for ILR and citizenship</a> meanwhile.</p></div>
+<div class="card" id="buy"><h2>Get the English speaking and listening pack</h2>
+<p>All 12 listening tasks (${more.length} more, including ${more.slice(0, 3).map((t) => esc(t.title.toLowerCase())).join(', ')}), plus 12 B1 and B2 speaking tasks with AI feedback on your grammar, vocabulary and how well you answered. Record your answer and get corrections and useful phrases in about 15 seconds.</p>
+<ul class="ticks"><li>40 speaking feedback attempts</li><li>12 months of access</li><li>£5.99 one-off, no subscription</li></ul>
+<div class="btns"><button type="button" class="btn pri" data-liuk-buy data-plan="english">Get the English pack – £5.99</button></div>
+<p class="err buy-err" role="alert"></p>
+<p class="small muted">Feedback is AI-generated from a transcript of your recording, so it does not cover pronunciation. It is practice, not an official test result.</p></div>
 ${liukCard}
 ${englishNext('listening-practice')}`,
   });

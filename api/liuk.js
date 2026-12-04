@@ -7,7 +7,8 @@ import {
   publicQ, answerQ, getQuestion, bankSize,
 } from '../lib/liuk.js';
 import { db, enc, authUser, customerForUser, activeEntitlements, findCustomerByEmail, magicLink } from '../lib/supa.js';
-import { grantAccess, addPartner, accessEntitlement, AccessError } from '../lib/liuk-access.js';
+import { grantAccess, addPartner, accessEntitlement, englishEntitlement, AccessError } from '../lib/liuk-access.js';
+import { LISTENING, SPEAKING, speakingTask, listeningAudio, transcribe, speakingFeedback, SpeechError, MAX_AUDIO_BYTES, AUDIO_TYPES } from '../lib/english.js';
 import { sendAccessLink, sendStudySheet, sendReportNotice, sendResultAndPlan, sendAdminLink, sendFitnessPlan } from '../lib/liuk-email.js';
 import { classifySource, buildStats, isAdmin } from '../lib/liuk-stats.js';
 import { buildStudySheet } from '../lib/liuk-pdf.js';
@@ -36,6 +37,19 @@ async function requireAccess(request) {
 
 /** Mocks taken since the customer's current access began. */
 const mocksUsed = (attempts, since) => attempts.filter((t) => t.mode === 'mock' && t.created_at >= since).length;
+
+/** Signed-in customer with the English pack, or a Response explaining why not. */
+async function requireEnglish(request) {
+  const user = await authUser(request);
+  if (!user) return { error: json({ error: 'Please sign in again.', code: 'signin' }, 401) };
+  const customer = await customerForUser(user);
+  const ents = customer ? await activeEntitlements(customer.id) : [];
+  const ent = englishEntitlement(ents);
+  if (!ent) return { error: json({ error: 'No English practice found for this email.', code: 'noaccess', liuk: Boolean(accessEntitlement(ents)) }, 403) };
+  return { user, customer, ent, ents };
+}
+const speakingOf = (customerId, since) =>
+  db(`english_speaking_attempts?customer_id=eq.${enc(customerId)}&created_at=gte.${enc(since)}&order=created_at.desc&limit=200&select=id,task_id,transcript,feedback,created_at`);
 const noMocksLeft = () => json({ error: 'You have used all your mock tests. Add 10 more from your dashboard.', code: 'nomocks' }, 402);
 const planInfo = ({ id, amount, mocks, seats }) => ({ id, amount, mocks, seats });
 
@@ -93,6 +107,7 @@ const ACTIONS = {
     const origin = originOf(req);
     let returnUrl = `${origin}/liuk/welcome?session_id={CHECKOUT_SESSION_ID}`;
     let cancelUrl = `${origin}/life-in-the-uk-test?cancelled=1`;
+    if (planKey === 'english') cancelUrl = `${origin}/english/listening-practice?cancelled=1`;
     const metadata = { product: plan.id };
     let customerEmail;
     if (plan.topup) {
@@ -130,7 +145,7 @@ const ACTIONS = {
       if (topup) return json({ paid: true, topup: true });
       let link = null;
       if (session.metadata?.instant !== '1' && Date.now() / 1000 - session.created < 3600) {
-        link = await magicLink(email, `${origin}/auth/callback`);
+        link = await magicLink(email, `${origin}/auth/callback${session.metadata?.product === LIUK_PLANS.english.id ? '?next=/liuk/english' : ''}`);
         await stripe().checkout.sessions.update(id, { metadata: { ...session.metadata, instant: '1' } });
       }
       return json({ paid: true, email, expiresAt, link });
@@ -150,10 +165,12 @@ const ACTIONS = {
       return json({ ok: true });
     }
     const c = await findCustomerByEmail(clean);
-    const ent = c && accessEntitlement(await activeEntitlements(c.id));
-    if (ent) {
-      const link = await magicLink(clean, `${originOf(req)}/auth/callback`);
-      await sendAccessLink({ to: clean, link, expiresAt: ent.expires_at, purchase: false });
+    const ents = c ? await activeEntitlements(c.id) : [];
+    const ent = accessEntitlement(ents), eng = englishEntitlement(ents);
+    if (ent || eng) {
+      // English-only customers land in the English app; everyone else in the Life in the UK app.
+      const link = await magicLink(clean, `${originOf(req)}/auth/callback${ent ? '' : '?next=/liuk/english'}`);
+      await sendAccessLink({ to: clean, link, expiresAt: (ent || eng).expires_at, purchase: ent ? false : 'english' });
     }
     return json({ ok: true });
   },
@@ -254,7 +271,7 @@ const ACTIONS = {
     }
     return json({
       email: a.customer.email, expiresAt: a.ent.expires_at, bankSize: bankSize(), mistakesCount: mistakes.length, seenCount: seenInMocks.length,
-      mocksAllowed: a.mocksAllowed, mocksUsed: mocksUsed(attempts, a.since), topup: planInfo(LIUK_PLANS.mocks10), partner, ...rest,
+      mocksAllowed: a.mocksAllowed, mocksUsed: mocksUsed(attempts, a.since), topup: planInfo(LIUK_PLANS.mocks10), partner, english: Boolean(englishEntitlement(a.ents)), ...rest,
     });
   },
 
@@ -325,6 +342,51 @@ const ACTIONS = {
     });
     await sendStudySheet({ to: a.customer.email, pdf, weakNames: p.weak.map((c) => CHAPTERS[c]) });
     return json({ ok: true, email: a.customer.email });
+  },
+
+  // ---------- English pack (buyers) ----------
+  async 'GET english-me'(req) {
+    const a = await requireEnglish(req); if (a.error) return a.error;
+    const attempts = await speakingOf(a.customer.id, a.ent.created_at);
+    return json({
+      email: a.customer.email, expiresAt: a.ent.expires_at, liuk: Boolean(accessEntitlement(a.ents)),
+      speakingAllowed: LIUK_PLANS.english.speaking, speakingUsed: attempts.length,
+      listening: LISTENING.map(({ id, level, free, title, situation, speakers, lines, questions }) => ({ id, level, free, title, situation, multi: Object.keys(speakers).length > 1, lines, questions })),
+      speaking: SPEAKING, attempts: attempts.slice(0, 30),
+    });
+  },
+
+  async 'GET english-audio'(req, url) {
+    const a = await requireEnglish(req); if (a.error) return a.error;
+    const buf = await listeningAudio(url.searchParams.get('id') || '');
+    if (!buf) return json({ error: 'Not found' }, 404);
+    return new Response(buf, { headers: { 'content-type': 'audio/mpeg', 'cache-control': 'private, max-age=3600' } });
+  },
+
+  // Body: the recorded answer (raw audio). Query: task=<speaking task id>.
+  async 'POST english-speak'(req, url) {
+    const a = await requireEnglish(req); if (a.error) return a.error;
+    const task = speakingTask(url.searchParams.get('task') || '');
+    if (!task) return json({ error: 'Unknown speaking task.' }, 400);
+    const type = (req.headers.get('content-type') || '').split(';')[0].trim().toLowerCase();
+    if (!AUDIO_TYPES.includes(type)) return json({ error: 'Unsupported recording format. Please try another browser.' }, 415);
+    if (Number(req.headers.get('content-length') || 0) > MAX_AUDIO_BYTES) return json({ error: 'That recording is too long. Please keep it under 3 minutes.' }, 413);
+    const buf = Buffer.from(await req.arrayBuffer());
+    if (buf.length > MAX_AUDIO_BYTES) return json({ error: 'That recording is too long. Please keep it under 3 minutes.' }, 413);
+    if (buf.length < 2000) return json({ error: 'We could not hear a recording. Please try again.' }, 400);
+    const used = (await speakingOf(a.customer.id, a.ent.created_at)).length;
+    if (used >= LIUK_PLANS.english.speaking) return json({ error: 'You have used all your speaking feedback attempts.', code: 'limit' }, 403);
+    const transcript = await transcribe(buf, type);
+    let feedback;
+    try { feedback = await speakingFeedback(task, transcript); } catch (e) {
+      if (e instanceof SpeechError) return json({ error: e.message }, 422);
+      throw e;
+    }
+    const [row] = await db('english_speaking_attempts', {
+      method: 'POST', headers: { prefer: 'return=representation' },
+      body: { customer_id: a.customer.id, task_id: task.id, transcript: transcript.slice(0, 20000), feedback },
+    });
+    return json({ id: row.id, task_id: task.id, transcript, feedback, created_at: row.created_at, speakingUsed: used + 1 });
   },
 };
 

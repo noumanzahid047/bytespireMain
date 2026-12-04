@@ -1,4 +1,4 @@
-// Free listening tasks, run like a test: read the questions, then play the recording up to
+// Listening tasks (free page and buyers' page), run like a test: read the questions, then play the recording up to
 // 2 times with no pausing or seeking, answering while you listen. Only one recording plays
 // on the page at a time. Answers are checked in the browser (these tasks
 // are public), then the transcript is revealed. Without JS the plain audio player remains.
@@ -17,12 +17,17 @@
     audio.removeAttribute('controls'); audio.preload = 'none'; player.hidden = false;
     transcript.hidden = true;
 
-    play.addEventListener('click', () => {
+    play.addEventListener('click', async () => {
       if (playing || plays >= MAX) return;
-      plays++; playing = box; audio.currentTime = 0;
+      plays++; playing = box;
       lockOthers(true); play.disabled = true;
-      play.textContent = 'Playing…'; note.textContent = `Listen ${plays} of ${MAX}. You can answer while you listen.`;
-      audio.play().catch(() => { plays--; done(); note.textContent = 'The recording could not play. Please try again.'; });
+      try {
+        // Buyers' recordings are fetched with their sign-in (the page provides LiukAudio).
+        if (audio.dataset.authSrc && !audio.src) { play.textContent = 'Loading…'; audio.src = await window.LiukAudio(audio.dataset.authSrc); }
+        audio.currentTime = 0;
+        play.textContent = 'Playing…'; note.textContent = `Listen ${plays} of ${MAX}. You can answer while you listen.`;
+        await audio.play();
+      } catch { plays--; done(); note.textContent = 'The recording could not play. Please try again.'; }
     });
     // No seeking: jump back if someone scrubs with media keys or the OS media panel.
     let last = 0;

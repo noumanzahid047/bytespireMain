@@ -11,7 +11,9 @@
     "build": "npm run check:liuk && npm run check:pages && node scripts/indexnow.mjs"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
     "pdf-lib": "^1.17.1",
-    "stripe": "^23.2.0"
+    "stripe": "^23.2.0",
+    "zod": "^4.6.7"
   }
 }

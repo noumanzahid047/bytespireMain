@@ -249,7 +249,8 @@
   ],
   "functions": {
     "api/liuk.js": {
-      "includeFiles": "content/liuk/questions.json"
+      "includeFiles": "{content/liuk/questions.json,content/english/**,public/english/audio/**}",
+      "maxDuration": 60
     },
     "api/stripe-webhook.js": {
       "includeFiles": "content/liuk/questions.json"

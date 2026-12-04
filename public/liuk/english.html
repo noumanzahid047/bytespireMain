@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-theme="light"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>English speaking and listening practice | Life in UK Ready</title>
+<link rel="icon" href="/liuk/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/liuk/apple-touch-icon.png"><link rel="manifest" href="/liuk/site.webmanifest"><meta name="theme-color" content="#1d4ed8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script><script src="/theme.js" defer></script>
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/test.css">
+<link rel="stylesheet" href="/liuk/liuk.css">
+</head><body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="Life in UK Ready home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#ffd84a"/><path d="M9 16.5l4.6 4.6L23.5 11" fill="none" stroke="#0b1f4d" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Life in UK Ready</a>
+  <nav aria-label="Account"><a href="/liuk/app" id="nav-liuk" hidden>Life in the UK practice</a><a href="/liuk/english" id="nav-dash">English practice</a><button type="button" class="linkbtn" id="signout">Sign out</button></nav>
+</div></header>
+
+<main class="band"><div class="wrap" style="max-width:980px">
+  <p id="loading" class="muted">Loading your English practice…</p>
+  <div id="fatal" class="err" role="alert" hidden></div>
+
+  <section id="home" hidden aria-labelledby="home-h">
+    <p class="eyebrow">English speaking and listening practice</p>
+    <h1 id="home-h" tabindex="-1">Your English practice</h1>
+    <p class="muted small" id="who"></p>
+    <div class="dash">
+      <div class="stat"><b id="s-left">–</b><span>Speaking feedback attempts left</span></div>
+      <div class="stat"><b id="s-done">0</b><span>Speaking answers so far</span></div>
+      <div class="stat"><b>12</b><span>Listening tasks</span></div>
+    </div>
+    <h2>Speaking practice</h2>
+    <p class="small">Choose a task, read the points, then record your answer. You get feedback on your grammar, vocabulary, organisation and how well you answered the task, with corrections and phrases to use next time.</p>
+    <p class="small muted">Feedback is AI-generated from a transcript of your recording, so it does not cover pronunciation. The level is a rough estimate from one answer, not an official result.</p>
+    <div class="sp-list" id="sp-list"></div>
+    <div id="recent"></div>
+    <h2 style="margin-top:28px">Listening practice</h2>
+    <p class="small">Read the questions first, then play the recording. You can hear each recording 2 times, with no pausing or skipping, and answer while you listen. The transcript opens after you check your answers.</p>
+    <div id="lt-list"></div>
+  </section>
+
+  <section id="speak" hidden aria-labelledby="sp-h">
+    <p><button type="button" class="linkbtn" id="sp-back">&larr; All speaking tasks</button></p>
+    <p class="eyebrow" id="sp-level"></p>
+    <h1 id="sp-h" tabindex="-1"></h1>
+    <p id="sp-prompt" style="font-size:19px"></p>
+    <p class="small"><strong>Try to cover:</strong></p>
+    <ul class="ticks" id="sp-points"></ul>
+    <div class="card sp-rec">
+      <p class="small" id="sp-aim"></p>
+      <div class="row"><button type="button" class="btn pri" id="sp-start">Start recording</button><button type="button" class="btn" id="sp-stop" hidden>Stop and get feedback</button><span class="sp-time" id="sp-time" aria-live="off">0:00</span></div>
+      <p class="small muted" id="sp-status" role="status"></p>
+    </div>
+    <div id="sp-result"></div>
+  </section>
+</div></main>
+<footer class="band"><div class="wrap"><p class="disclaimer"><strong>Life in UK Ready is an independent practice resource by Bytespire Ltd. Not affiliated with or endorsed by the Home Office or the UK Government.</strong> Book the official test at <a href="https://www.gov.uk/life-in-the-uk-test">gov.uk/life-in-the-uk-test</a>. We do not give immigration advice.</p><p class="legal">Bytespire Ltd, company number 17453521. <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a> · <a href="/refunds">Refunds</a> · <a href="mailto:info@bytespire.store">info@bytespire.store</a></p></div></footer>
+<script src="/liuk/session.js"></script>
+<script src="/liuk/english.js"></script>
+</body></html>
