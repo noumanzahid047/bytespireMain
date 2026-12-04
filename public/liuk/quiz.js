@@ -142,6 +142,7 @@
         ${it.right ? '' : `You chose: ${it.given.length ? it.given.map((i) => esc2(it.options[i])).join(' and ') : 'no answer'}. `}
         Answer: <strong>${it.correct.map((i) => esc2(it.options[i])).join(' and ')}</strong></p>
       <p class="exp">${esc2(it.explanation)}</p>
+      ${it.sources?.length ? `<p class="small muted">Checked against: ${it.sources.map((s) => `<a href="${esc2(s.url)}" target="_blank" rel="noopener">${esc2(s.title)}</a>`).join(' · ')}</p>` : ''}
       <button type="button" class="linkbtn" data-report="${esc2(it.id)}">Report this question</button></li>`).join('')}</ol>`;
   }
 

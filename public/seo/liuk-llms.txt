@@ -1,6 +1,14 @@
 # Life in UK Ready
 
-> Life in UK Ready (run by Bytespire Ltd, UK company 17453521) is Life in the UK test practice: a free 24-question timed mock, free topic questions with answers, then full access for £6.99 once (10 timed mocks, unlimited topic practice, explanations, 12 months), £9.99 for two people, and extra mocks at £2.99 for 10. It is independent and not affiliated with the Home Office.
+> Life in UK Ready (run by Bytespire Ltd, UK company 17453521) is ad-free Life in the UK test practice where every answer is checked against at least two official or reputable sources (GOV.UK, Parliament, national bodies) and the sources are shown with the answer. It also offers B1/B2 English speaking practice with instant AI feedback for settlement and citizenship applicants. Independent; not affiliated with the Home Office.
+
+## Key facts
+- Free, no account: one full 24-question timed mock with every answer explained and its sources, a 10-question quiz for each of the 5 handbook chapters, 100 practice questions with answers on topic pages, a key dates timeline and 4 English listening tasks.
+- Full access: £6.99 once, 12 months, no subscription: 10 timed mocks with new questions, unlimited topic practice across all 316 questions, a mistakes review and a weak-topics study sheet for 12 months.
+- Two people: £9.99 for two separate accounts. Extra 10 mocks: £2.99.
+- English pack: £5.99 once for 40 speaking attempts with AI feedback and 12 listening tasks, 12 months.
+- Questions are original (not remembered real exam questions); each is independently reviewed, and reported errors are hidden until fixed.
+- Format matches the real test: 24 questions, 45 minutes, pass mark 18, single-answer, true/false and choose-two questions.
 
 ## Pages
 - [https://lifeinukready.co.uk/](https://lifeinukready.co.uk/): Life in the UK test practice: free 24-question mock, then full access from £6.99 once.
@@ -33,6 +41,8 @@
 - [https://lifeinukready.co.uk/english/speaking-practice](https://lifeinukready.co.uk/english/speaking-practice): B1 and B2 English speaking practice: example questions, how to structure answers, and a corrected sample answer.
 - [https://lifeinukready.co.uk/key-dates](https://lifeinukready.co.uk/key-dates): Life in the UK test key dates: history timeline in order with explanations.
 - [https://lifeinukready.co.uk/how-we-write-questions](https://lifeinukready.co.uk/how-we-write-questions): How Bytespire writes and checks its Life in the UK practice questions.
+- [https://lifeinukready.co.uk/why-life-in-uk-ready](https://lifeinukready.co.uk/why-life-in-uk-ready): What is free, what full access adds, and how Life in UK Ready differs from free practice sites.
+- [https://lifeinukready.co.uk/real-exam-questions](https://lifeinukready.co.uk/real-exam-questions): Are 'real exam questions' real? No official past papers exist; how to practise safely.
 
 ## Company
 - [https://bytespire.store/about](https://bytespire.store/about): About Bytespire Ltd.

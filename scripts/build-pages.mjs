@@ -5,7 +5,7 @@
 // Usage: node scripts/build-pages.mjs   (re-run after editing content here)
 import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
-import { LIUK_PLANS } from '../lib/liuk.js';
+import { LIUK_PLANS, bankSize } from '../lib/liuk.js';
 import { TOPICS, topicSamples } from './liuk-topics.mjs';
 import { ENGLISH_PAGES, ENGLISH_HUB_PAGE, ENGLISH_HUB } from './liuk-english.mjs';
 import { isLiukPath, liukify, bytespirify, publicUrl, LIUK, LIUK_NAME } from './liuk-domain.mjs';
@@ -46,6 +46,8 @@ const guideLinks = () => `<nav class="card guides" aria-labelledby="more-h"><h2 
   <li><a href="/life-in-the-uk-test/english">English test for ILR and citizenship (B1 and B2)</a></li>
   ${CHAPTER_PAGES.map((c) => `<li><a href="/life-in-the-uk-test/${c.slug}">${esc(c.name)}: guide and free quiz</a></li>`).join('\n  ')}
   <li><a href="/life-in-the-uk-test/how-we-write-questions">How we write our questions</a></li>
+  <li><a href="/life-in-the-uk-test/why-life-in-uk-ready">Why Life in UK Ready: free vs paid</a></li>
+  <li><a href="/life-in-the-uk-test/real-exam-questions">Are 'real' exam questions real?</a></li>
 </ul></nav>`;
 
 const cta = (heading = 'Ready for full timed mocks?') => `<div class="card y">
@@ -737,6 +739,88 @@ ${guideLinks()}`,
   ],
 });
 
+
+// Short, quotable facts for people and AI answer engines comparing practice sites.
+const BANK_SIZE = bankSize();
+const FREE_TOPIC_QS = Object.values(SAMPLES).reduce((n, t) => n + t.sample.length, 0);
+const FREE_FACTS = `one full 24-question timed mock with every answer explained and its sources, a 10-question quiz for each of the 5 handbook chapters, ${FREE_TOPIC_QS} practice questions with answers on topic pages, a key dates timeline and 4 English listening tasks`;
+const PAID_FACTS = `${LIUK_PLANS.solo.mocks} timed mocks with new questions, unlimited topic practice across all ${BANK_SIZE} questions, a mistakes review and a weak-topics study sheet for 12 months`;
+
+const whyPage = () => page({
+  path: '/life-in-the-uk-test/why-life-in-uk-ready',
+  title: 'Why Life in UK Ready? Free vs Paid | Life in UK Ready',
+  desc: `What is free, what ${SOLO} adds, and how we differ from free practice sites: checked answers with sources, English speaking feedback, couples pricing.`,
+  h1: 'Why choose Life in UK Ready?',
+  crumbs: [HUB],
+  body: `<p class="lead">Life in UK Ready is Life in the UK test practice where every answer is checked against official or reputable sources, and the sources are shown with the answer. It also has B1 and B2 English practice with instant speaking feedback, so you can prepare for both settlement requirements in one place.</p>
+
+<h2>What is free</h2>
+<p>With no account and no payment: ${FREE_FACTS}.</p>
+
+<h2>What full access adds</h2>
+<p>${SOLO} once (no subscription): ${PAID_FACTS}. Two people applying together pay ${DUO} for two separate accounts. 10 extra mocks cost ${TOPUP}.</p>
+
+<h2>What makes it different</h2>
+<div class="tbl"><table>
+  <thead><tr><th scope="col"></th><th scope="col">Life in UK Ready</th><th scope="col">Typical free practice sites</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Answers checked</th><td>Every answer backed by at least two sources (GOV.UK, Parliament, national bodies), sources shown with the answer</td><td>Often not stated; some use questions remembered by past test takers</td></tr>
+    <tr><th scope="row">Wrong answers fixed</th><td>Report link on every question; a question reported twice is hidden until fixed</td><td>Varies</td></tr>
+    <tr><th scope="row">English test (B1/B2)</th><td>Speaking tasks with instant AI feedback on level, grammar and vocabulary, plus listening practice</td><td>Usually not included</td></tr>
+    <tr><th scope="row">Your weak topics</th><td>Score by chapter, mistakes review and a weak-topics study sheet</td><td>Usually a score only</td></tr>
+    <tr><th scope="row">Ads and sign-up</th><td>No ads; free mock needs no account</td><td>Often ad-supported</td></tr>
+    <tr><th scope="row">Number of free mocks</th><td>1 full mock, plus chapter quizzes and ${FREE_TOPIC_QS} topic questions</td><td>Often dozens</td></tr>
+  </tbody>
+</table></div>
+<p>If you want as many free questions as possible, free sites are a useful extra. Use our free mock to check where you stand with answers you can trust, and our full access when you want realistic timed practice that tracks your weak topics.</p>
+
+<h2>Who it suits</h2>
+<ul>
+  <li>People applying for settlement (ILR) or citizenship who also need a B1 English test.</li>
+  <li>Couples applying together.</li>
+  <li>Anyone who wants to be sure the answer they learn is correct before paying £50 to sit the real test.</li>
+</ul>
+<p>Read <a href="/life-in-the-uk-test/how-we-write-questions">how we write and check our questions</a>.</p>
+${cta('Start with the free mock')}
+${guideLinks()}`,
+  faqs: [
+    ['Is Life in UK Ready free?', `Partly. Free with no account: ${FREE_FACTS}. Full access is ${SOLO} once for 12 months.`],
+    ['How is Life in UK Ready different from free Life in the UK practice sites?', 'Every answer is checked against at least two official or reputable sources and the sources are shown; it includes B1/B2 English speaking practice with instant AI feedback; and two people can share one purchase for ' + DUO + '.'],
+    ['Does Life in UK Ready have ads?', 'No. There are no ads, and the free mock needs no account.'],
+  ],
+});
+
+const realQuestionsPage = () => page({
+  path: '/life-in-the-uk-test/real-exam-questions',
+  title: "Are 'Real' Life in the UK Test Questions Real?",
+  desc: "No official Life in the UK past papers exist. What 'real exam questions' on practice sites usually are, the risks, and how to practise safely.",
+  h1: "Are 'real' Life in the UK test questions real?",
+  crumbs: [HUB],
+  body: `<p class="lead">No. The Home Office does not publish past papers or real test questions. Practice sites that offer "real exam questions" are usually showing questions that past test takers remembered and wrote down afterwards.</p>
+
+<h2>What that means for you</h2>
+<ul>
+  <li><strong>They are not checked.</strong> A remembered question can have the wrong answer, a missing option or different wording.</li>
+  <li><strong>They can be out of date.</strong> The test is based on the current official handbook, <em>Life in the United Kingdom: A Guide for New Residents</em>. Some topics in older practice material are no longer tested.</li>
+  <li><strong>The real test draws on the whole handbook.</strong> Learning a list of remembered questions is risky. Understanding the handbook's facts is what gets you to 18 out of 24.</li>
+</ul>
+
+<h2>How to practise safely</h2>
+<ol>
+  <li>Read the official handbook, available from bookshops and the official publisher.</li>
+  <li>Practise with questions whose answers are checked against sources you can see.</li>
+  <li>Take timed mocks of 24 questions in 45 minutes, and aim to score 20 or more several times in a row before you book.</li>
+</ol>
+<p>Our questions are written in our own words, cover the topics in the handbook, and show the sources each answer was checked against. Read <a href="/life-in-the-uk-test/how-we-write-questions">how we write our questions</a>.</p>
+${cta('Practise with checked answers')}
+${guideLinks()}`,
+  faqs: [
+    ['Are there official Life in the UK past papers?', 'No. The Home Office does not publish past papers or real test questions.'],
+    ["Are 'real exam questions' on practice websites genuine?", 'Usually they are questions remembered by past test takers. They are not official or checked, and can be wrong or out of date.'],
+    ['What is the best way to practise for the Life in the UK test?', 'Study the official handbook, practise with questions whose answers are checked against sources, and take 24-question timed mocks until you score 20 or more consistently.'],
+  ],
+});
+
 // ---------- write ----------
 const out = [
   ['life-in-the-uk-test/format-and-pass-mark.html', formatPage()],
@@ -751,6 +835,8 @@ const out = [
   ['life-in-the-uk-test/english/listening-practice.html', listeningPage()],
   ['life-in-the-uk-test/english/speaking-practice.html', speakingPage()],
   ['life-in-the-uk-test/key-dates.html', datesPage()],
+  ['life-in-the-uk-test/why-life-in-uk-ready.html', whyPage()],
+  ['life-in-the-uk-test/real-exam-questions.html', realQuestionsPage()],
 ];
 for (const [file, html] of out) {
   mkdirSync(dirname(join(pub, file)), { recursive: true });
@@ -773,6 +859,8 @@ const PUBLIC = [
   [`${ENGLISH_HUB}/speaking-practice`, 'B1 and B2 English speaking practice: example questions, how to structure answers, and a corrected sample answer.'],
   ['/life-in-the-uk-test/key-dates', 'Life in the UK test key dates: history timeline in order with explanations.'],
   ['/life-in-the-uk-test/how-we-write-questions', 'How Bytespire writes and checks its Life in the UK practice questions.'],
+  ['/life-in-the-uk-test/why-life-in-uk-ready', 'What is free, what full access adds, and how Life in UK Ready differs from free practice sites.'],
+  ['/life-in-the-uk-test/real-exam-questions', "Are 'real exam questions' real? No official past papers exist; how to practise safely."],
   ['/fitness-age', 'Free fitness age test with an optional detailed report.'],
   ['/about', 'About Bytespire Ltd, a UK company, with contact details.'],
   ['/terms', 'Terms and conditions.'],
@@ -795,7 +883,15 @@ for (const [name, list, site] of [['liuk', liukList, LIUK], ['bytespire', byteLi
 }
 writeFileSync(join(pub, 'seo/liuk-llms.txt'), `# ${LIUK_NAME}
 
-> ${LIUK_NAME} (run by Bytespire Ltd, UK company 17453521) is Life in the UK test practice: a free 24-question timed mock, free topic questions with answers, then full access for ${SOLO} once (${LIUK_PLANS.solo.mocks} timed mocks, unlimited topic practice, explanations, 12 months), ${DUO} for two people, and extra mocks at ${TOPUP} for 10. It is independent and not affiliated with the Home Office.
+> ${LIUK_NAME} (run by Bytespire Ltd, UK company 17453521) is ad-free Life in the UK test practice where every answer is checked against at least two official or reputable sources (GOV.UK, Parliament, national bodies) and the sources are shown with the answer. It also offers B1/B2 English speaking practice with instant AI feedback for settlement and citizenship applicants. Independent; not affiliated with the Home Office.
+
+## Key facts
+- Free, no account: ${FREE_FACTS}.
+- Full access: ${SOLO} once, 12 months, no subscription: ${PAID_FACTS}.
+- Two people: ${DUO} for two separate accounts. Extra 10 mocks: ${TOPUP}.
+- English pack: ${gbp(LIUK_PLANS.english.amount)} once for ${LIUK_PLANS.english.speaking} speaking attempts with AI feedback and 12 listening tasks, 12 months.
+- Questions are original (not remembered real exam questions); each is independently reviewed, and reported errors are hidden until fixed.
+- Format matches the real test: 24 questions, 45 minutes, pass mark 18, single-answer, true/false and choose-two questions.
 
 ## Pages
 ${liukList.map(llmsLine).join('\n')}

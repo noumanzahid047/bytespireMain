@@ -1,5 +1,5 @@
-// Free mock page: runs the 24-question test, scores it on the server (answers stay
-// secret), then shows score, chapter breakdown, upgrade, email sign-up and share.
+// Free mock page: runs the 24-question test, scores it on the server, then shows score,
+// chapter breakdown, every answer with its explanation and sources, upgrade, email sign-up and share.
 (() => {
   const $ = (id) => document.getElementById(id);
   const KEY = 'bytespire.liuk.free';
@@ -49,8 +49,9 @@
       : `You needed ${short} more correct answer${short === 1 ? '' : 's'} to pass`;
     $('up-p').textContent = (res.pass
       ? 'One pass can be luck. Try 10 more timed mocks with new questions, '
-      : 'See which answers you got wrong and why, then try 10 more timed mocks with new questions, ')
+      : 'Check your answers below, then try 10 more timed mocks with new questions, ')
       + 'practise your weakest chapters without limits and get a weak-topics study sheet. 12 months of access, no subscription.';
+    $('r-review').innerHTML = res.items ? Q.reviewHtml(res.items) : '<p class="small muted">Take the test again to see every answer explained.</p>';
     $('r-topics').textContent = res.topicsToReview?.length ? `Topics to review: ${res.topicsToReview.join(', ')}.` : 'You got every question right.';
     const text = `I scored ${res.right}/${res.total} on a Life in the UK practice test`;
     $('share-text').textContent = `“${text}”`;
@@ -85,6 +86,7 @@
     } catch (ex) { $('sub-err').textContent = ex.message || 'Sorry, something went wrong.'; btn.disabled = false; }
   });
 
+  $('r-review').addEventListener('click', (e) => { const b = e.target.closest('[data-report]'); if (b) Q.reportQuestion(b.dataset.report); });
   $('start').addEventListener('click', () => { window.bsTrack?.('free_start'); start(); });
   // Returning visitors who already finished: lead with the upgrade, keep the retake as a small link.
   function intro() {

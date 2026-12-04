@@ -83,7 +83,8 @@ const ACTIONS = {
     return json({ questions: chapterQuiz(ch, await hiddenIds()).map(publicQ) });
   },
 
-  // Free scoring: only for the free mock or a chapter quiz, and never returns which answers were right.
+  // Free scoring: the free mock also returns every answer with its explanation and sources;
+  // chapter quizzes return only the score.
   async 'POST score'(req) {
     const { kind, chapter, answers, seconds } = await readJson(req, 20000);
     const hidden = await hiddenIds();
@@ -96,6 +97,7 @@ const ACTIONS = {
       seconds: Number.isFinite(seconds) ? Math.max(0, Math.round(seconds)) : null,
       byChapter: r.byChapter.map(({ chapter: c, name, right, total }) => ({ chapter: c, name, right, total })),
       topicsToReview: [...new Set(r.items.filter((i) => !i.right).map((i) => i.q.topic))].slice(0, 8),
+      ...(kind === 'free' ? { items: r.items.map((i) => ({ ...answerQ(i.q), given: i.given, right: i.right })) } : {}),
     });
   },
 
