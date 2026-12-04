@@ -30,6 +30,14 @@
  {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Life in UK Ready","item":"https://lifeinukready.co.uk/"},{"@type":"ListItem","position":2,"name":"Free practice test","item":"https://lifeinukready.co.uk/free-practice-test"}]}
 ]}
 </script>
+<style>
+.fb-stars{display:flex;gap:4px;margin:4px 0 12px}
+.fb-stars label{cursor:pointer;font-size:30px;line-height:1;color:var(--line,#c9ced6)}
+.fb-stars input{position:absolute;opacity:0;width:1px;height:1px}
+.fb-stars label.on{color:#f5b301}
+.fb-stars input:focus-visible+span{outline:2px solid currentColor;outline-offset:2px;border-radius:4px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -70,6 +78,18 @@
     <h3>Your score by chapter</h3>
     <div id="r-chaps"></div>
     <p id="r-topics" class="small"></p>
+
+    <form class="card" id="fb" novalidate>
+      <h3 style="margin-top:0">How useful was this mock?</h3>
+      <div class="fb-stars" role="radiogroup" aria-label="Rating from 1 to 5">
+        <label><input type="radio" name="fb-r" value="1"><span aria-hidden="true">★</span><span class="sr-only">1 out of 5</span></label><label><input type="radio" name="fb-r" value="2"><span aria-hidden="true">★</span><span class="sr-only">2 out of 5</span></label><label><input type="radio" name="fb-r" value="3"><span aria-hidden="true">★</span><span class="sr-only">3 out of 5</span></label><label><input type="radio" name="fb-r" value="4"><span aria-hidden="true">★</span><span class="sr-only">4 out of 5</span></label><label><input type="radio" name="fb-r" value="5"><span aria-hidden="true">★</span><span class="sr-only">5 out of 5</span></label>
+      </div>
+      <label class="field"><span class="small">What would make it better? (optional)</span><br><textarea id="fb-c" rows="3" maxlength="1000" style="width:100%"></textarea></label>
+      <label class="check" style="margin-top:8px"><input type="checkbox" id="fb-q"><span>You can show my comment on the site with my first name.</span></label>
+      <label class="field" id="fb-n-row" hidden><span class="small">First name</span><br><input type="text" id="fb-n" maxlength="40" autocomplete="given-name"></label>
+      <p class="err" id="fb-err" role="alert"></p>
+      <button type="submit" class="btn">Send feedback</button>
+    </form>
 
     <div class="card y">
       <h3 id="up-h">Unlock 10 more mocks with new questions</h3>

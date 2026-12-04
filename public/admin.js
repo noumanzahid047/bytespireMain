@@ -59,6 +59,11 @@
     $('missed').innerHTML = s.missedTopics.length
       ? table(s.missedTopics.map((t) => [esc(t.topic), `${t.pct}%`, `${t.missed} of ${t.seen}`]), ['Topic', 'Missed', 'Answers'])
       : '<p class="small muted">Shown once a topic has been answered at least 3 times.</p>';
+    const fb = s.feedback;
+    $('feedback').innerHTML = fb.n
+      ? `<p><strong>${fb.avg} / 5</strong> average from ${fb.n} rating${fb.n === 1 ? '' : 's'}.</p>`
+        + table(fb.latest.map((x) => [`${'★'.repeat(x.rating)}${'☆'.repeat(5 - x.rating)}`, x.score == null ? '–' : `${x.score}/24`, esc(x.comment || ''), x.can_quote ? `Yes${x.first_name ? ` (${esc(x.first_name)})` : ''}` : 'No', esc(String(x.created_at).slice(0, 10))]), ['Rating', 'Score', 'Comment', 'Can quote', 'Date'])
+      : '<p class="small muted">No feedback yet.</p>';
     $('reports').innerHTML = s.openReports.length
       ? table(s.openReports.map((r) => [esc(r.question_id), r.n]), ['Question', 'Open reports']) + '<p class="small muted">Check them in Supabase (question_reports) and set resolved_at when fixed.</p>'
       : '<p class="small muted">No open reports.</p>';

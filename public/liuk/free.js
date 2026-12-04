@@ -69,6 +69,28 @@
     try { await navigator.clipboard.writeText(shareUrl); $('share-msg').textContent = 'Link copied.'; } catch { $('share-msg').textContent = shareUrl; }
   });
 
+  // Feedback on the free mock: stars light up to the chosen rating; the name box appears only when quoting is allowed.
+  const stars = [...document.querySelectorAll('#fb .fb-stars label')];
+  $('fb').addEventListener('change', (e) => {
+    if (e.target.name === 'fb-r') { const v = Number(e.target.value); stars.forEach((l, i) => l.classList.toggle('on', i < v)); }
+    if (e.target.id === 'fb-q') $('fb-n-row').hidden = !e.target.checked;
+  });
+  $('fb').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const btn = e.target.querySelector('button[type=submit]');
+    const rating = Number(document.querySelector('#fb input[name=fb-r]:checked')?.value || 0);
+    $('fb-err').textContent = '';
+    if (!rating) { $('fb-err').textContent = 'Please choose a star rating.'; return; }
+    btn.disabled = true;
+    try {
+      const r = await fetch('/api/liuk?a=feedback', { method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ rating, comment: $('fb-c').value, canQuote: $('fb-q').checked, firstName: $('fb-n').value, score: lastResult?.right }) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(j.error);
+      e.target.innerHTML = '<h3 style="margin-top:0">Thank you</h3><p>Your feedback helps us improve the questions.</p>';
+    } catch (ex) { $('fb-err').textContent = ex.message || 'Sorry, something went wrong.'; btn.disabled = false; }
+  });
+
   $('sub').addEventListener('submit', async (e) => {
     e.preventDefault();
     const btn = e.target.querySelector('button[type=submit]');

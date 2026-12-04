@@ -217,6 +217,22 @@ const ACTIONS = {
     return json({ ok: true });
   },
 
+  // Free mock feedback: rating 1-5, optional comment, opt-in permission to quote with a first name.
+  async 'POST feedback'(req) {
+    const { rating, comment, canQuote, firstName, score } = await readJson(req, 4000);
+    const r = Number(rating);
+    if (!Number.isInteger(r) || r < 1 || r > 5) return json({ error: 'Please choose a rating from 1 to 5.' }, 400);
+    const text = String(comment || '').trim().slice(0, 1000) || null;
+    const name = String(firstName || '').trim().replace(/\s+/g, ' ').slice(0, 40) || null;
+    const quote = Boolean(canQuote) && Boolean(text);
+    const sc = Number(score);
+    await db('mock_feedback', { method: 'POST', headers: { prefer: 'return=minimal' }, body: {
+      rating: r, comment: text, can_quote: quote, first_name: quote ? name : null,
+      score: Number.isInteger(sc) && sc >= 0 && sc <= 24 ? sc : null,
+    } });
+    return json({ ok: true });
+  },
+
   async 'POST subscribe'(req) {
     const { email, consent, source, result } = await readJson(req);
     const clean = String(email || '').trim().toLowerCase();
