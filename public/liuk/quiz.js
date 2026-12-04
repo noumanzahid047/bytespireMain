@@ -16,8 +16,8 @@
     if (!comment || comment.trim().length < 3) return;
     try {
       const r = await fetch('/api/liuk?a=report', { method: 'POST', headers: { 'content-type': 'application/json', ...authHeaders }, body: JSON.stringify({ id, comment }) });
-      window.alert(r.ok ? 'Thank you. We will check this question and fix it if needed.' : 'Sorry, we could not send your report. Email info@bytespire.store instead.');
-    } catch { window.alert('Sorry, we could not send your report. Email info@bytespire.store instead.'); }
+      window.alert(r.ok ? 'Thank you. We will check this question and fix it if needed.' : 'Sorry, we could not send your report. Email hello@lifeinukready.co.uk instead.');
+    } catch { window.alert('Sorry, we could not send your report. Email hello@lifeinukready.co.uk instead.'); }
   }
 
   /**

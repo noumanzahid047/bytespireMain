@@ -17,7 +17,7 @@
     if (e.code === 'signin') { location.replace('/liuk/login'); return; }
     $('loading').hidden = true; $('fatal').hidden = false;
     $('fatal').innerHTML = e.code === 'noaccess'
-      ? 'We could not find English practice access for this email. If you have just paid, wait a minute and refresh. Otherwise <a href="/english/listening-practice#buy">get the English pack</a> or write to <a href="mailto:info@bytespire.store">info@bytespire.store</a>.'
+      ? 'We could not find English practice access for this email. If you have just paid, wait a minute and refresh. Otherwise <a href="/english/listening-practice#buy">get the English pack</a> or write to <a href="mailto:hello@lifeinukready.co.uk">hello@lifeinukready.co.uk</a>.'
       : esc(e.message || 'Something went wrong. Please refresh.');
   }
 

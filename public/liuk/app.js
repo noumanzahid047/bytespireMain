@@ -12,7 +12,7 @@
     $('loading').hidden = true;
     $('fatal').hidden = false;
     $('fatal').innerHTML = e.code === 'noaccess'
-      ? 'We could not find active access for this email. If you have just paid, wait a minute and refresh. Otherwise <a href="/#pricing">get access</a> or write to <a href="mailto:info@bytespire.store">info@bytespire.store</a>.'
+      ? 'We could not find active access for this email. If you have just paid, wait a minute and refresh. Otherwise <a href="/#pricing">get access</a> or write to <a href="mailto:hello@lifeinukready.co.uk">hello@lifeinukready.co.uk</a>.'
       : Q.esc(e.message || 'Something went wrong. Please refresh.');
   }
 
