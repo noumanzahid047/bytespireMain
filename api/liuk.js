@@ -101,7 +101,7 @@ const ACTIONS = {
 
   // plan: solo | duo (anyone) or mocks10 (signed-in customers with access).
   async 'POST checkout'(req) {
-    const { embedded, plan: planKey = 'solo' } = await readJson(req);
+    const { embedded, plan: planKey = 'solo', source } = await readJson(req);
     const plan = LIUK_PLANS[planKey];
     if (!plan) return json({ error: 'Unknown option.' }, 400);
     const origin = originOf(req);
@@ -109,6 +109,9 @@ const ACTIONS = {
     let cancelUrl = `${origin}/life-in-the-uk-test?cancelled=1`;
     if (planKey === 'english') cancelUrl = `${origin}/english/listening-practice?cancelled=1`;
     const metadata = { product: plan.id };
+    // Campaign label (?ref=) so Stripe shows which channel or partner brought the sale.
+    const src = String(source || '').toLowerCase().replace(/[^a-z0-9._-]/g, '').slice(0, 30);
+    if (src) metadata.source = src;
     let customerEmail;
     if (plan.topup) {
       const a = await requireAccess(req); if (a.error) return a.error;
@@ -121,7 +124,7 @@ const ACTIONS = {
     const useEmbedded = Boolean(embedded && pk);
     const session = await stripe().checkout.sessions.create({
       ...(useEmbedded ? { ui_mode: 'embedded_page', return_url: returnUrl } : { success_url: returnUrl, cancel_url: cancelUrl }),
-      mode: 'payment', locale: 'en-GB', submit_type: 'pay',
+      mode: 'payment', locale: 'en-GB', submit_type: 'pay', allow_promotion_codes: true,
       ...(customerEmail ? { customer_email: customerEmail } : {}),
       line_items: [{ quantity: 1, price_data: {
         currency: 'gbp', unit_amount: plan.amount, tax_behavior: 'inclusive',

@@ -39,7 +39,7 @@ const LIUK_PLAN_TEXT = {
       window.bsTrack?.('checkout_open', plan);
       const canEmbed = typeof d.showModal === 'function';
       const auth = plan === 'mocks10' && window.LiukSession ? await window.LiukSession.authHeaders() : {};
-      const res = await fetch('/api/liuk?a=checkout', { method: 'POST', headers: { 'content-type': 'application/json', ...auth }, body: JSON.stringify({ embedded: canEmbed, plan }) });
+      const res = await fetch('/api/liuk?a=checkout', { method: 'POST', headers: { 'content-type': 'application/json', ...auth }, body: JSON.stringify({ embedded: canEmbed, plan, source: window.bsSource || '' }) });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || 'Could not start checkout.');
       if (data.url) { location.href = data.url; return; }
