@@ -6,7 +6,7 @@
   const S = window.LiukSession;
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const LEVEL = { below_b1: 'Below B1', b1: 'B1', b2: 'B2', above_b2: 'Above B2' };
-  const MAX_SEC = 180;
+  const MAX_SEC = 150;
   let me, task, rec, chunks = [], timer, started = 0;
 
   const show = (v) => { $('loading').hidden = true; $('home').hidden = v !== 'home'; $('speak').hidden = v !== 'speak'; window.scrollTo(0, 0); };
@@ -77,7 +77,7 @@
     $('sp-h').textContent = task.title;
     $('sp-prompt').textContent = task.prompt;
     $('sp-points').innerHTML = task.points.map((p) => `<li>${esc(p)}</li>`).join('');
-    $('sp-aim').textContent = `Aim to speak for about ${task.seconds / 60} minute${task.seconds > 60 ? 's' : ''}. Recording stops on its own after 3 minutes. Attempts left: ${left()}.`;
+    $('sp-aim').textContent = `Aim to speak for about ${task.seconds / 60} minute${task.seconds > 60 ? 's' : ''}. Recording stops on its own after 2½ minutes. Attempts left: ${left()}.`;
     $('sp-result').innerHTML = attempt ? feedbackHtml(task, attempt) : '';
     $('sp-status').textContent = '';
     $('sp-start').disabled = !left(); $('sp-start').hidden = false; $('sp-stop').hidden = true; $('sp-time').textContent = '0:00';

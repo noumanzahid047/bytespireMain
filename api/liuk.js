@@ -370,9 +370,9 @@ const ACTIONS = {
     if (!task) return json({ error: 'Unknown speaking task.' }, 400);
     const type = (req.headers.get('content-type') || '').split(';')[0].trim().toLowerCase();
     if (!AUDIO_TYPES.includes(type)) return json({ error: 'Unsupported recording format. Please try another browser.' }, 415);
-    if (Number(req.headers.get('content-length') || 0) > MAX_AUDIO_BYTES) return json({ error: 'That recording is too long. Please keep it under 3 minutes.' }, 413);
+    if (Number(req.headers.get('content-length') || 0) > MAX_AUDIO_BYTES) return json({ error: 'That recording is too long. Please keep it under 2½ minutes.' }, 413);
     const buf = Buffer.from(await req.arrayBuffer());
-    if (buf.length > MAX_AUDIO_BYTES) return json({ error: 'That recording is too long. Please keep it under 3 minutes.' }, 413);
+    if (buf.length > MAX_AUDIO_BYTES) return json({ error: 'That recording is too long. Please keep it under 2½ minutes.' }, 413);
     if (buf.length < 2000) return json({ error: 'We could not hear a recording. Please try again.' }, 400);
     const used = (await speakingOf(a.customer.id, a.ent.created_at)).length;
     if (used >= LIUK_PLANS.english.speaking) return json({ error: 'You have used all your speaking feedback attempts.', code: 'limit' }, 403);
