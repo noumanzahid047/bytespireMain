@@ -41,6 +41,7 @@ const guideLinks = () => `<nav class="card guides" aria-labelledby="more-h"><h2 
   <li><a href="/life-in-the-uk-test/free-practice-test">Free Life in the UK practice test (24 questions)</a></li>
   <li><a href="/life-in-the-uk-test/format-and-pass-mark">Life in the UK test format, pass mark and cost</a></li>
   <li><a href="/life-in-the-uk-test/how-to-pass">How to pass the Life in the UK test</a></li>
+  <li><a href="/life-in-the-uk-test/key-dates">Key dates: history timeline</a></li>
   <li><a href="/life-in-the-uk-test/questions">Life in the UK test questions by topic</a></li>
   <li><a href="/life-in-the-uk-test/english">English test for ILR and citizenship (B1 and B2)</a></li>
   ${CHAPTER_PAGES.map((c) => `<li><a href="/life-in-the-uk-test/${c.slug}">${esc(c.name)}: guide and free quiz</a></li>`).join('\n  ')}
@@ -555,7 +556,7 @@ ${guideLinks()}`,
 // ---------- English test guides ----------
 const ENGLISH_CRUMB = { name: 'English test for ILR and citizenship', path: ENGLISH_HUB };
 const englishNext = (current) => `<nav class="card guides" aria-labelledby="eng-h"><h2 id="eng-h">English test guides</h2><ul>
-${[{ slug: '', name: 'Which English test do I need? (overview)' }, { slug: 'listening-practice', name: 'Free B1 and B2 listening practice' }, ...ENGLISH_PAGES].filter((x) => x.slug !== current)
+${[{ slug: '', name: 'Which English test do I need? (overview)' }, { slug: 'listening-practice', name: 'Free B1 and B2 listening practice' }, { slug: 'speaking-practice', name: 'B1 and B2 speaking practice: example questions' }, ...ENGLISH_PAGES].filter((x) => x.slug !== current)
   .map((x) => `  <li><a href="${x.slug ? `${ENGLISH_HUB}/${x.slug}` : ENGLISH_HUB}">${esc(x.name)}</a></li>`).join('\n')}
 </ul></nav>`;
 const liukCard = `<div class="card"><h2>Also taking the Life in the UK test?</h2>
@@ -604,6 +605,138 @@ const englishHub = () => page({
   body: `${ENGLISH_HUB_PAGE.body}\n${ENGLISH_HUB_PAGE.sources}\n${liukCard}\n${englishNext('')}`,
 });
 
+// English speaking guide: example tasks from the paid pack, a model approach, and a corrected B1 answer.
+const SPEAKING = JSON.parse(readFileSync(new URL('../content/english/speaking.json', import.meta.url), 'utf8'));
+const speakingPage = () => page({
+  path: `${ENGLISH_HUB}/speaking-practice`,
+  title: 'B1 and B2 English Speaking Practice: Example Questions',
+  desc: 'Example B1 and B2 speaking questions for UK settlement and citizenship English tests, how to structure your answer, and a real answer with corrections.',
+  h1: 'B1 and B2 English speaking practice: example questions and answers',
+  crumbs: [HUB, ENGLISH_CRUMB],
+  body: `<p class="lead">The best way to prepare for the speaking part of a B1 or B2 English test is to answer real questions out loud, for 1 to 2 minutes, and then fix your mistakes. Below are example questions, a simple way to organise your answer, and a real practice answer with corrections.</p>
+<p class="small muted">These are practice tasks written by us, not real test questions. Each approved test (for example Trinity GESE, IELTS Life Skills or LanguageCert) has its own format, so check yours in our <a href="${ENGLISH_HUB}">guide to the English test</a>.</p>
+
+<h2>Example B1 speaking questions</h2>
+<p>At B1 you talk about familiar, everyday topics: your life, your home, your work and your plans. Aim for about 90 seconds.</p>
+<ul>${SPEAKING.filter((t) => t.level === 'B1').map((t) => `<li><strong>${esc(t.title)}:</strong> ${esc(t.prompt)}</li>`).join('')}</ul>
+
+<h2>Example B2 speaking questions</h2>
+<p>At B2 you also give and defend opinions, compare advantages and disadvantages, and talk about wider issues. Aim for about 2 minutes.</p>
+<ul>${SPEAKING.filter((t) => t.level === 'B2').map((t) => `<li><strong>${esc(t.title)}:</strong> ${esc(t.prompt)}</li>`).join('')}</ul>
+
+<h2>How to organise your answer</h2>
+<table class="cmp">
+  <thead><tr><th scope="col">Step</th><th scope="col">What to say</th><th scope="col">Useful phrases</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">1. Start</th><td>Answer the question directly in one sentence.</td><td>"I grew up in…", "In my opinion…", "I think the biggest advantage is…"</td></tr>
+    <tr><th scope="row">2. Explain</th><td>Give 2 or 3 points, each with a reason or example.</td><td>"First of all…", "For example…", "Another reason is…", "On the other hand…"</td></tr>
+    <tr><th scope="row">3. Finish</th><td>Sum up or say what you would like in the future.</td><td>"Overall…", "That's why…", "In the future, I'd like to…"</td></tr>
+  </tbody>
+</table>
+<p>Linking words like these make your answer easier to follow, and examiners notice them. Try to cover every part of the question: a good answer that misses one part loses marks.</p>
+
+<h2>A real B1 answer, with corrections</h2>
+<p><strong>Question:</strong> Talk about the town or city where you grew up: what it is like, what you liked or didn't like, and how it is different from where you live now.</p>
+<p><strong>Answer:</strong> <em>"I grow up in Lahore, it is a very big city in Pakistan. There is many people and the food is very good. I like it because my family is there but I dont like the traffic, is very bad. Now I live in Leeds, it is more quiet and more cold."</em></p>
+<table class="cmp">
+  <thead><tr><th scope="col">You said</th><th scope="col">Better</th><th scope="col">Why</th></tr></thead>
+  <tbody>
+    <tr><td>I grow up in Lahore</td><td><strong>I grew up in Lahore</strong></td><td>Use the past simple for finished time in the past.</td></tr>
+    <tr><td>There is many people</td><td><strong>There are many people</strong></td><td>"People" is plural, so use "there are".</td></tr>
+    <tr><td>I don't like the traffic, is very bad.</td><td><strong>I don't like the traffic. It is very bad.</strong></td><td>Every sentence needs a subject ("it").</td></tr>
+    <tr><td>more quiet and more cold</td><td><strong>quieter and colder</strong></td><td>Short adjectives take -er, not "more".</td></tr>
+  </tbody>
+</table>
+<p>The ideas are clear and the speaker gives reasons, which is good for B1. To do better, they should fix these grammar points and add one or two more details about how Leeds is different, because that part of the question was only partly answered.</p>
+
+<h2>How to practise on your own</h2>
+<ul>
+  <li>Set a timer for 90 seconds (B1) or 2 minutes (B2) and answer out loud. Do not write the answer first.</li>
+  <li>Record yourself on your phone and listen back. Write down any sentence that sounds wrong.</li>
+  <li>Answer the same question again the next day and try to fix those mistakes.</li>
+  <li>Practise listening too. Our <a href="${ENGLISH_HUB}/listening-practice">free listening tasks</a> use British accents and everyday UK situations.</li>
+</ul>
+
+<div class="card y" id="buy"><h2>Get your own answers corrected</h2>
+<p>Our English pack has 12 B1 and B2 speaking tasks like these. Record your answer and in seconds you get corrections like the table above, the points you missed, and useful phrases for next time. It also includes all 12 listening tasks.</p>
+<div class="btns"><button type="button" class="btn pri" data-liuk-buy data-plan="english">Get the English pack – £5.99</button></div>
+<p class="err buy-err" role="alert"></p>
+<p class="small muted">40 speaking feedback attempts and 12 months of access. Feedback is AI-generated from a transcript of your recording, so it does not cover pronunciation. It is practice, not an official test result.</p></div>
+${liukCard}
+${englishNext('speaking-practice')}`,
+  faqs: [
+    ['How long should a B1 speaking answer be?', 'For practice, aim for about 90 seconds on an everyday topic. Check the format of your own approved test, because each test is different.'],
+    ['What is the difference between B1 and B2 speaking?', 'At B1 you talk about familiar topics such as your home, work and plans. At B2 you also give and defend opinions, compare advantages and disadvantages, and talk about wider issues.'],
+    ['How can I practise English speaking at home?', 'Answer a question out loud for 1 to 2 minutes, record yourself, listen back and note your mistakes, then answer again the next day.'],
+  ],
+});
+
+// Key dates: a hand-checked timeline of well-known dates from the history the handbook covers.
+const DATED = [
+  ['AD 43', 'Roman invasion', 'The Romans, under Emperor Claudius, invaded Britain. They stayed for about 400 years.'],
+  ['1066', 'Battle of Hastings', 'William of Normandy defeated King Harold and began Norman rule (the Norman Conquest).'],
+  ['1215', 'Magna Carta', 'King John was forced to agree that even the king had to follow the law.'],
+  ['1314', 'Battle of Bannockburn', 'Robert the Bruce defeated the English, and Scotland stayed independent.'],
+  ['1348', 'Black Death', 'A plague that killed about a third of the people of England.'],
+  ['1485', 'Battle of Bosworth Field', 'Henry Tudor won, ending the Wars of the Roses and starting the Tudor dynasty as Henry VII.'],
+  ['1534', 'Church of England', 'Henry VIII became head of the Church of England after breaking with the Pope.'],
+  ['1588', 'Spanish Armada', 'The English navy defeated the Spanish invasion fleet in the reign of Elizabeth I.'],
+  ['1603', 'Union of the Crowns', 'Elizabeth I died and James VI of Scotland also became James I of England.'],
+  ['1642', 'English Civil War begins', 'Fighting began between the King’s supporters (Cavaliers) and Parliament’s (Roundheads).'],
+  ['1649', 'Charles I executed', 'England became a republic, and Oliver Cromwell later ruled as Lord Protector.'],
+  ['1660', 'The Restoration', 'Charles II returned from exile and the monarchy was restored.'],
+  ['1665–1666', 'Plague and Great Fire', 'Plague hit London in 1665 and the Great Fire destroyed much of the city in 1666.'],
+  ['1688', 'Glorious Revolution', 'William of Orange took the throne from James II without a major battle in England.'],
+  ['1689', 'Bill of Rights', 'Limited the power of the monarch and confirmed the rights of Parliament.'],
+  ['1707', 'Act of Union', 'England and Scotland joined to form the Kingdom of Great Britain.'],
+  ['1746', 'Battle of Culloden', 'Bonnie Prince Charlie’s Jacobite army was defeated by the government army.'],
+  ['1801', 'Union with Ireland', 'Ireland joined to form the United Kingdom of Great Britain and Ireland.'],
+  ['1805', 'Battle of Trafalgar', 'Nelson defeated the French and Spanish fleets and was killed in the battle.'],
+  ['1807', 'Slave trade abolished', 'It became illegal to trade enslaved people in British ships and ports.'],
+  ['1815', 'Battle of Waterloo', 'The Duke of Wellington defeated Napoleon.'],
+  ['1833', 'Slavery abolished', 'The Emancipation Act ended slavery throughout the British Empire.'],
+  ['1837', 'Queen Victoria', 'Victoria became queen at 18 and reigned for almost 64 years.'],
+  ['1914–1918', 'First World War', 'Britain fought with its allies against Germany and its allies.'],
+  ['1918', 'Votes for women over 30', 'Women over 30 got the vote. In 1928 women got the vote at 21, the same age as men.'],
+  ['1922', 'Ireland divided', 'Ireland became two countries. Northern Ireland stayed part of the UK.'],
+  ['1939–1945', 'Second World War', 'Britain fought against Nazi Germany and its allies. Winston Churchill became Prime Minister in 1940.'],
+  ['1944', 'D-Day', 'Allied forces landed in Normandy, in northern France.'],
+  ['1948', 'National Health Service', 'The NHS began, giving free healthcare at the point of use.'],
+  ['1969', 'Voting age lowered to 18', 'The voting age for everyone was lowered from 21 to 18.'],
+  ['1973', 'European Economic Community', 'The UK joined the EEC, which later became the European Union.'],
+  ['1998', 'Good Friday Agreement', 'A peace agreement for Northern Ireland, leading to the Northern Ireland Assembly.'],
+  ['1999', 'Devolution', 'The Scottish Parliament and the Welsh Assembly first met.'],
+];
+const datesPage = () => page({
+  path: '/life-in-the-uk-test/key-dates',
+  title: 'Life in the UK Test Key Dates: History Timeline',
+  desc: `${DATED.length} key dates for the Life in the UK test history chapter, in order, with a short explanation of each. Free timeline and quiz.`,
+  h1: 'Life in the UK test key dates: a history timeline',
+  crumbs: [HUB],
+  body: `<p class="lead">History is the chapter most people find hardest in the Life in the UK test, mainly because of the dates. This timeline puts ${DATED.length} important dates in order, each with a one-line explanation, so you can learn them as a story rather than a list.</p>
+<p class="small muted">A summary written by us of well-known dates from the history the handbook covers. The test is based on the official handbook, so use this alongside it, not instead of it.</p>
+<h2>Timeline</h2>
+<div class="tbl"><table class="cmp">
+  <thead><tr><th scope="col">Year</th><th scope="col">Event</th><th scope="col">What to remember</th></tr></thead>
+  <tbody>
+${DATED.map(([year, event, note]) => `    <tr><th scope="row">${year}</th><td>${esc(event)}</td><td>${esc(note)}</td></tr>`).join('\n')}
+  </tbody>
+</table></div>
+<h2>How to learn the dates</h2>
+<ul>
+  <li><strong>Learn the order first, then the numbers.</strong> If you know that the Restoration came after the Civil War, you can often rule out wrong answers without knowing the exact year.</li>
+  <li><strong>Group dates by century.</strong> For example: the 1500s are the Tudors, the 1600s are the Stuarts, the Civil War and the Glorious Revolution.</li>
+  <li><strong>Test yourself, don't just reread.</strong> Cover the "What to remember" column and try to explain each date out loud.</li>
+  <li><strong>Practise with real questions.</strong> Our <a href="/life-in-the-uk-test/history">free history quiz</a> asks about these dates in the same style as the test.</li>
+</ul>
+${cta('Test yourself on these dates')}
+${guideLinks()}`,
+  faqs: [
+    ['Do I need to remember dates for the Life in the UK test?', 'Yes. Questions can ask about anything in the official handbook, and the history chapter includes many dates. Learning the order of events helps you rule out wrong answers.'],
+    ['Which chapter of the Life in the UK test is hardest?', 'Most people find the history chapter hardest because it has the most dates, names and events.'],
+  ],
+});
+
 // ---------- write ----------
 const out = [
   ['life-in-the-uk-test/format-and-pass-mark.html', formatPage()],
@@ -616,6 +749,8 @@ const out = [
   ['life-in-the-uk-test/english.html', englishHub()],
   ...ENGLISH_PAGES.map((e) => [`life-in-the-uk-test/english/${e.slug}.html`, englishPage(e)]),
   ['life-in-the-uk-test/english/listening-practice.html', listeningPage()],
+  ['life-in-the-uk-test/english/speaking-practice.html', speakingPage()],
+  ['life-in-the-uk-test/key-dates.html', datesPage()],
 ];
 for (const [file, html] of out) {
   mkdirSync(dirname(join(pub, file)), { recursive: true });
@@ -635,6 +770,8 @@ const PUBLIC = [
   [ENGLISH_HUB, 'Which English test you need for UK settlement (ILR) or citizenship, B1 and B2, with the approved tests compared.'],
   ...ENGLISH_PAGES.map((e) => [`${ENGLISH_HUB}/${e.slug}`, e.desc]),
   [`${ENGLISH_HUB}/listening-practice`, 'Free B1 and B2 English listening practice with questions and transcripts.'],
+  [`${ENGLISH_HUB}/speaking-practice`, 'B1 and B2 English speaking practice: example questions, how to structure answers, and a corrected sample answer.'],
+  ['/life-in-the-uk-test/key-dates', 'Life in the UK test key dates: history timeline in order with explanations.'],
   ['/life-in-the-uk-test/how-we-write-questions', 'How Bytespire writes and checks its Life in the UK practice questions.'],
   ['/fitness-age', 'Free fitness age test with an optional detailed report.'],
   ['/about', 'About Bytespire Ltd, a UK company, with contact details.'],
