@@ -29,7 +29,7 @@
   function render(s) {
     const f = s.funnel;
     $('kpis').innerHTML = [
-      [gbp(s.sales.revenuePence), 'Revenue incl. VAT'], [s.sales.solo + s.sales.duo, 'Purchases'],
+      [gbp(s.sales.revenuePence), 'Revenue incl. VAT'], [s.funnel.purchases, 'Purchases'],
       [f.conversion === null ? '–' : `${f.conversion}%`, 'Views to purchase'], [s.activeCustomers, 'Customers with active access'],
     ].map(([v, l]) => `<div class="stat"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
     $('funnel').innerHTML = table([
@@ -42,7 +42,9 @@
       ['Just me (£6.99)', s.sales.solo, `checkouts opened: ${s.checkoutsByPlan.solo}`],
       ['Me + partner (£9.99)', s.sales.duo, `checkouts opened: ${s.checkoutsByPlan.duo}`],
       ['Extra 10 mocks (£2.99)', s.sales.topups, `checkouts opened: ${s.checkoutsByPlan.mocks10}`],
+      ['English pack (£5.99)', s.sales.english, `checkouts opened: ${s.checkoutsByPlan.english}`],
       ['Partners added', s.sales.partnersAdded, ''],
+      ['English speaking feedback used', s.speaking.attempts, `by ${s.speaking.customers} people · ${s.englishActive} with active English access`],
       ['New email subscribers', s.subscribers, `${s.unsubscribes} unsubscribed`],
     ], ['Item', 'Count', '']);
     $('daily').innerHTML = daily(s);
