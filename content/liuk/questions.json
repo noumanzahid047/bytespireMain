@@ -13763,5 +13763,1309 @@
     "id": "uk-sp02",
     "chapter": "what-is-uk",
     "category": "uk-nations"
+  },
+  {
+    "id": "val-x01",
+    "chapter": "values",
+    "category": "core-values",
+    "topic": "Citizenship ceremony",
+    "style": "single",
+    "question": "What must new citizens do at a British citizenship ceremony?",
+    "options": [
+      "Sit a written test on British history",
+      "Vote in a practice election",
+      "Hand in the passport from their previous country",
+      "Make an oath of allegiance (or an affirmation) and a pledge"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "At the ceremony new citizens swear an oath of allegiance to the monarch, or make an affirmation if they prefer not to swear by God, and make a pledge to respect the UK's rights, freedoms and laws.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/citizenship-ceremonies",
+        "title": "Citizenship ceremonies - GOV.UK",
+        "quote": "You'll have to make an oath of allegiance (or an affirmation if you prefer not to swear by God) and a pledge.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.wales/bydtermcymru/search?btctablanguage=en&search_api_fulltext=on+oath&subj=all",
+        "title": "Search for a term, word or phrase | GOV.WALES",
+        "quote": "sworn by certain public servants in the United Kingdom, and also by newly naturalised subjects in citizenship ceremonies",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/citizenship-ceremonies",
+        "quote": "You'll have to make an oath of allegiance (or an affirmation if you prefer not to swear by God) and a pledge",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "val-x02",
+    "chapter": "values",
+    "category": "core-values",
+    "topic": "Rights and freedoms",
+    "style": "multi2",
+    "question": "Which TWO of these are rights that people in the UK have under human rights law?",
+    "options": [
+      "The right to free elections",
+      "The right to be given a home by the government",
+      "The right to a fair trial",
+      "The right to ignore any law you personally disagree with"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "The rights protected in UK law include the right to a fair trial and the right to free elections. No one has a right to ignore the law, and there is no general right to a free home.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/collections/human-rights-the-uks-international-human-rights-obligations",
+        "title": "Human Rights: The UK's international human rights obligations - GOV.UK",
+        "quote": "Article 3 of Protocol No.1: the right to free and fair elections",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.wales/introduction-human-rights-law",
+        "title": "Introduction to human rights law | GOV.WALES",
+        "quote": "Right to a fair trial, and to be presumed innocent until proven guilty (Article 6)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.legislation.gov.uk/ukpga/1998/42/schedule/1",
+        "quote": "Right to free elections The High Contracting Parties undertake to hold free elections at reasonable intervals by secret ballot",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "val-x03",
+    "chapter": "values",
+    "category": "core-values",
+    "topic": "Democracy",
+    "style": "single",
+    "question": "In a democracy such as the UK, what is the main way adults have a say in who represents them?",
+    "options": [
+      "By asking a judge to choose their representative",
+      "By paying a higher rate of tax",
+      "By writing to the King to appoint MPs",
+      "By voting in elections"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Democracy means citizens influence decisions through the democratic process, chiefly by voting in elections to choose the people who represent them.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/news/guidance-on-promoting-british-values-in-schools-published",
+        "title": "Guidance on promoting British values in schools published - GOV.UK",
+        "quote": "an understanding of how citizens can influence decision-making through the democratic process",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://senedd.wales/elections/",
+        "title": "Elections and Voting",
+        "quote": "Voting in a Senedd election is your chance have your say about who'll represent you and your community at the Senedd.",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/elections-in-the-uk/general-election",
+        "quote": "You vote once for a candidate in your constituency and the candidate with the most votes becomes your MP",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "val-x04",
+    "chapter": "values",
+    "category": "core-values",
+    "topic": "Death penalty",
+    "style": "truefalse",
+    "question": "True or False: A court in the UK can still sentence a person to death for a very serious crime.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "False. The UK has abolished the death penalty in all circumstances, and the right not to be given the death penalty is protected in UK human rights law.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/collections/human-rights-the-uks-international-human-rights-obligations",
+        "title": "Human Rights: The UK's international human rights obligations - GOV.UK",
+        "quote": "The UK has also ratified Protocol No. 13 to the Convention on the abolition of the death penalty in all circumstances",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.wales/introduction-human-rights-law",
+        "title": "Introduction to human rights law | GOV.WALES",
+        "quote": "Right not to be given the death penalty (Article 1, Protocol 13)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.legislation.gov.uk/ukpga/1998/42/schedule/1",
+        "quote": "The death penalty shall be abolished. No one shall be condemned to such penalty or executed.",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "val-x05",
+    "chapter": "values",
+    "category": "equality-rights",
+    "topic": "Female genital mutilation",
+    "style": "truefalse",
+    "question": "True or False: Female genital mutilation (FGM) is a criminal offence in the UK.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "True. FGM is illegal throughout the UK and is treated as a form of violence against women and girls; it is also an offence to arrange for it to be carried out abroad.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.nhs.uk/conditions/female-genital-mutilation-fgm/",
+        "title": "Female genital mutilation (FGM) - NHS",
+        "quote": "FGM is illegal in the UK. It's a form of violence against women and girls.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.scot/policies/violence-against-women-and-girls/forced-marriage/",
+        "title": "Minority ethnic women and girls - Violence against women and girls (VAWG) - gov.scot",
+        "quote": "made it a criminal offence to have female genital mutilation carried out in Scotland or abroad",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.nhs.uk/conditions/female-genital-mutilation-fgm/",
+        "quote": "FGM is a serious criminal offence in the UK",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "val-x06",
+    "chapter": "values",
+    "category": "equality-rights",
+    "topic": "Forced marriage",
+    "style": "single",
+    "question": "What is the legal position on forcing someone to marry against their will in the UK?",
+    "options": [
+      "It is a private family matter that the law does not cover",
+      "It is only illegal if the person is under 16",
+      "It is allowed if both families agree",
+      "It is a criminal offence"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Everyone has the right to choose whether and whom to marry. Forcing someone into marriage is a crime in England and Wales and in Scotland.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/stop-forced-marriage",
+        "title": "Forced marriage - GOV.UK",
+        "quote": "Forced marriage is illegal in England and Wales.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.scot/policies/violence-against-women-and-girls/forced-marriage/",
+        "title": "Minority ethnic women and girls - Violence against women and girls (VAWG) - gov.scot",
+        "quote": "forcing someone into marriage was made a criminal offence in Scotland in September 2014",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/guidance/forced-marriage",
+        "quote": "made it a criminal offence in England, Wales and Scotland to force someone to marry",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "val-x07",
+    "chapter": "values",
+    "category": "equality-rights",
+    "topic": "Human Rights Act",
+    "style": "single",
+    "question": "Which law brought the rights in the European Convention on Human Rights directly into UK law?",
+    "options": [
+      "The Human Rights Act 1998",
+      "The Representation of the People Act 1918",
+      "The Equality Act 2010",
+      "Magna Carta"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The Human Rights Act 1998 made the Convention rights part of UK law, so people can rely on them directly in UK courts.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.wales/introduction-human-rights-law",
+        "title": "Introduction to human rights law | GOV.WALES",
+        "quote": "Those human rights were incorporated directly into UK law by the Human Rights Act 1998 (the 1998 Act).",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.scot/publications/summary-human-rights-bill-scotland-discussion-paper/pages/3/",
+        "title": "3. Incorporation of human rights - Summary – A Human Rights Bill for Scotland: Discussion Paper - gov.scot",
+        "quote": "The Human Rights Act 1998 brought the European Convention on Human Rights (ECHR) into law across the whole of the UK, including Scots law.",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.legislation.gov.uk/ukpga/1998/42/introduction",
+        "quote": "An Act to give further effect to rights and freedoms guaranteed under the European Convention on Human Rights",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "uk-x01",
+    "chapter": "what-is-uk",
+    "category": "uk-nations",
+    "topic": "Official name of the UK",
+    "style": "single",
+    "question": "What is the full official name of the country?",
+    "options": [
+      "The British Isles",
+      "The United Kingdom of Great Britain and Ireland",
+      "The United Kingdom of Great Britain and Northern Ireland",
+      "The United Kingdom of England, Scotland and Wales"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The country's full name is the United Kingdom of Great Britain and Northern Ireland. Great Britain covers England, Scotland and Wales, and Northern Ireland is the fourth part of the UK.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
+        "title": "Union Flag flying guidance for UK government buildings - GOV.UK",
+        "quote": "The Union Flag is the national flag of the United Kingdom of Great Britain and Northern Ireland, the Crown Dependencies and the Overseas Territories.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.wales/bydtermcymru/names-sovereign-countries-html",
+        "title": "Names of sovereign countries | GOV.WALES",
+        "quote": "The United Kingdom of Great Britain and Northern Ireland",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/csv-preview/6a5e0ceb9e2827ee5f6d08ca/FCDO_Geographical_Names_Index_July2026.csv",
+        "quote": "GB United Kingdom The United Kingdom of Great Britain and Northern Ireland",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "uk-x02",
+    "chapter": "what-is-uk",
+    "category": "uk-nations",
+    "topic": "Highest mountain in Wales",
+    "style": "single",
+    "question": "Which is the highest mountain in Wales?",
+    "options": [
+      "Scafell Pike",
+      "Ben Nevis",
+      "Yr Wyddfa (Snowdon)",
+      "Slieve Donard"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Yr Wyddfa (Snowdon), in Eryri (Snowdonia) National Park, is the highest mountain in Wales at 1,085 metres. Ben Nevis is in Scotland and Scafell Pike is in England.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://eryri.gov.wales/discover/landscapes-and-wildlife/uplands/",
+        "title": "Uplands | Eryri National Park",
+        "quote": "It is the highest and busiest peak in Wales, with over 600,000 visitors a year.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://weather.metoffice.gov.uk/specialist-forecasts/mountain/snowdonia",
+        "title": "Eryri / Snowdonia - Met Office",
+        "quote": "The Eryri (Snowdonia) mountains are made up of 90 mountain peaks including the tallest mountain in Wales, Yr Wyddfa (Snowdon), standing at 1,085 metres.",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://eryri.gov.wales/visit/snowdon/climbing-yr-wyddfa/",
+        "quote": "The meaning of and how to pronounce the name of Wales’ highest summit",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "uk-x03",
+    "chapter": "what-is-uk",
+    "category": "uk-nations",
+    "topic": "Welsh language status",
+    "style": "truefalse",
+    "question": "True or False: The Welsh language has official status in Wales.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The Welsh Language (Wales) Measure 2011 gave the Welsh language official status in Wales. Many people in Wales speak Welsh, and it is taught in schools.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.wales/welsh-language-wales-measure-2011",
+        "title": "Welsh Language (Wales) Measure 2011 | GOV.WALES",
+        "quote": "The Measure includes provision that gives official status to the Welsh language and establishes the Welsh Language Commissioner.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://research.senedd.wales/research-articles/supporting-and-promoting-the-welsh-language-is-the-welsh-language-measure-succeeding/",
+        "title": "Supporting and promoting the Welsh language: Is the Welsh Language Measure succeeding?",
+        "quote": "For the first time, the Welsh language was afforded official status in Wales, and Welsh speakers were afforded rights that did not previously exist.",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.legislation.gov.uk/mwa/2011/1/section/1",
+        "quote": "The Welsh language has official status in Wales.",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "uk-x04",
+    "chapter": "what-is-uk",
+    "category": "crown-dependencies",
+    "topic": "Overseas Territory vs Crown Dependency",
+    "style": "single",
+    "question": "Which of these is a British Overseas Territory rather than a Crown Dependency?",
+    "options": [
+      "Jersey",
+      "The Isle of Man",
+      "Guernsey",
+      "Gibraltar"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Gibraltar is a British Overseas Territory. Jersey, Guernsey and the Isle of Man are Crown Dependencies, which have a different relationship with the UK.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
+        "title": "Crown Dependencies: Jersey, Guernsey and the Isle of Man - GOV.UK",
+        "quote": "Nor are they Overseas Territories, like Gibraltar, which have a different relationship with the UK.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "title": "Crown Dependencies | The Royal Family",
+        "quote": "There are three island territories within the British Isles that are known as Crown Dependencies",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/gibraltar",
+        "quote": "Gibraltar is a British Overseas Territory, so there is no British Embassy",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "uk-x05",
+    "chapter": "what-is-uk",
+    "category": "crown-dependencies",
+    "topic": "Number of Crown Dependencies",
+    "style": "single",
+    "question": "How many Crown Dependencies are there?",
+    "options": [
+      "Three",
+      "Four",
+      "Two",
+      "Five"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "There are three Crown Dependencies: the Bailiwick of Jersey, the Bailiwick of Guernsey and the Isle of Man.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "title": "Crown Dependencies | The Royal Family",
+        "quote": "There are three island territories within the British Isles that are known as Crown Dependencies",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
+        "title": "Crown Dependencies: Jersey, Guernsey and the Isle of Man - GOV.UK",
+        "quote": "The Crown Dependencies are the Bailiwick of Jersey, the Bailiwick of Guernsey",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
+        "quote": "The Crown Dependencies are the Bailiwick of Jersey, the Bailiwick of Guernsey (which includes the jurisdictions of Guernsey, Alderney and Sark) and the Isle of Man.",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "uk-x06",
+    "chapter": "what-is-uk",
+    "category": "union-flag",
+    "topic": "Cross of St Patrick",
+    "style": "single",
+    "question": "On the Union Flag, which cross represents Ireland?",
+    "options": [
+      "The cross of St George, a red upright cross",
+      "The cross of St Patrick, a red diagonal cross",
+      "The cross of St Andrew, a white diagonal cross",
+      "The cross of St David, a yellow upright cross"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The cross of St Patrick, a red diagonal cross on a white ground, represents Ireland. It was added to the Union Flag in 1801.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/union-jack",
+        "title": "Union Jack | The Royal Family",
+        "quote": "The cross saltire of St Patrick, patron saint of Ireland, is a diagonal red cross on a white ground.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.rmg.co.uk/collections/our-collections-flags-collection",
+        "title": "Our collections: Flags collection | Royal Museums Greenwich",
+        "quote": "the St Patrick saltire (a red diagonal cross) was added to represent the union with Ireland",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/union-jack",
+        "quote": "The cross saltire of St Patrick, patron saint of Ireland, is a diagonal red cross on a white ground.",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "uk-x07",
+    "chapter": "what-is-uk",
+    "category": "union-flag",
+    "topic": "Cross of St Andrew",
+    "style": "multi2",
+    "question": "Which TWO statements correctly describe the cross of St Andrew, the flag of Scotland?",
+    "options": [
+      "It has a blue background",
+      "It is a white diagonal cross",
+      "It has a white background",
+      "It is a red upright cross"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "The cross of St Andrew, patron saint of Scotland, is a white diagonal cross on a blue background. It forms part of the Union Flag.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/union-jack",
+        "title": "Union Jack | The Royal Family",
+        "quote": "The cross saltire of St Andrew, patron saint of Scotland, is a diagonal white cross on a blue ground.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.uk/government/news/st-andrews-day-celebrated-in-tanzania",
+        "title": "St Andrew's Day Celebrated in Tanzania - GOV.UK",
+        "quote": "The Saltire is the national flag of Scotland and, with a white diagonal cross on a blue background.",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/union-jack",
+        "quote": "The cross saltire of St Andrew, patron saint of Scotland, is a diagonal white cross on a blue ground.",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "gov-x01",
+    "chapter": "government",
+    "category": "democracy",
+    "topic": "Civil Service impartiality",
+    "style": "truefalse",
+    "question": "True or False: Civil servants must stay politically impartial and serve the government of the day, whichever party is in power.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The Civil Service code requires civil servants to serve any government, whatever its political persuasion, while keeping political impartiality.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/civil-service-code/the-civil-service-code",
+        "title": "The Civil Service code - GOV.UK",
+        "quote": "whatever its political persuasion, to the best of your ability in a way which maintains political impartiality",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.scot/publications/civil-service-code/",
+        "title": "Civil Service Code - gov.scot",
+        "quote": "serve the Government, whatever its political composition, to the best of your ability in a way which maintains political impartiality",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/publications/civil-service-code/the-civil-service-code",
+        "quote": "whatever its political persuasion, to the best of your ability in a way which maintains political impartiality",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "gov-x02",
+    "chapter": "government",
+    "category": "democracy",
+    "topic": "The King's Speech",
+    "style": "single",
+    "question": "Who writes the speech that the King reads at the State Opening of Parliament?",
+    "options": [
+      "The Speaker of the House of Commons",
+      "The Leader of the Opposition",
+      "The government",
+      "The King himself"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The King's Speech is drafted by the government and sets out its plans and proposed new laws for the coming session.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/state-opening-of-parliament",
+        "title": "State Opening of Parliament | The Royal Family",
+        "quote": "The Speech is not drafted by The King, but by the Government, outlining plans and future legislation.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.uk/government/speeches/the-kings-speech-2024",
+        "title": "The King's Speech 2024 - GOV.UK",
+        "quote": "My Government’s legislative programme will be mission led and based upon the principles of security, fairness and opportunity for all.",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/state-opening-parliament",
+        "quote": "The Speech is not drafted by The King, but by the Government, outlining plans and future legislation.",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "gov-x03",
+    "chapter": "government",
+    "category": "democracy",
+    "topic": "House of Lords membership",
+    "style": "truefalse",
+    "question": "True or False: Members of the House of Lords are chosen by voters at general elections.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Members of the House of Lords are not elected by the public; life peers are appointed, for example on the recommendation of the House of Lords Appointments Commission.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.scot/publications/renewing-democracy-through-independence/pages/5/",
+        "title": "The UK Parliamentary system - Building a New Scotland: Renewing democracy through independence - gov.scot",
+        "quote": "The House of Lords, the upper house of the UK Parliament, is not elected by the people for whom it passes laws.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.uk/government/organisations/house-of-lords-appointments-commission",
+        "title": "House of Lords Appointments Commission - GOV.UK",
+        "quote": "recommends individuals for appointment as non-party-political life peers",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/speeches/deputy-prime-ministers-speech-at-the-second-reading-of-the-house-of-lords-reform-bill",
+        "quote": "with an upper parliamentary chamber which is totally unelected, and instead selects its members by birthright and patronage",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "gov-x04",
+    "chapter": "government",
+    "category": "democracy",
+    "topic": "General elections",
+    "style": "single",
+    "question": "What is the longest time allowed between general elections to the UK Parliament?",
+    "options": [
+      "5 years",
+      "7 years",
+      "3 years",
+      "4 years"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "General elections to elect MPs to the UK Parliament are held at least every five years.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/elections-in-the-uk/general-election",
+        "title": "Types of election, referendums, and who can vote: General election - GOV.UK",
+        "quote": "General elections (elections to the UK Parliament) usually take place every 5 years.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.scot/publications/renewing-democracy-through-independence/pages/5/",
+        "title": "The UK Parliamentary system - Building a New Scotland: Renewing democracy through independence - gov.scot",
+        "quote": "or when five years since the last general election had passed",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.legislation.gov.uk/ukpga/2022/11/section/4",
+        "quote": "Automatic dissolution of Parliament after five years",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "gov-x05",
+    "chapter": "government",
+    "category": "democracy",
+    "topic": "Local councils and Council Tax",
+    "style": "multi2",
+    "question": "Which TWO of these are jobs of a local council when it comes to Council Tax?",
+    "options": [
+      "Collecting Council Tax from households",
+      "Deciding the amount of VAT on goods",
+      "Setting the rate of Income Tax",
+      "Setting the Council Tax rates for its area"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "Local councils set how much Council Tax is charged in their area and collect it to help pay for local services; Income Tax and VAT are national taxes.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.scot/policies/local-government/council-tax/",
+        "title": "Council Tax - Taxes - gov.scot",
+        "quote": "Individual councils are responsible for: setting council tax rates in their areas collecting council tax",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.uk/council-tax",
+        "title": "How Council Tax works: Working out your Council Tax - GOV.UK",
+        "quote": "how much your local council charges for that band",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.scot/policies/local-government/council-tax/",
+        "quote": "Individual councils are responsible for: setting council tax rates in their areas collecting council tax",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "gov-x06",
+    "chapter": "government",
+    "category": "devolved",
+    "topic": "Number of MSPs",
+    "style": "single",
+    "question": "How many Members of the Scottish Parliament (MSPs) are there?",
+    "options": [
+      "90",
+      "96",
+      "650",
+      "129"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The Scottish Parliament has 129 MSPs: 73 represent constituencies and 56 represent regions.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/elections-in-the-uk/scottish-parliament",
+        "title": "Types of election, referendums, and who can vote: Scottish Parliament - GOV.UK",
+        "quote": "There are 129 Members of the Scottish Parliament (MSPs).",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.parliament.scot/msps/about-msps/how-msps-are-elected",
+        "title": "About MSPs | Scottish Parliament Website",
+        "quote": "This results in 129 MSPs in total: 73 constituency MSPs and 56 regional MSPs.",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.renfrewshire.gov.uk/council-and-elections/elections-and-voting/elections/types-elections/scottish-parliamentary-elections",
+        "quote": "There are 129 elected MSPs in total.",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "gov-x07",
+    "chapter": "government",
+    "category": "devolved",
+    "topic": "Electing MSPs",
+    "style": "multi2",
+    "question": "Which TWO statements about how Members of the Scottish Parliament are elected are correct?",
+    "options": [
+      "They are elected using the Additional Member System",
+      "The system used is a form of proportional representation",
+      "They are appointed by the First Minister",
+      "They are all elected using only first past the post"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "MSPs are elected using the Additional Member System, which is a form of proportional representation.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/elections-in-the-uk/scottish-parliament",
+        "title": "Types of election, referendums, and who can vote: Scottish Parliament - GOV.UK",
+        "quote": "MSPs are elected using the ‘additional member’ system.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.parliament.scot/about/how-parliament-works/difference-between-parliament-and-government",
+        "title": "Difference between Parliament and Government | Scottish Parliament Website",
+        "quote": "MSPs are elected using a form of proportional representation called the Additional Member System.",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.legislation.gov.uk/ukpga/1998/46/section/1",
+        "quote": "under the additional member system of proportional representation",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "gov-x08",
+    "chapter": "government",
+    "category": "courts-law",
+    "topic": "Youth courts",
+    "style": "single",
+    "question": "In England and Wales, a young person aged 10 to 17 who is accused of a crime will usually have their case heard in which court?",
+    "options": [
+      "A youth court",
+      "The County Court",
+      "The High Court",
+      "The Crown Court"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A youth court is a special type of magistrates’ court for people aged 10 to 17; it is less formal than an adult court.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/courts/youth-courts",
+        "title": "Criminal courts: Youth courts - GOV.UK",
+        "quote": "A youth court is a special type of magistrates’ court for people aged between 10 and 17.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/youth-court/",
+        "title": "Youth Court Bench Book - Courts and Tribunals Judiciary",
+        "quote": "guidance for magistrates who sit in the youth court dealing with children (ie those under the age of 18)",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/courts/youth-courts",
+        "quote": "A youth court is a special type of magistrates' court for people aged between 10 and 17.",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "gov-x09",
+    "chapter": "government",
+    "category": "courts-law",
+    "topic": "County courts and civil cases",
+    "style": "single",
+    "question": "In England and Wales, which court deals with most civil (non-criminal) disputes, such as claims for money that someone is owed?",
+    "options": [
+      "The County Court",
+      "The Crown Court",
+      "The Central Criminal Court",
+      "A youth court"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The County Court handles civil matters, including claims to recover money owed by a person or business.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/county-court/",
+        "title": "County Court - Courts and Tribunals Judiciary",
+        "quote": "The County Court deals with civil (non-criminal) matters.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.uk/make-court-claim-for-money",
+        "title": "Make a court claim for money: What a court claim is - GOV.UK",
+        "quote": "You can apply to a county court to claim money you’re owed by a person or business.",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.judiciary.uk/courts-and-tribunals/county-court/",
+        "quote": "The County Court deals with civil (non-criminal) matters.",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "gov-x10",
+    "chapter": "government",
+    "category": "courts-law",
+    "topic": "Small claims limit",
+    "style": "single",
+    "question": "In England and Wales, a straightforward claim up to what value would normally be dealt with as a small claim?",
+    "options": [
+      "£1,000",
+      "£50,000",
+      "£100,000",
+      "£10,000"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Simple claims of £10,000 or less in England and Wales go to the small claims track, a quicker and less formal process.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://tradingstandards.gov.wales/en/consumer-advice/detail/indispute/337155/thinking-of-suing-in-court/",
+        "title": "Trading Standards Wales",
+        "quote": "If your claim is for £10,000 or less and is relatively straightforward, it will be allocated to the 'small claims track'.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.uk/make-court-claim-for-money/what-happens-at-the-hearing",
+        "title": "Make a court claim for money: What happens at the hearing - GOV.UK",
+        "quote": "Your hearing can be held in the judge’s room or a courtroom in a county court if your claim is for less than £10,000.",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part26",
+        "quote": "the small claims track is the normal track for any claim which has a value of not more than £10,000",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "uk-x08",
+    "chapter": "what-is-uk",
+    "category": "uk-nations",
+    "topic": "Four countries of the UK",
+    "style": "single",
+    "question": "How many countries make up the United Kingdom?",
+    "options": [
+      "Four",
+      "Six",
+      "Three",
+      "Five"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The UK is made up of four countries: England, Scotland, Wales and Northern Ireland.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/toponymic-guidelines/toponymic-guidelines-for-map-and-other-editors-united-kingdom-of-great-britain-and-northern-ireland--2",
+        "title": "Toponymic guidelines for map and other editors, United Kingdom of Great Britain and Northern Ireland - GOV.UK",
+        "quote": "The United Kingdom consists of four constituent parts: England, Scotland, Wales and Northern Ireland.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.healthcareers.nhs.uk/working-health/uk-health-systems",
+        "title": "UK health systems | Health Careers",
+        "quote": "The four countries that make up the UK - England, Wales, Scotland and Northern Ireland - have slightly different health systems.",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://service-manual.ons.gov.uk/content/language/countries-and-regions",
+        "quote": "The UK is made up of: England Northern Ireland Scotland Wales",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "uk-x09",
+    "chapter": "what-is-uk",
+    "category": "crown-dependencies",
+    "topic": "Location of the Isle of Man",
+    "style": "single",
+    "question": "In which sea does the Isle of Man lie?",
+    "options": [
+      "The Celtic Sea",
+      "The Irish Sea",
+      "The North Sea",
+      "The English Channel"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The Isle of Man lies in the Irish Sea, roughly the same distance from England, Scotland and Northern Ireland. The Channel Islands, by contrast, lie in the English Channel near France.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "title": "Crown Dependencies | The Royal Family",
+        "quote": "The Isle of Man lies in the Irish Sea, roughly the same distance from England, Scotland, and Northern Ireland.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://jncc.gov.uk/our-work/irish-sea-front-spa/",
+        "title": "Irish Sea Front SPA | Advisor to Government on Nature Conservation | JNCC",
+        "quote": "The Irish Sea Front is an area of the Irish Sea between Anglesey and the Isle of Man",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/crown-dependencies",
+        "quote": "The Isle of Man lies in the Irish Sea",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "uk-x10",
+    "chapter": "what-is-uk",
+    "category": "union-flag",
+    "topic": "National flag of Wales",
+    "style": "single",
+    "question": "What is shown on the national flag of Wales?",
+    "options": [
+      "A red cross on a white background",
+      "A red dragon",
+      "A gold harp on a blue background",
+      "A white diagonal cross on a blue background"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The Welsh national flag shows a red dragon, the heraldic symbol of Wales. The dragon does not appear on the Union Flag.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://museum.wales/blog/1182/National-emblems-FAQ/",
+        "title": "National emblems (FAQ) | Museum Wales",
+        "quote": "The Red Dragon is the heraldic symbol of Wales, and is incorporated into the Welsh national flag.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.uk/government/news/promoting-wales-in-russia",
+        "title": "Promoting Wales in Russia - GOV.UK",
+        "quote": "The distinctive Red Dragon Flag was flying at the British Consulate in St Petersburg on 1 March",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://museum.wales/blog/1182/National-emblems-FAQ/",
+        "quote": "The Red Dragon is the heraldic symbol of Wales, and is incorporated into the Welsh national flag",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "gov-x11",
+    "chapter": "government",
+    "category": "democracy",
+    "topic": "Electing MPs",
+    "style": "single",
+    "question": "Which voting system is used to elect MPs to the House of Commons at a general election?",
+    "options": [
+      "The Single Transferable Vote",
+      "The Additional Member System",
+      "First past the post",
+      "A national party list"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "MPs are elected by first past the post: the candidate with the most votes in each constituency wins the seat.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/elections-in-the-uk/general-election",
+        "title": "Types of election, referendums, and who can vote: General election - GOV.UK",
+        "quote": "MPs are elected using the ‘first past the post’ system.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.scot/publications/renewing-democracy-through-independence/pages/3/",
+        "title": "Executive Summary - Building a New Scotland: Renewing democracy through independence - gov.scot",
+        "quote": "the First Past the Post voting system for UK general elections",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/elections-in-the-uk/general-election",
+        "quote": "MPs are elected using the 'first past the post' system",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "gov-x12",
+    "chapter": "government",
+    "category": "democracy",
+    "topic": "Royal Assent",
+    "style": "single",
+    "question": "After a bill has been agreed by Parliament, what is the monarch's formal approval that turns it into law called?",
+    "options": [
+      "Royal Prerogative",
+      "Prorogation",
+      "Royal Assent",
+      "The Address in Reply"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A bill only becomes an Act of Parliament once the monarch has approved it, which is called Royal Assent.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/how-government-works",
+        "title": "How government works - GOV.UK",
+        "quote": "Once agreed by Parliament, they have to be approved by the King before becoming law.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.wales/welsh-law-glossary",
+        "title": "Welsh law: glossary | GOV.WALES",
+        "quote": "A Bill can only become an Act of Parliament once it has been approved by the Monarch, a process called Royal Assent.",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/original-acts-of-parliament-and-royal-assent/",
+        "quote": "Bills become Acts of Parliament only when the Monarch has granted Royal Assent",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "gov-x13",
+    "chapter": "government",
+    "category": "devolved",
+    "topic": "Scottish Government leader",
+    "style": "single",
+    "question": "Who is the head of the Scottish Government?",
+    "options": [
+      "The Secretary of State for Scotland",
+      "The Prime Minister",
+      "The First Minister",
+      "The Presiding Officer"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The First Minister leads the Scottish Government, supported by cabinet secretaries and ministers.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.parliament.scot/about/how-parliament-works/difference-between-parliament-and-government",
+        "title": "Difference between Parliament and Government | Scottish Parliament Website",
+        "quote": "the First Minister is the head of the Scottish Government.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.scot/about/who-runs-government/",
+        "title": "Who runs government - gov.scot",
+        "quote": "The First Minister leads the Scottish Government, with the support of the cabinet secretaries and ministers.",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.scot/about/who-runs-government/first-minister/",
+        "quote": "As head of the Scottish Government, the First Minister is responsible",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "gov-x14",
+    "chapter": "government",
+    "category": "courts-law",
+    "topic": "Supreme Court and civil appeals",
+    "style": "truefalse",
+    "question": "True or False: The UK Supreme Court is the final court of appeal for civil cases from every part of the UK, including Scotland.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The Supreme Court covers the whole UK and is the final court of appeal for civil cases from all its parts.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.supremecourt.uk/",
+        "title": "The Supreme Court of the United Kingdom",
+        "quote": "We are the final court of appeal in the UK for civil cases",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.judiciary.uk/about-the-judiciary/our-justice-system/jud-acc-ind/justice-sys-and-constitution/",
+        "title": "The justice system and the constitution - Courts and Tribunals Judiciary",
+        "quote": "the Supreme Court of the United Kingdom, which has jurisdiction over the entire United Kingdom",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.supremecourt.uk/",
+        "quote": "We are the final court of appeal in the UK for civil cases",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "gov-x15",
+    "chapter": "government",
+    "category": "courts-law",
+    "topic": "Legal aid",
+    "style": "single",
+    "question": "What is the purpose of legal aid?",
+    "options": [
+      "To help people who cannot afford it pay for legal advice and representation",
+      "To pay jurors for their time in court",
+      "To pay compensation to victims of crime",
+      "To fund the salaries of judges"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Legal aid helps people on low or modest incomes with the costs of legal advice and representation.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/legal-aid",
+        "title": "Legal aid: What you can get legal aid for - GOV.UK",
+        "quote": "Legal aid can help with the costs of legal advice.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.scot/publications/review-publicly-funded-advice-services-scotland/pages/4/",
+        "title": "Chapter 3: An overview of public funding of advice services in Scotland - Publicly-funded advice services in Scotland: review report - gov.scot",
+        "quote": "Legal Aid is available to enable individuals on low or modest incomes to access the legal system.",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/legal-aid",
+        "quote": "Legal aid can help with the costs of legal advice",
+        "accessed": "2026-12-05"
+      }
+    }
   }
 ]
