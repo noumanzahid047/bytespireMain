@@ -5,6 +5,7 @@ import { stripe } from '../lib/stripe.js';
 import {
   LIUK_PLANS, MOCK, CHAPTERS, freeMock, paidMock, chapterQuiz, topicPractice, score, progress,
   publicQ, answerQ, getQuestion, bankSize,
+  categoryName,
 } from '../lib/liuk.js';
 import { db, enc, authUser, customerForUser, activeEntitlements, findCustomerByEmail, magicLink } from '../lib/supa.js';
 import { grantAccess, addPartner, accessEntitlement, englishEntitlement, AccessError } from '../lib/liuk-access.js';
@@ -96,7 +97,7 @@ const ACTIONS = {
       right: r.right, total: r.total, pass: kind === 'free' ? r.right >= MOCK.pass : null,
       seconds: Number.isFinite(seconds) ? Math.max(0, Math.round(seconds)) : null,
       byChapter: r.byChapter.map(({ chapter: c, name, right, total }) => ({ chapter: c, name, right, total })),
-      topicsToReview: [...new Set(r.items.filter((i) => !i.right).map((i) => i.q.topic))].slice(0, 8),
+      topicsToReview: [...new Set(r.items.filter((i) => !i.right).map((i) => categoryName(i.q)))].slice(0, 8),
       ...(kind === 'free' ? { items: r.items.map((i) => ({ ...answerQ(i.q), given: i.given, right: i.right })) } : {}),
     });
   },

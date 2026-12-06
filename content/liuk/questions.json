@@ -1,6 +1,5 @@
 [
   {
-    "chapter": "government",
     "topic": "Magistrates",
     "style": "truefalse",
     "question": "Magistrates are salaried, full-time professional judges.",
@@ -27,7 +26,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "gov-b02",
     "status": "verified",
     "check": {
       "source": {
@@ -35,10 +33,12 @@
         "quote": "They volunteer for at least 13 days a year, plus training",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-b02",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "chapter": "government",
     "topic": "Crown Court",
     "style": "single",
     "question": "Which court in England and Wales deals with the most serious criminal offences?",
@@ -67,7 +67,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "gov-b03",
     "status": "verified",
     "check": {
       "source": {
@@ -75,10 +74,12 @@
         "quote": "The Crown Court deals with the most serious criminal offences.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-b03",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "chapter": "government",
     "topic": "Either way offences",
     "style": "single",
     "question": "What are offences called that can be heard in either a magistrates' court or the Crown Court?",
@@ -107,7 +108,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "gov-b04",
     "status": "verified",
     "check": {
       "source": {
@@ -115,10 +115,12 @@
         "quote": "these can be dealt with either by magistrates or before a judge and jury at the Crown Court",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-b04",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "chapter": "government",
     "topic": "Jury size",
     "style": "single",
     "question": "How many people sit on a jury in a criminal trial in the Crown Court?",
@@ -147,7 +149,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "gov-b05",
     "status": "verified",
     "check": {
       "source": {
@@ -155,10 +156,12 @@
         "quote": "a jury of 12 people to decide the outcome of a criminal trial",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-b05",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "chapter": "government",
     "topic": "Role of the jury",
     "style": "single",
     "question": "In a Crown Court trial, who decides whether the defendant is guilty?",
@@ -187,7 +190,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "gov-b06",
     "status": "verified",
     "check": {
       "source": {
@@ -195,10 +197,12 @@
         "quote": "a jury of 12 people to decide the outcome of a criminal trial",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-b06",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "chapter": "government",
     "topic": "Devolved law-making",
     "style": "truefalse",
     "question": "The devolved Parliaments and Assemblies in Scotland, Wales and Northern Ireland can make laws on some matters.",
@@ -225,7 +229,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "gov-b07",
     "status": "verified",
     "check": {
       "source": {
@@ -233,10 +236,12 @@
         "quote": "the three devolved legislatures which have been given some powers previously held at UK Parliament",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-b07",
+    "chapter": "government",
+    "category": "devolved"
   },
   {
-    "chapter": "government",
     "topic": "Senedd",
     "style": "single",
     "question": "Which Welsh body makes laws for Wales, sets taxes and oversees the Welsh Government?",
@@ -265,7 +270,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "gov-b10",
     "status": "verified",
     "check": {
       "source": {
@@ -273,10 +277,12 @@
         "quote": "We make laws, set taxes and oversee the work of the Welsh Government.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-b10",
+    "chapter": "government",
+    "category": "devolved"
   },
   {
-    "chapter": "values",
     "topic": "Tolerance of different faiths and beliefs",
     "style": "single",
     "question": "Which fundamental British value is mainly about how people treat those who follow a different religion or hold different beliefs?",
@@ -305,7 +311,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "val-c01",
     "status": "verified",
     "check": {
       "source": {
@@ -313,10 +318,12 @@
         "quote": "mutual respect and tolerance of those with different faiths and beliefs",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-c01",
+    "chapter": "values",
+    "category": "core-values"
   },
   {
-    "chapter": "values",
     "topic": "Judicial independence",
     "style": "single",
     "question": "Why is it important that judges in the UK are independent?",
@@ -345,7 +352,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "val-c04",
     "status": "verified",
     "check": {
       "source": {
@@ -353,10 +359,12 @@
         "quote": "judges are impartial and independent of central and local government and from pressures from the media, companies, and pressure groups",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-c04",
+    "chapter": "values",
+    "category": "core-values"
   },
   {
-    "chapter": "values",
     "topic": "Freedom of belief",
     "style": "truefalse",
     "question": "True or False: Respect for people of different faiths is counted among the fundamental British values.",
@@ -383,7 +391,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "val-c05",
     "status": "verified",
     "check": {
       "source": {
@@ -391,10 +398,12 @@
         "quote": "mutual respect and tolerance of those with different faiths and beliefs",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-c05",
+    "chapter": "values",
+    "category": "core-values"
   },
   {
-    "chapter": "what-is-uk",
     "topic": "Crown Dependencies",
     "style": "truefalse",
     "question": "True or False: The Isle of Man is part of the United Kingdom.",
@@ -421,7 +430,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "uk-c01",
     "status": "verified",
     "check": {
       "source": {
@@ -429,10 +437,12 @@
         "quote": "The Crown Dependencies are not part of the UK but are self-governing dependencies of the Crown.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-c01",
+    "chapter": "what-is-uk",
+    "category": "crown-dependencies"
   },
   {
-    "chapter": "what-is-uk",
     "topic": "Crown Dependencies",
     "style": "multi2",
     "question": "Which TWO of the following are Crown Dependencies?",
@@ -462,7 +472,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "uk-c02",
     "status": "verified",
     "check": {
       "source": {
@@ -470,10 +479,12 @@
         "quote": "The Crown Dependencies are not part of the UK but are self-governing dependencies of the Crown.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-c02",
+    "chapter": "what-is-uk",
+    "category": "crown-dependencies"
   },
   {
-    "chapter": "what-is-uk",
     "topic": "Patron saints",
     "style": "single",
     "question": "On which date is St George's Day, the feast day of England's patron saint, celebrated?",
@@ -502,7 +513,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "uk-c04",
     "status": "verified",
     "check": {
       "source": {
@@ -510,10 +520,12 @@
         "quote": "23 April: St George’s Day (in England)",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-c04",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "chapter": "history",
     "topic": "Norman Conquest",
     "style": "single",
     "question": "In which building was William of Normandy crowned king of England on Christmas Day 1066?",
@@ -542,7 +554,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "hist-a01",
     "status": "verified",
     "check": {
       "source": {
@@ -550,10 +561,12 @@
         "quote": "William was crowned on Christmas Day 1066 in Westminster Abbey.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-a01",
+    "chapter": "history",
+    "category": "middle-ages"
   },
   {
-    "chapter": "history",
     "topic": "Tudors and the Reformation",
     "style": "multi2",
     "question": "Which TWO of these followed Henry VIII's break with the Pope in Rome?",
@@ -583,7 +596,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "hist-a02",
     "status": "verified",
     "check": {
       "source": {
@@ -591,10 +603,12 @@
         "quote": "the Protestant Reformation, which led to the formation of the Church of England.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-a02",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "chapter": "history",
     "topic": "Act of Union 1707",
     "style": "truefalse",
     "question": "The Treaty of Union joining England and Scotland came into effect during the reign of Queen Anne.",
@@ -621,7 +635,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "hist-a03",
     "status": "verified",
     "check": {
       "source": {
@@ -629,10 +642,12 @@
         "quote": "form a Union Parliament which would sit at Westminster from 1707",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-a03",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "chapter": "history",
     "topic": "Elizabeth I and the Armada",
     "style": "single",
     "question": "During whose reign did the English navy defeat the Spanish Armada?",
@@ -661,7 +676,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "hist-a04",
     "status": "verified",
     "check": {
       "source": {
@@ -669,10 +683,12 @@
         "quote": "the English navy scored a great victory over the Spanish invasion fleet",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-a04",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "chapter": "history",
     "topic": "Victorian era",
     "style": "single",
     "question": "In 1877, which additional title did Queen Victoria take?",
@@ -701,7 +717,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "hist-a05",
     "status": "verified",
     "check": {
       "source": {
@@ -709,10 +724,12 @@
         "quote": "in 1877 Victoria became Empress of India under the Royal Titles Act",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-a05",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "chapter": "history",
     "topic": "Victorian era",
     "style": "truefalse",
     "question": "Queen Victoria married Prince Albert in 1840.",
@@ -739,7 +756,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "hist-a06",
     "status": "verified",
     "check": {
       "source": {
@@ -747,10 +763,12 @@
         "quote": "Prince Albert , whom she married in 1840.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-a06",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "chapter": "history",
     "topic": "Civil War and Cromwell",
     "style": "single",
     "question": "Outside which London building was King Charles I beheaded?",
@@ -779,7 +797,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "hist-a07",
     "status": "verified",
     "check": {
       "source": {
@@ -787,10 +804,12 @@
         "quote": "Charles was beheaded on a scaffold outside the Banqueting House in Whitehall, London.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-a07",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "chapter": "history",
     "topic": "The Restoration",
     "study": "",
     "style": "single",
@@ -820,7 +839,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "hist-a08",
     "status": "verified",
     "check": {
       "source": {
@@ -828,10 +846,12 @@
         "quote": "in 1660 he was invited back to London and restored to his father's throne.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-a08",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "chapter": "history",
     "topic": "Elizabeth I",
     "style": "truefalse",
     "question": "Elizabeth I became queen after the death of her half-sister, Mary I.",
@@ -858,7 +878,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "hist-a09",
     "status": "verified",
     "check": {
       "source": {
@@ -866,10 +885,12 @@
         "quote": "Elizabeth succeeded to the throne on her half-sister's death in November 1558.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-a09",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "chapter": "history",
     "topic": "Glorious Revolution and Bill of Rights 1689",
     "style": "single",
     "question": "After the Glorious Revolution and the Bill of Rights, which religion did the sovereign have to swear in the coronation oath to maintain?",
@@ -898,7 +919,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "hist-a10",
     "status": "verified",
     "check": {
       "source": {
@@ -906,10 +926,12 @@
         "quote": "The Sovereign was required in his coronation oath to swear to maintain the Protestant religion.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-a10",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "chapter": "society",
     "topic": "British architecture",
     "style": "single",
     "question": "Which architect is best known for designing St Paul's Cathedral in London?",
@@ -938,7 +960,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-d01",
     "status": "verified",
     "check": {
       "source": {
@@ -946,10 +967,12 @@
         "quote": "His own view was that St. Paul's Cathedral was his",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-d01",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "chapter": "society",
     "topic": "UK geography",
     "style": "single",
     "question": "What is the highest mountain in the United Kingdom?",
@@ -978,7 +1001,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-d02",
     "status": "verified",
     "check": {
       "source": {
@@ -986,10 +1008,12 @@
         "quote": "first blind man to climb Britain’s highest mountain",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-d02",
+    "chapter": "what-is-uk",
+    "category": "uk-nations"
   },
   {
-    "chapter": "society",
     "topic": "Arts and culture",
     "style": "single",
     "question": "In which English county did William Shakespeare grow up, in the town of Stratford-upon-Avon?",
@@ -1018,7 +1042,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-d03",
     "status": "verified",
     "check": {
       "source": {
@@ -1026,10 +1049,12 @@
         "quote": "born 1564 in Stratford-upon-Avon, Warwickshire, is England's most famous playwright",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-d03",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "chapter": "society",
     "topic": "Patron saints",
     "style": "single",
     "question": "Which saint is the patron saint of Wales, remembered each year on 1 March?",
@@ -1058,7 +1083,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-d04",
     "status": "verified",
     "check": {
       "source": {
@@ -1066,10 +1090,12 @@
         "quote": "is celebrated every year on 1 March in honour of St David, the patron saint of Wales",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-d04",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "chapter": "society",
     "topic": "Patron saints",
     "style": "single",
     "question": "On which date is St George's Day, honouring the patron saint of England?",
@@ -1098,7 +1124,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-d05",
     "status": "verified",
     "check": {
       "source": {
@@ -1106,10 +1131,12 @@
         "quote": "The feast day of St George, patron saint of England, is celebrated on 23 April every year.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-d05",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "chapter": "society",
     "topic": "Remembrance",
     "style": "truefalse",
     "question": "Remembrance Sunday is held in November, on a Sunday close to Armistice Day (11 November).",
@@ -1136,7 +1163,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-d08",
     "status": "verified",
     "check": {
       "source": {
@@ -1144,10 +1170,12 @@
         "quote": "National Service of Remembrance: Sunday 9 November 2025",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-d08",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "chapter": "society",
     "topic": "Religion and festivals",
     "style": "multi2",
     "question": "Which TWO of these groups celebrate Diwali, the Festival of Lights?",
@@ -1177,7 +1205,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-d10",
     "status": "verified",
     "check": {
       "source": {
@@ -1185,11 +1212,12 @@
         "quote": "The annual festival is celebrated by Hindus, Jains and Sikhs around the world",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-d10",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "gov-e01",
-    "chapter": "government",
     "topic": "Indictable offences",
     "style": "multi2",
     "question": "Which TWO of these offences must always be passed to the Crown Court?",
@@ -1226,11 +1254,12 @@
         "quote": "Magistrates’ courts always pass the most serious crimes to the Crown Court, for example: murder rape robbery",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-e01",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "id": "gov-e02",
-    "chapter": "government",
     "topic": "Legal adviser in magistrates' court",
     "style": "single",
     "question": "Magistrates do not need legal qualifications. Who advises them on the law during a hearing?",
@@ -1266,11 +1295,12 @@
         "quote": "As magistrates do not need to have legal qualifications, they are advised in court on matters of law, practice and procedure.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-e02",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "id": "gov-e03",
-    "chapter": "government",
     "topic": "Crown Dependencies and the UK government",
     "style": "single",
     "question": "Which of these does the UK government look after for the Crown Dependencies?",
@@ -1306,11 +1336,12 @@
         "quote": "The United Kingdom Government is responsible for the defence and international relations of the Island.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-e03",
+    "chapter": "what-is-uk",
+    "category": "crown-dependencies"
   },
   {
-    "id": "gov-e05",
-    "chapter": "government",
     "topic": "What magistrates hear",
     "style": "multi2",
     "question": "Which TWO kinds of case can magistrates hear?",
@@ -1347,11 +1378,12 @@
         "quote": "They can hear cases in the criminal court, the family court, or both.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-e05",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "id": "gov-e06",
-    "chapter": "government",
     "topic": "Where criminal cases begin",
     "style": "truefalse",
     "question": "Almost all criminal cases start in a magistrates' court.",
@@ -1385,11 +1417,12 @@
         "quote": "Almost all cases start in the Magistrates’ court.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-e06",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "id": "gov-e07",
-    "chapter": "government",
     "topic": "UK Supreme Court",
     "style": "single",
     "question": "The UK Supreme Court is the final court of appeal for criminal cases from which parts of the UK?",
@@ -1425,11 +1458,12 @@
         "quote": "final court of appeal in the UK for civil cases, and for criminal cases from England, Wales and Northern Ireland.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-e07",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "id": "gov-e08",
-    "chapter": "government",
     "topic": "Who hears magistrates' court cases",
     "style": "multi2",
     "question": "Which TWO can hear a case in a magistrates' court?",
@@ -1466,11 +1500,12 @@
         "quote": "Cases are either heard by two or three magistrates or by a District Judge.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-e08",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "id": "gov-e09",
-    "chapter": "government",
     "topic": "Sentencing in the Crown Court",
     "style": "single",
     "question": "In a Crown Court trial, who decides the sentence if the defendant is found guilty?",
@@ -1506,11 +1541,12 @@
         "quote": "If the jury decides that the defendant is guilty, the judge will consider an appropriate sentence.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-e09",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "id": "val-e01",
-    "chapter": "values",
     "topic": "Diwali meaning",
     "style": "single",
     "question": "Diwali, the Festival of Lights, represents the triumph of what?",
@@ -1546,11 +1582,12 @@
         "quote": "represents the triumph of good over evil",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-e01",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "val-e02",
-    "chapter": "values",
     "topic": "Diwali's other name",
     "style": "truefalse",
     "question": "Diwali is also known as the Festival of Lights.",
@@ -1584,11 +1621,12 @@
         "quote": "Diwali, also known as the Festival of Lights",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-e02",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "uk-e01",
-    "chapter": "what-is-uk",
     "topic": "St David's Day date",
     "style": "single",
     "question": "On which date is St David's Day, the national day of Wales, celebrated?",
@@ -1624,11 +1662,12 @@
         "quote": "is celebrated every year on 1 March in honour of St David, the patron saint of Wales.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-e01",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "uk-e02",
-    "chapter": "what-is-uk",
     "topic": "National Service of Remembrance",
     "style": "single",
     "question": "Where is the National Service of Remembrance held each year on Remembrance Sunday?",
@@ -1664,11 +1703,12 @@
         "quote": "the National Service of Remembrance will be held at the Cenotaph on Whitehall, London.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-e02",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "uk-e03",
-    "chapter": "what-is-uk",
     "topic": "First Union Flag",
     "style": "single",
     "question": "The first Union Flag, created in 1606, combined the flags of which two countries?",
@@ -1704,11 +1744,12 @@
         "quote": "it was combined with the cross of St Andrew in 1606.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-e03",
+    "chapter": "what-is-uk",
+    "category": "union-flag"
   },
   {
-    "id": "hist-f01",
-    "chapter": "history",
     "topic": "Battle of Hastings",
     "style": "single",
     "question": "After which 1066 battle did the Normans begin to govern England?",
@@ -1744,11 +1785,12 @@
         "quote": "defeated King Harold II at the battle of Hastings on 14th October 1066",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-f01",
+    "chapter": "history",
+    "category": "middle-ages"
   },
   {
-    "id": "hist-f02",
-    "chapter": "history",
     "topic": "Edward VIII abdication",
     "style": "truefalse",
     "question": "Edward VIII was never crowned, because he abdicated before his coronation could take place.",
@@ -1782,11 +1824,12 @@
         "quote": "Edward was never crowned; his reign lasted only 325 days.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-f02",
+    "chapter": "history",
+    "category": "twentieth-century"
   },
   {
-    "id": "hist-f03",
-    "chapter": "history",
     "topic": "Hanoverian succession",
     "style": "single",
     "question": "Under which law did George, Elector of Hanover, inherit the British throne in 1714?",
@@ -1822,11 +1865,12 @@
         "quote": "inherited the throne under the Act of Settlement of 1701",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-f03",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-f04",
-    "chapter": "history",
     "topic": "Edward VI",
     "style": "single",
     "question": "How old was Edward VI when he became king after the death of his father, Henry VIII?",
@@ -1862,11 +1906,12 @@
         "quote": "Edward VI became king at the age of nine upon the death of his father, Henry VIII",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-f04",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-f05",
-    "chapter": "history",
     "topic": "William and Mary",
     "style": "single",
     "question": "In 1689, on what basis were William and Mary offered the throne?",
@@ -1902,11 +1947,12 @@
         "quote": "were offered the throne as joint monarchs",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-f05",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-f06",
-    "chapter": "history",
     "topic": "Henry VIII title",
     "style": "single",
     "question": "In 1521, which title did the Pope give to Henry VIII?",
@@ -1942,11 +1988,12 @@
         "quote": "in 1521 Henry was given the title 'Defender of the Faith' by the Pope",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-f06",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-f07",
-    "chapter": "history",
     "topic": "George III",
     "style": "single",
     "question": "Which monarch is widely remembered for losing the American colonies?",
@@ -1982,11 +2029,12 @@
         "quote": "George III is widely remembered for two things: losing the American colonies and going mad.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-f07",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-f08",
-    "chapter": "history",
     "topic": "Edward VII",
     "style": "truefalse",
     "question": "Edward VII was the eldest son of Queen Victoria and Prince Albert.",
@@ -2020,11 +2068,12 @@
         "quote": "the eldest son and second child of Queen Victoria and Prince Albert",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-f08",
+    "chapter": "history",
+    "category": "twentieth-century"
   },
   {
-    "id": "hist-f09",
-    "chapter": "history",
     "topic": "Charles II disasters",
     "style": "multi2",
     "question": "Which TWO disasters struck London during the reign of Charles II?",
@@ -2061,11 +2110,12 @@
         "quote": "The Great Plague in 1665 and the Great Fire of London the following year overshadowed his reign.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-f09",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-f10",
-    "chapter": "history",
     "topic": "Mary I",
     "style": "multi2",
     "question": "Which TWO things did Mary I do as queen?",
@@ -2114,11 +2164,12 @@
         "quote": "began the slow reintroduction of monastic orders",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-f10",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-f11",
-    "chapter": "history",
     "topic": "George II",
     "style": "single",
     "question": "Which monarch was the last British sovereign to fight alongside his soldiers in battle, at Dettingen?",
@@ -2154,11 +2205,12 @@
         "quote": "was the last British sovereign to fight alongside his soldiers, at the Battle of Dettingen in 1743",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-f11",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-f12",
-    "chapter": "history",
     "topic": "Henry VII marriage",
     "style": "single",
     "question": "Henry VII's marriage to Elizabeth of York united which two royal houses?",
@@ -2194,11 +2246,12 @@
         "quote": "thus uniting the Houses of York and Lancaster",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-f12",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "soc-f02",
-    "chapter": "society",
     "topic": "Remembrance Sunday time",
     "style": "single",
     "question": "At what time does the National Service of Remembrance at the Cenotaph start?",
@@ -2234,11 +2287,12 @@
         "quote": "Starting at 11am, the service will commemorate",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-f02",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "soc-f03",
-    "chapter": "society",
     "topic": "Diwali meaning",
     "style": "single",
     "question": "What does the festival of Diwali represent?",
@@ -2274,11 +2328,12 @@
         "quote": "signifies the spiritual victory of good over evil",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-f03",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "soc-f04",
-    "chapter": "society",
     "topic": "Diwali length",
     "style": "truefalse",
     "question": "Diwali celebrations typically last for five days.",
@@ -2312,11 +2367,12 @@
         "quote": "a culmination of a five day celebration",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-f04",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "soc-f06",
-    "chapter": "society",
     "topic": "Charles Darwin",
     "style": "multi2",
     "question": "Which TWO of these are linked to Charles Darwin?",
@@ -2359,11 +2415,12 @@
         "quote": "finally published in 1859 as On the Origin of Species",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-f06",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
-    "id": "soc-f07",
-    "chapter": "society",
     "topic": "Isambard Kingdom Brunel",
     "style": "multi2",
     "question": "Which TWO projects did Isambard Kingdom Brunel design or engineer?",
@@ -2406,11 +2463,12 @@
         "quote": "best known as the designer of the Clifton suspension bridge near Bristol and engineer of the Great Western Railway",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-f07",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
-    "id": "soc-f08",
-    "chapter": "society",
     "topic": "Magistrates' courts",
     "style": "truefalse",
     "question": "Almost all criminal cases in England and Wales begin in a magistrates' court.",
@@ -2444,11 +2502,12 @@
         "quote": "Almost all criminal cases begin in a magistrates’ court.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-f08",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "id": "uk-f02",
-    "chapter": "what-is-uk",
     "topic": "Crown Dependencies defence",
     "style": "single",
     "question": "Which government is responsible for the defence of the Crown Dependencies?",
@@ -2484,11 +2543,12 @@
         "quote": "The United Kingdom Government is responsible for the defence and international relations of the Island.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-f02",
+    "chapter": "what-is-uk",
+    "category": "crown-dependencies"
   },
   {
-    "id": "uk-f04",
-    "chapter": "what-is-uk",
     "topic": "Lieutenant Governor",
     "style": "single",
     "question": "Who is the Crown's personal representative in each Crown Dependency?",
@@ -2524,11 +2584,12 @@
         "quote": "The Crown's personal representative is the Lieutenant Governor",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-f04",
+    "chapter": "what-is-uk",
+    "category": "crown-dependencies"
   },
   {
-    "id": "uk-f05",
-    "chapter": "what-is-uk",
     "topic": "St Patrick",
     "style": "single",
     "question": "In Northern Ireland, whose saint's day is marked on 17 March?",
@@ -2564,11 +2625,12 @@
         "quote": "17 March, 23 April and 30 November for St Patrick",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-f05",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "gov-j01",
-    "chapter": "government",
     "topic": "Constitution and monarchy",
     "style": "single",
     "question": "In the UK's constitutional monarchy, which body holds the ability to make and pass legislation?",
@@ -2604,11 +2666,12 @@
         "quote": "the ability to make and pass legislation resides with an elected Parliament",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-j01",
+    "chapter": "government",
+    "category": "democracy"
   },
   {
-    "id": "gov-j02",
-    "chapter": "government",
     "topic": "Parliament",
     "style": "multi2",
     "question": "The State Opening of Parliament brings together the three elements of the legislature. Which TWO of these are among them, alongside the Sovereign?",
@@ -2645,11 +2708,12 @@
         "quote": "the House of Lords, the House of Commons and the Sovereign",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-j02",
+    "chapter": "government",
+    "category": "democracy"
   },
   {
-    "id": "gov-j03",
-    "chapter": "government",
     "topic": "Prime Minister and Cabinet",
     "style": "truefalse",
     "question": "In the UK, the monarch leads the government, supported by the Cabinet and ministers.",
@@ -2683,11 +2747,12 @@
         "quote": "the Prime Minister leads the government with the support of the Cabinet and ministers",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-j03",
+    "chapter": "government",
+    "category": "democracy"
   },
   {
-    "id": "gov-j06",
-    "chapter": "government",
     "topic": "Courts",
     "style": "single",
     "question": "By what everyday name is the Central Criminal Court better known?",
@@ -2723,11 +2788,12 @@
         "quote": "the Central Criminal Court, more commonly known as the Old Bailey",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-j06",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "id": "gov-j07",
-    "chapter": "government",
     "topic": "Courts (juries)",
     "style": "truefalse",
     "question": "A Crown Court jury is made up of 9 members of the public.",
@@ -2761,11 +2827,12 @@
         "quote": "The jury is made up of 12 members of the public.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-j07",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "id": "gov-j09",
-    "chapter": "government",
     "topic": "Criminal vs civil law",
     "style": "single",
     "question": "Which organisation usually decides to prosecute someone for an alleged crime in England and Wales?",
@@ -2801,11 +2868,12 @@
         "quote": "usually the Crown Prosecution Service, to prosecute someone for an alleged crime",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-j09",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "id": "gov-j14",
-    "chapter": "government",
     "topic": "Citizen roles (volunteering)",
     "style": "multi2",
     "question": "Which TWO statements about magistrates are correct?",
@@ -2842,11 +2910,12 @@
         "quote": "The role is unpaid and many magistrates are employed alongside their role.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-j14",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "id": "gov-j15",
-    "chapter": "government",
     "topic": "Courts (family)",
     "style": "multi2",
     "question": "Which TWO things can magistrates in a family court do?",
@@ -2889,11 +2958,12 @@
         "quote": "enforce child maintenance orders and help prevent domestic abuse",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-j15",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "id": "gov-j16",
-    "chapter": "government",
     "topic": "Courts (appeals)",
     "style": "single",
     "question": "Which court hears appeals against Crown Court convictions and sentences?",
@@ -2929,11 +2999,12 @@
         "quote": "Appeals from the Crown Court are heard by the Court of Appeal (Criminal Division).",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-j16",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "id": "gov-j17",
-    "chapter": "government",
     "topic": "Devolved parliaments",
     "style": "single",
     "question": "In which year did a referendum in Scotland vote in favour of a new Scottish Parliament?",
@@ -2969,11 +3040,12 @@
         "quote": "In 1997 there was a referendum where the Scottish people voted for Scotland to have a Parliament again.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-j17",
+    "chapter": "government",
+    "category": "devolved"
   },
   {
-    "id": "gov-j18",
-    "chapter": "government",
     "topic": "Devolved parliaments",
     "style": "single",
     "question": "In which year did the original Parliament of Scotland close, when a Parliament of Great Britain was created at Westminster?",
@@ -3009,11 +3081,12 @@
         "quote": "the Parliament of Scotland was closed and a Parliament of Great Britain was created, at Westminster in London",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-j18",
+    "chapter": "government",
+    "category": "devolved"
   },
   {
-    "id": "gov-j19",
-    "chapter": "government",
     "topic": "Devolved parliaments",
     "style": "single",
     "question": "Which body can pass laws on matters that are devolved to Scotland?",
@@ -3049,7 +3122,10 @@
         "quote": "The Scottish Parliament can pass laws on matters devolved to Scotland.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-j19",
+    "chapter": "government",
+    "category": "devolved"
   },
   {
     "topic": "Painters",
@@ -3080,8 +3156,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-i03",
-    "chapter": "society",
     "status": "verified",
     "check": {
       "source": {
@@ -3089,7 +3163,10 @@
         "quote": "John Constable was born on 11 June 1776 in East Bergholt in Suffolk",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-i03",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
     "topic": "Science and inventions",
@@ -3120,8 +3197,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-i04",
-    "chapter": "society",
     "status": "verified",
     "check": {
       "source": {
@@ -3129,7 +3204,10 @@
         "quote": "he discovered the laws of gravity and motion and invented calculus",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-i04",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
     "topic": "Science and inventions",
@@ -3160,8 +3238,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-i06",
-    "chapter": "society",
     "status": "verified",
     "check": {
       "source": {
@@ -3169,7 +3245,10 @@
         "quote": "best known for his discovery of penicillin",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-i06",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
     "topic": "Bank holidays and traditions",
@@ -3200,8 +3279,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-i08",
-    "chapter": "society",
     "status": "verified",
     "check": {
       "source": {
@@ -3209,7 +3286,10 @@
         "quote": "On the second Sunday of each November, The King leads the nation in remembering",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-i08",
+    "chapter": "society",
+    "category": "customs"
   },
   {
     "topic": "Science and inventions",
@@ -3240,8 +3320,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-i09",
-    "chapter": "society",
     "status": "verified",
     "check": {
       "source": {
@@ -3249,7 +3327,10 @@
         "quote": "the pioneer of smallpox vaccination and the father of immunology",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-i09",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
     "topic": "Architects",
@@ -3280,8 +3361,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-i10",
-    "chapter": "society",
     "status": "verified",
     "check": {
       "source": {
@@ -3289,7 +3368,10 @@
         "quote": "Isambard had begun working with his father on the ground-breaking Thames Tunnel between Rotherhithe and Wapping",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-i10",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
     "topic": "Bank holidays and traditions",
@@ -3320,8 +3402,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-i12",
-    "chapter": "society",
     "status": "verified",
     "check": {
       "source": {
@@ -3329,7 +3409,10 @@
         "quote": "The iconic red poppy, worn by members of the Royal Family and millions of others each November",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-i12",
+    "chapter": "society",
+    "category": "customs"
   },
   {
     "topic": "Science and inventions",
@@ -3360,8 +3443,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-i13",
-    "chapter": "society",
     "status": "verified",
     "check": {
       "source": {
@@ -3369,7 +3450,10 @@
         "quote": "He died at Down House on 19th April 1882.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-i13",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
     "topic": "Science and inventions",
@@ -3400,8 +3484,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-i14",
-    "chapter": "society",
     "status": "verified",
     "check": {
       "source": {
@@ -3409,7 +3491,10 @@
         "quote": "\"The Origin of Species by natural selection\" was published in 1859",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-i14",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
     "topic": "Science and inventions",
@@ -3440,8 +3525,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-i15",
-    "chapter": "society",
     "status": "verified",
     "check": {
       "source": {
@@ -3449,7 +3532,10 @@
         "quote": "Newton enrolled at Trinity College, Cambridge.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-i15",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
     "topic": "Science and inventions",
@@ -3478,8 +3564,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-i17",
-    "chapter": "society",
     "status": "verified",
     "check": {
       "source": {
@@ -3487,7 +3571,10 @@
         "quote": "Charles Robert Darwin was born in Shrewsbury, Shropshire",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-i17",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
     "topic": "Science and inventions",
@@ -3516,8 +3603,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-i18",
-    "chapter": "society",
     "status": "verified",
     "check": {
       "source": {
@@ -3525,7 +3610,10 @@
         "quote": "Newton was born prematurely on Christmas morning, in Woolsthorpe, Lincolnshire",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-i18",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
     "topic": "Architects",
@@ -3554,8 +3642,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-i19",
-    "chapter": "society",
     "status": "verified",
     "check": {
       "source": {
@@ -3563,7 +3649,10 @@
         "quote": "In 1833, Brunel was appointed as chief engineer of the Great Western Railway.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-i19",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
     "topic": "Patron saints",
@@ -3592,8 +3681,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-i20",
-    "chapter": "society",
     "status": "verified",
     "check": {
       "source": {
@@ -3601,7 +3688,10 @@
         "quote": "in honour of St David, the patron saint of Wales",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-i20",
+    "chapter": "society",
+    "category": "customs"
   },
   {
     "topic": "Patron saints",
@@ -3639,8 +3729,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-i24",
-    "chapter": "society",
     "status": "verified",
     "check": {
       "source": {
@@ -3648,7 +3736,10 @@
         "quote": "St Andrew is the Patron Saint of Scotland",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-i24",
+    "chapter": "society",
+    "category": "customs"
   },
   {
     "topic": "Bank holidays and traditions",
@@ -3686,8 +3777,6 @@
         "accessed": "2026-12-03"
       }
     ],
-    "id": "soc-i25",
-    "chapter": "society",
     "status": "verified",
     "check": {
       "source": {
@@ -3695,11 +3784,12 @@
         "quote": "11:00: National two-minute silence marked by the firing of guns from King’s Troop on Horse Guards Parade.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-i25",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "uk-g01",
-    "chapter": "what-is-uk",
     "topic": "patron saints",
     "style": "single",
     "question": "Which saint is the patron saint of Scotland?",
@@ -3735,11 +3825,12 @@
         "quote": "St Andrew is the Patron Saint of Scotland",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-g01",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "uk-g02",
-    "chapter": "what-is-uk",
     "topic": "geography",
     "style": "single",
     "question": "Which mountain is described as the highest in Britain?",
@@ -3775,11 +3866,12 @@
         "quote": "Spectacular views of Britain's highest mountain",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-g02",
+    "chapter": "what-is-uk",
+    "category": "uk-nations"
   },
   {
-    "id": "uk-g03",
-    "chapter": "what-is-uk",
     "topic": "Great Britain",
     "style": "single",
     "question": "The Acts of Union 1707 joined the kingdoms of Scotland and England under what name?",
@@ -3815,11 +3907,12 @@
         "quote": "merged with the Kingdom of England under the Acts of Union 1707 to form the Kingdom of Great Britain",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-g03",
+    "chapter": "what-is-uk",
+    "category": "uk-nations"
   },
   {
-    "id": "uk-g04",
-    "chapter": "what-is-uk",
     "topic": "Crown Dependencies",
     "style": "single",
     "question": "Which UK government department manages the UK's constitutional relationship with the Crown Dependencies?",
@@ -3855,11 +3948,12 @@
         "quote": "The Ministry of Justice manages the UK’s constitutional relationship with the Crown Dependencies.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-g04",
+    "chapter": "what-is-uk",
+    "category": "crown-dependencies"
   },
   {
-    "id": "uk-g05",
-    "chapter": "what-is-uk",
     "topic": "Union Flag",
     "style": "truefalse",
     "question": "True or False: The present design of the Union Flag dates from 1801.",
@@ -3893,11 +3987,12 @@
         "quote": "When the present design was made official in 1801",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-g05",
+    "chapter": "what-is-uk",
+    "category": "union-flag"
   },
   {
-    "id": "uk-g06",
-    "chapter": "what-is-uk",
     "topic": "Union of the Crowns",
     "style": "truefalse",
     "question": "True or False: The Union of the Crowns, which brought Scotland and England under one monarch, took place in 1707.",
@@ -3931,11 +4026,12 @@
         "quote": "James I who originated the first union in 1603",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-g06",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "uk-g08",
-    "chapter": "what-is-uk",
     "topic": "Crown Dependencies",
     "style": "multi2",
     "question": "Which TWO of these islands belong to the Bailiwick of Guernsey?",
@@ -3972,11 +4068,12 @@
         "quote": "The Bailiwick of Guernsey is comprised of the Islands of Guernsey, Alderney, Sark, and Herm.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-g08",
+    "chapter": "what-is-uk",
+    "category": "crown-dependencies"
   },
   {
-    "id": "uk-g10",
-    "chapter": "what-is-uk",
     "topic": "Union Flag",
     "style": "single",
     "question": "Which UK government department issues the guidance on days when the Union Flag must be flown on government buildings?",
@@ -4012,11 +4109,12 @@
         "quote": "decided by the Department for Culture, Media and Sport",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-g10",
+    "chapter": "what-is-uk",
+    "category": "union-flag"
   },
   {
-    "id": "val-g01",
-    "chapter": "values",
     "topic": "community life",
     "style": "truefalse",
     "question": "True or False: Magistrates in England and Wales are unpaid volunteers who hear cases in their local community.",
@@ -4050,11 +4148,12 @@
         "quote": "The role is unpaid and many magistrates are employed alongside their role.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-g01",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "id": "val-g02",
-    "chapter": "values",
     "topic": "fair trial",
     "style": "single",
     "question": "How many magistrates usually hear a case together in a magistrates' court?",
@@ -4090,11 +4189,12 @@
         "quote": "by a panel of three Magistrates or by a District Judge",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-g02",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "id": "val-g07",
-    "chapter": "values",
     "topic": "rule of law",
     "style": "multi2",
     "question": "Which TWO of these crimes must a magistrates' court pass on to the Crown Court?",
@@ -4131,11 +4231,12 @@
         "quote": "Indictable-only offences, such as murder, manslaughter, rape and robbery. These must be heard at a Crown Court.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-g07",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "id": "val-g08",
-    "chapter": "values",
     "topic": "rule of law",
     "style": "multi2",
     "question": "Which TWO of these are punishments that magistrates can give?",
@@ -4172,11 +4273,12 @@
         "quote": "they can impose fines, community penalties (including unpaid work or addiction rehabilitation)",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-g08",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "id": "val-g11",
-    "chapter": "values",
     "topic": "democracy",
     "style": "truefalse",
     "question": "True or False: In the UK's constitutional monarchy, the Sovereign makes and passes laws without needing Parliament.",
@@ -4210,11 +4312,12 @@
         "quote": "the ability to make and pass legislation resides with an elected Parliament",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-g11",
+    "chapter": "government",
+    "category": "democracy"
   },
   {
-    "id": "val-g12",
-    "chapter": "values",
     "topic": "tolerance of faiths",
     "style": "single",
     "question": "Over how many days does the Diwali celebration typically extend?",
@@ -4250,11 +4353,12 @@
         "quote": "a culmination of a five day celebration",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-g12",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "val-g15",
-    "chapter": "values",
     "topic": "fair trial",
     "style": "single",
     "question": "What is a judge responsible for during a Crown Court trial?",
@@ -4290,11 +4394,12 @@
         "quote": "the judge is responsible for ensuring the trial is conducted fairly",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-g15",
+    "chapter": "government",
+    "category": "courts-law"
   },
   {
-    "id": "hist-h01",
-    "chapter": "history",
     "topic": "Norman Conquest",
     "style": "single",
     "question": "In which year did William, Duke of Normandy, win the Battle of Hastings?",
@@ -4330,11 +4435,12 @@
         "quote": "the Battle of Hastings in 1066",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-h01",
+    "chapter": "history",
+    "category": "middle-ages"
   },
   {
-    "id": "hist-h02",
-    "chapter": "history",
     "topic": "Tudors",
     "style": "single",
     "question": "Which Spanish king launched the Armada against England in the reign of Elizabeth I?",
@@ -4370,11 +4476,12 @@
         "quote": "The Spanish Armada was intended to overthrow the Queen and re-establish Roman Catholicism by conquest, as Philip II believed",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-h02",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-h03",
-    "chapter": "history",
     "topic": "Union of the Crowns",
     "style": "single",
     "question": "Who became king of England after Elizabeth I died in 1603?",
@@ -4410,11 +4517,12 @@
         "quote": "James VI of Scotland was Elizabeth's successor and became James I of England.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-h03",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-h06",
-    "chapter": "history",
     "topic": "Abolition of the slave trade",
     "style": "single",
     "question": "In which year was the British transatlantic slave trade abolished?",
@@ -4450,11 +4558,12 @@
         "quote": "In 1807, the slave trade was finally abolished",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-h06",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-h08",
-    "chapter": "history",
     "topic": "Glorious Revolution",
     "style": "single",
     "question": "In 1688, William of Orange accepted an invitation to come to England and replace which king?",
@@ -4490,11 +4599,12 @@
         "quote": "in 1688 they called on William to come to England and march against James",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-h08",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-h11",
-    "chapter": "history",
     "topic": "Mary I",
     "style": "single",
     "question": "Which Tudor queen restored the Pope's authority in England and persecuted Protestants?",
@@ -4530,11 +4640,12 @@
         "quote": "Mary restored papal supremacy in England",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-h11",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-h12",
-    "chapter": "history",
     "topic": "Alfred the Great",
     "style": "single",
     "question": "Which Anglo-Saxon king defeated the Danes at the Battle of Edington in 878?",
@@ -4570,11 +4681,12 @@
         "quote": "In May 878, Alfred's army defeated the Danes at the battle of Edington.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-h12",
+    "chapter": "history",
+    "category": "early-britain"
   },
   {
-    "id": "hist-h14",
-    "chapter": "history",
     "topic": "Edward VIII",
     "style": "single",
     "question": "In which year did King Edward VIII abdicate?",
@@ -4610,11 +4722,12 @@
         "quote": "On 10 December 1936, Edward VIII executed an Instrument of Abdication",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-h14",
+    "chapter": "history",
+    "category": "twentieth-century"
   },
   {
-    "id": "hist-h15",
-    "chapter": "history",
     "topic": "Queen Victoria",
     "style": "single",
     "question": "Which British monarch was proclaimed Empress of India in 1877?",
@@ -4650,11 +4763,12 @@
         "quote": "in 1877 Victoria became Empress of India under the Royal Titles Act",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-h15",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-h17",
-    "chapter": "history",
     "topic": "Samuel Pepys",
     "style": "truefalse",
     "question": "Samuel Pepys wrote about the Great Fire of London in his diary.",
@@ -4688,11 +4802,12 @@
         "quote": "the plague of 1665, the Great Fire of London and Charles II's coronation",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-h17",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-h19",
-    "chapter": "history",
     "topic": "Charles I",
     "style": "truefalse",
     "question": "King Charles II was executed in 1649.",
@@ -4726,11 +4841,12 @@
         "quote": "before his father was beheaded on 30th January 1649",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-h19",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-h20",
-    "chapter": "history",
     "topic": "William Wallace",
     "style": "truefalse",
     "question": "Robert the Bruce led the Scots to victory over the English at the Battle of Stirling Bridge in 1297.",
@@ -4764,11 +4880,12 @@
         "quote": "In September 1297, Wallace defeated a much larger English force at the Battle of Stirling Bridge.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-h20",
+    "chapter": "history",
+    "category": "middle-ages"
   },
   {
-    "id": "hist-h22",
-    "chapter": "history",
     "topic": "Henry VIII",
     "style": "multi2",
     "question": "Which TWO of these are linked to the reign of Henry VIII?",
@@ -4805,11 +4922,12 @@
         "quote": "an Act of Supremacy (1534) which recognised that the king was 'the only supreme head of the Church of England",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-h22",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-h23",
-    "chapter": "history",
     "topic": "Isaac Newton",
     "style": "multi2",
     "question": "Which TWO are linked to Isaac Newton?",
@@ -4846,11 +4964,12 @@
         "quote": "the invention of the reflecting telescope (1668), and his revelation in his Principia",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-h23",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
-    "id": "hist-h24",
-    "chapter": "history",
     "topic": "1066",
     "style": "multi2",
     "question": "Which TWO events took place in England in 1066?",
@@ -4887,11 +5006,12 @@
         "quote": "William was crowned on Christmas Day 1066 in Westminster Abbey.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-h24",
+    "chapter": "history",
+    "category": "middle-ages"
   },
   {
-    "id": "val-k01",
-    "chapter": "values",
     "topic": "Freedom of belief and religion",
     "style": "single",
     "question": "According to government guidance on British values, what is true of the freedom to hold other faiths and beliefs?",
@@ -4927,11 +5047,12 @@
         "quote": "an understanding that the freedom to hold other faiths and beliefs is protected in law",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-k01",
+    "chapter": "values",
+    "category": "core-values"
   },
   {
-    "id": "val-k02",
-    "chapter": "values",
     "topic": "Right to a fair hearing and appeal",
     "style": "single",
     "question": "Which of these is described as the most obvious way that judges are held accountable for their decisions?",
@@ -4967,11 +5088,12 @@
         "quote": "The most obvious way judges are accountable is through people's right to appeal any judicial decision",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-k02",
+    "chapter": "values",
+    "category": "core-values"
   },
   {
-    "id": "val-k04",
-    "chapter": "values",
     "topic": "Tolerance of different faiths and beliefs",
     "style": "truefalse",
     "question": "True or False: A government message for Diwali said the festival reminds us that the UK is home to a broad mix of different faiths and traditions.",
@@ -5005,10 +5127,12 @@
         "quote": "our country is home to a broad mix of different faiths and traditions",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-k04",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "uk-l02",
     "topic": "Union Flag days",
     "style": "multi2",
     "question": "Which TWO of these are designated days for flying the Union Flag on UK government buildings?",
@@ -5024,7 +5148,6 @@
     ],
     "difficulty": 2,
     "explanation": "The government list includes Remembrance Day and the birthday of the monarch. Burns Night and Trafalgar Day are not on it.",
-    "chapter": "what-is-uk",
     "sources": [
       {
         "url": "https://www.gov.uk/guidance/designated-days-for-union-flag-flying",
@@ -5046,10 +5169,12 @@
         "quote": "8 November: Remembrance Day (second Sunday in November)",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-l02",
+    "chapter": "what-is-uk",
+    "category": "union-flag"
   },
   {
-    "id": "uk-l03",
     "topic": "Crown Dependencies",
     "style": "truefalse",
     "question": "True or False: The Crown Dependencies have their own legislative assemblies and their own legal systems.",
@@ -5062,7 +5187,6 @@
     ],
     "difficulty": 1,
     "explanation": "Jersey, Guernsey and the Isle of Man each run their own affairs through their own assemblies and legal systems, although they are not part of the UK.",
-    "chapter": "what-is-uk",
     "sources": [
       {
         "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
@@ -5084,10 +5208,12 @@
         "quote": "they have their own directly elected legislative assemblies, administrative, fiscal and legal systems and courts of law",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-l03",
+    "chapter": "what-is-uk",
+    "category": "crown-dependencies"
   },
   {
-    "id": "uk-l04",
     "topic": "Crown Dependencies and the Privy Council",
     "style": "single",
     "question": "In the Crown Dependencies, through which body does the Crown act to make sure the islands are well governed?",
@@ -5102,7 +5228,6 @@
     ],
     "difficulty": 2,
     "explanation": "The Crown acts through the Privy Council, which also passes Isle of Man laws where power has not been handed to the Lieutenant Governor.",
-    "chapter": "what-is-uk",
     "sources": [
       {
         "url": "https://www.gov.uk/government/publications/crown-dependencies-jersey-guernsey-and-the-isle-of-man",
@@ -5124,10 +5249,12 @@
         "quote": "The Crown, acting through the Privy Council, is ultimately responsible for ensuring their good government.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-l04",
+    "chapter": "what-is-uk",
+    "category": "crown-dependencies"
   },
   {
-    "id": "uk-l05",
     "topic": "Union Flag",
     "style": "truefalse",
     "question": "True or False: The Union Flag, also called the Union Jack, is the national flag of the United Kingdom.",
@@ -5140,7 +5267,6 @@
     ],
     "difficulty": 1,
     "explanation": "The Union Flag, often called the Union Jack, is the UK's national flag.",
-    "chapter": "what-is-uk",
     "sources": [
       {
         "url": "https://www.royal.uk/union-jack",
@@ -5162,10 +5288,12 @@
         "quote": "The Union Flag, or Union Jack, is the national flag of the United Kingdom.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-l05",
+    "chapter": "what-is-uk",
+    "category": "union-flag"
   },
   {
-    "id": "uk-l06",
     "topic": "Commonwealth Day",
     "style": "single",
     "question": "When is Commonwealth Day marked each year?",
@@ -5180,7 +5308,6 @@
     ],
     "difficulty": 2,
     "explanation": "Commonwealth Day falls on the second Monday in March, and it is one of the days when the Union Flag is flown on government buildings.",
-    "chapter": "what-is-uk",
     "sources": [
       {
         "url": "https://www.royal.uk/the-commonwealth",
@@ -5202,10 +5329,12 @@
         "quote": "Commonwealth Day has been celebrated throughout the Commonwealth on the second Monday in March.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-l06",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "uk-l07",
     "topic": "Monarch's official birthday",
     "style": "single",
     "question": "In which month is the monarch's Official Birthday marked, with the Trooping the Colour parade?",
@@ -5220,7 +5349,6 @@
     ],
     "difficulty": 2,
     "explanation": "The Official Birthday is celebrated in June, when the Trooping the Colour parade takes place. It is separate from the monarch's actual birthday.",
-    "chapter": "what-is-uk",
     "sources": [
       {
         "url": "https://www.royal.uk/trooping-colour",
@@ -5242,10 +5370,12 @@
         "quote": "each June in a great display of military precision, horsemanship and fanfare to mark the Sovereign's official birthday",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-l07",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "gov-l01",
     "topic": "Devolution Acts",
     "style": "multi2",
     "question": "Which TWO Acts of the UK Parliament set up devolved legislatures in 1998?",
@@ -5261,7 +5391,6 @@
     ],
     "difficulty": 2,
     "explanation": "In 1998 the UK Parliament passed devolution Acts including the Scotland Act and the Northern Ireland Act. The Acts of Union and the Reform Act are much older and did not create devolved bodies.",
-    "chapter": "government",
     "sources": [
       {
         "url": "https://www.gov.uk/government/publications/devolution-guidance-for-civil-servants/devolution-guidance-for-civil-servants",
@@ -5283,10 +5412,12 @@
         "quote": "the Scotland Act 1998; the Northern Ireland Act 1998; and the Government of Wales Act 1998",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-l01",
+    "chapter": "government",
+    "category": "devolved"
   },
   {
-    "id": "gov-l02",
     "topic": "Scottish Parliament and Government",
     "style": "truefalse",
     "question": "True or False: The Scottish Parliament and the Scottish Government are the same organisation.",
@@ -5299,7 +5430,6 @@
     ],
     "difficulty": 2,
     "explanation": "They are separate bodies. The Parliament passes laws on devolved matters, while the Scottish Government is the executive that runs devolved policy.",
-    "chapter": "government",
     "sources": [
       {
         "url": "https://www.parliament.scot/about/how-parliament-works",
@@ -5321,11 +5451,12 @@
         "quote": "The Scottish Parliament and the Scottish Government are separate organisations with different remits.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-l02",
+    "chapter": "government",
+    "category": "devolved"
   },
   {
-    "id": "hist-m01",
-    "chapter": "history",
     "topic": "Alfred the Great",
     "style": "single",
     "question": "In 870, the Danes attacked the last Anglo-Saxon kingdom still independent of Viking rule. Which kingdom was it?",
@@ -5361,11 +5492,12 @@
         "quote": "in 870 the Danes attacked the only remaining independent Anglo-Saxon kingdom, Wessex",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m01",
+    "chapter": "history",
+    "category": "early-britain"
   },
   {
-    "id": "hist-m02",
-    "chapter": "history",
     "topic": "Alfred the Great",
     "style": "multi2",
     "question": "Which TWO things did Alfred the Great do to protect his kingdom from Danish raiders?",
@@ -5408,11 +5540,12 @@
         "quote": "this network of burhs with strongpoints on the main river routes was such that no part of Wessex was more than 20 miles",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m02",
+    "chapter": "history",
+    "category": "early-britain"
   },
   {
-    "id": "hist-m03",
-    "chapter": "history",
     "topic": "Norman England",
     "style": "single",
     "question": "Which king ordered the great survey of land and wealth in England that led to the Domesday Book of 1086?",
@@ -5448,11 +5581,12 @@
         "quote": "Domesday Book of 1086, which still exists today.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m03",
+    "chapter": "history",
+    "category": "middle-ages"
   },
   {
-    "id": "hist-m04",
-    "chapter": "history",
     "topic": "Tudors",
     "style": "single",
     "question": "After Henry VIII died, his young son Edward VI was too young to rule. Which of Edward's uncles became Protector?",
@@ -5488,11 +5622,12 @@
         "quote": "Edward Seymour, Earl of Hertford and soon to be Duke of Somerset, the new King's eldest uncle, became Protector",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m04",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-m05",
-    "chapter": "history",
     "topic": "Tudors",
     "style": "truefalse",
     "question": "Edward VI died of tuberculosis in 1553.",
@@ -5526,11 +5661,12 @@
         "quote": "on his death from tuberculosis in 1553, Jane assumed the throne",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m05",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-m06",
-    "chapter": "history",
     "topic": "Tudors",
     "style": "single",
     "question": "Whom had the dying Edward VI chosen as his heir, in place of his half-sister Mary?",
@@ -5566,11 +5702,12 @@
         "quote": "Edward accepted Jane as his heir",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m06",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-m07",
-    "chapter": "history",
     "topic": "Tudors",
     "style": "single",
     "question": "In 1558, during the reign of Mary I, England lost its last remaining possession in France. Which town was it?",
@@ -5606,11 +5743,12 @@
         "quote": "was captured by the French in 1558",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m07",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-m08",
-    "chapter": "history",
     "topic": "Tudors",
     "style": "single",
     "question": "Henry VIII became heir to the throne after the death, in 1502, of which member of his family?",
@@ -5646,11 +5784,12 @@
         "quote": "He became heir to the throne on the death of his elder brother, Prince Arthur, in 1502",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m08",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-m09",
-    "chapter": "history",
     "topic": "Tudors",
     "style": "truefalse",
     "question": "Elizabeth I's mother, Anne Boleyn, was Henry VIII's third wife.",
@@ -5684,11 +5823,12 @@
         "quote": "the daughter of Henry VIII and his second wife, Anne Boleyn",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m09",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-m10",
-    "chapter": "history",
     "topic": "Tudors",
     "style": "multi2",
     "question": "Which TWO statements about Anne Boleyn are correct?",
@@ -5737,11 +5877,12 @@
         "quote": "was crowned queen in Westminster Abbey by Thomas Cranmer on Whit Sunday 1st June 1533",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m10",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-m11",
-    "chapter": "history",
     "topic": "Tudors",
     "style": "multi2",
     "question": "Which TWO events happened during the reign of Elizabeth I?",
@@ -5784,11 +5925,12 @@
         "quote": "Mary was tried, found guilty and executed in 1587",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m11",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-m12",
-    "chapter": "history",
     "topic": "Tudors",
     "style": "single",
     "question": "The English colony of Virginia was named in honour of which monarch?",
@@ -5824,11 +5966,12 @@
         "quote": "The colony of Virginia in America was named after the \"Virgin Queen\".",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m12",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-m13",
-    "chapter": "history",
     "topic": "Stuarts",
     "style": "single",
     "question": "During whose reign did the Gunpowder Plot of 1605 take place?",
@@ -5864,11 +6007,12 @@
         "quote": "the Gunpowder Plot in James I's reign",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m13",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-m14",
-    "chapter": "history",
     "topic": "Stuarts",
     "style": "multi2",
     "question": "Which TWO statements about Charles II in 1651 are correct?",
@@ -5911,11 +6055,12 @@
         "quote": "On 1 January 1651, the Scots crowned Charles II at Scone",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m14",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-m15",
-    "chapter": "history",
     "topic": "Stuarts",
     "style": "single",
     "question": "Who became monarch when William III died in 1702?",
@@ -5951,11 +6096,12 @@
         "quote": "his sister-in-law, Anne",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m15",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-m16",
-    "chapter": "history",
     "topic": "Stuarts",
     "style": "single",
     "question": "From which illness did Queen Mary II, joint monarch with William III, die in 1694?",
@@ -5991,11 +6137,12 @@
         "quote": "She died of smallpox in 1694",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m16",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-m17",
-    "chapter": "history",
     "topic": "Georgian Britain",
     "style": "single",
     "question": "In 1760, George III succeeded to the throne. Which king was his grandfather and predecessor?",
@@ -6031,11 +6178,12 @@
         "quote": "succeeding his grandfather, George II, in 1760",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m17",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-m18",
-    "chapter": "history",
     "topic": "Georgian Britain",
     "style": "single",
     "question": "Why was George IV made Prince Regent in 1811?",
@@ -6071,11 +6219,12 @@
         "quote": "as a result of the illness of his father, George III",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m18",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-m19",
-    "chapter": "history",
     "topic": "Napoleonic Wars",
     "style": "truefalse",
     "question": "The Battle of Trafalgar, at which Admiral Nelson died, took place in 1815.",
@@ -6109,11 +6258,12 @@
         "quote": "at the Battle of Trafalgar in 1805",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m19",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-m20",
-    "chapter": "history",
     "topic": "Napoleonic Wars",
     "style": "single",
     "question": "In which year did the Duke of Wellington defeat Napoleon at the Battle of Waterloo?",
@@ -6149,11 +6299,12 @@
         "quote": "1815 - Waterloo",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m20",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-m21",
-    "chapter": "history",
     "topic": "19th century",
     "style": "truefalse",
     "question": "The Slavery Abolition Act, which freed slaves across the British empire, became law in 1807.",
@@ -6187,11 +6338,12 @@
         "quote": "It was not until 1833 that an act was passed giving freedom to all slaves in the British empire.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m21",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-m22",
-    "chapter": "history",
     "topic": "Victorian Britain",
     "style": "single",
     "question": "Victoria became queen in 1837 on the death of which king?",
@@ -6227,11 +6379,12 @@
         "quote": "Victoria succeeded her uncle William IV, just weeks after her 18th birthday.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m22",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-m23",
-    "chapter": "history",
     "topic": "Victorian Britain",
     "style": "single",
     "question": "Who was Queen Victoria's first prime minister, who guided her in the early years of her reign?",
@@ -6267,11 +6420,12 @@
         "quote": "The young Queen was charmed by her first prime minister, Lord Melbourne",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m23",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-m26",
-    "chapter": "history",
     "topic": "19th century",
     "style": "single",
     "question": "Before becoming king in 1830, William IV spent his early career in which service?",
@@ -6307,11 +6461,12 @@
         "quote": "At the age of 13, William became a midshipman and began a career in the Royal Navy.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m26",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-m27",
-    "chapter": "history",
     "topic": "Stuarts",
     "style": "multi2",
     "question": "Which TWO statements about William III are correct?",
@@ -6360,11 +6515,12 @@
         "quote": "He was the son of Princess Mary, daughter of Charles I",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m27",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-m28",
-    "chapter": "history",
     "topic": "20th century",
     "style": "multi2",
     "question": "Which TWO statements about Edward VII are correct?",
@@ -6407,11 +6563,12 @@
         "quote": "the King was forced to postpone it until 9 August, owing to an attack of appendicitis",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m28",
+    "chapter": "history",
+    "category": "twentieth-century"
   },
   {
-    "id": "hist-m29",
-    "chapter": "history",
     "topic": "20th century",
     "style": "truefalse",
     "question": "Edward VIII married Wallis Simpson in France in 1937.",
@@ -6445,11 +6602,12 @@
         "quote": "married Wallis Simpson in a ceremony in France",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m29",
+    "chapter": "history",
+    "category": "twentieth-century"
   },
   {
-    "id": "hist-m30",
-    "chapter": "history",
     "topic": "20th century",
     "style": "single",
     "question": "Which British prime minister led the country to victory against Nazi Germany in the Second World War?",
@@ -6485,11 +6643,12 @@
         "quote": "led the country to victory against Nazi Germany and the Axis powers in World War Two",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-m30",
+    "chapter": "history",
+    "category": "twentieth-century"
   },
   {
-    "id": "soc-n01",
-    "chapter": "society",
     "topic": "Painters",
     "style": "single",
     "question": "In which London gallery does John Constable's painting The Hay Wain hang?",
@@ -6525,11 +6684,12 @@
         "quote": "John Constable | The Hay Wain | NG1207 | National Gallery, London",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n01",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-n02",
-    "chapter": "society",
     "topic": "Painters",
     "style": "single",
     "question": "John Constable often visited and painted in which English cathedral city?",
@@ -6565,11 +6725,12 @@
         "quote": "He also frequently painted in Salisbury, Brighton and Hampstead",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n02",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-n03",
-    "chapter": "society",
     "topic": "Painters",
     "style": "single",
     "question": "In which year did John Constable finally become a full Royal Academician?",
@@ -6605,11 +6766,12 @@
         "quote": "The following year he was belatedly elected to full membership of the Royal Academy.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n03",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-n04",
-    "chapter": "society",
     "topic": "Painters",
     "style": "single",
     "question": "Constable's paintings had a strong influence on artists in which country?",
@@ -6645,11 +6807,12 @@
         "quote": "Constable had a profound influence on French Romantic artists.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n04",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-n05",
-    "chapter": "society",
     "topic": "Painters",
     "style": "single",
     "question": "Why did John Constable rent a house for his family at Hampstead, in north London?",
@@ -6685,11 +6848,12 @@
         "quote": "because of his wife's ill health, Constable rented a house for his family at Hampstead",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n05",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-n06",
-    "chapter": "society",
     "topic": "Painters",
     "style": "single",
     "question": "In which year did the painter John Constable die?",
@@ -6725,11 +6889,12 @@
         "quote": "Constable died in London on 31 March 1837.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n06",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-n07",
-    "chapter": "society",
     "topic": "Theatre",
     "style": "single",
     "question": "Which acting company built the Globe Theatre in 1599 and counted William Shakespeare among its managing partners?",
@@ -6765,11 +6930,12 @@
         "quote": "the Globe Theatre, which was erected in 1599 by the Lord Chamberlain's Men",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n07",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-n08",
-    "chapter": "society",
     "topic": "Palaces",
     "style": "single",
     "question": "Which monarch moved into Buckingham Palace after coming to the throne in 1837 and made it her official London residence?",
@@ -6805,11 +6971,12 @@
         "quote": "Queen Victoria was the first sovereign to take up residence in July 1837",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n08",
+    "chapter": "society",
+    "category": "places"
   },
   {
-    "id": "soc-n09",
-    "chapter": "society",
     "topic": "Palaces",
     "style": "single",
     "question": "Where did Queen Victoria die in January 1901?",
@@ -6845,11 +7012,12 @@
         "quote": "Victoria died at Osborne House on the Isle of Wight, on 22 January 1901",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n09",
+    "chapter": "society",
+    "category": "places"
   },
   {
-    "id": "soc-n10",
-    "chapter": "society",
     "topic": "Palaces",
     "style": "single",
     "question": "Which Scottish estate did Queen Victoria and Prince Albert buy, building a new castle there in the 1850s?",
@@ -6885,11 +7053,12 @@
         "quote": "The couple bought Balmoral in Scotland and from 1853 to 1856 Albert supervised the building of a new neo-Gothic castle",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n10",
+    "chapter": "society",
+    "category": "places"
   },
   {
-    "id": "soc-n11",
-    "chapter": "society",
     "topic": "Palaces",
     "style": "single",
     "question": "In which London palace was King Edward VII born in 1841?",
@@ -6925,11 +7094,12 @@
         "quote": "Prince Albert Edward was born at Buckingham Palace on 9 November 1841",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n11",
+    "chapter": "society",
+    "category": "places"
   },
   {
-    "id": "soc-n12",
-    "chapter": "society",
     "topic": "Castles",
     "style": "single",
     "question": "Which Scottish castle was the childhood home of Mary, Queen of Scots?",
@@ -6965,11 +7135,12 @@
         "quote": "Mary Queen of Scots, lived in the Royal Palace as a child",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n12",
+    "chapter": "society",
+    "category": "places"
   },
   {
-    "id": "soc-n13",
-    "chapter": "society",
     "topic": "Castles",
     "style": "single",
     "question": "Which Scottish king added the Great Hall at Stirling Castle around 1503?",
@@ -7005,11 +7176,12 @@
         "quote": "Great Hall – added by James IV around 1503",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n13",
+    "chapter": "society",
+    "category": "places"
   },
   {
-    "id": "soc-n14",
-    "chapter": "society",
     "topic": "Castles",
     "style": "single",
     "question": "Which English king was the father of Margaret Tudor, who married King James IV of Scotland?",
@@ -7045,11 +7217,12 @@
         "quote": "his queen, Margaret Tudor, daughter of Henry VII of England",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n14",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "soc-n16",
-    "chapter": "society",
     "topic": "Cathedrals and churches",
     "style": "single",
     "question": "St George's Chapel at Windsor is a 'Royal Peculiar'. What does that mean?",
@@ -7085,11 +7258,12 @@
         "quote": "owes its allegiance directly to the Sovereign",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n16",
+    "chapter": "society",
+    "category": "places"
   },
   {
-    "id": "soc-n17",
-    "chapter": "society",
     "topic": "Famous Britons",
     "style": "single",
     "question": "By which nickname is the nurse Florence Nightingale remembered?",
@@ -7125,11 +7299,12 @@
         "quote": "Florence Nightingale was so much more than the lady with the lamp.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n17",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
-    "id": "soc-n18",
-    "chapter": "society",
     "topic": "Famous Britons",
     "style": "single",
     "question": "After Prince Albert died in 1861, what did Queen Victoria do for the rest of her life?",
@@ -7165,11 +7340,12 @@
         "quote": "For the rest of her reign she wore black.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n18",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "soc-n19",
-    "chapter": "society",
     "topic": "Painters",
     "style": "truefalse",
     "question": "John Constable made many studies of the clouds above Hampstead Heath.",
@@ -7203,11 +7379,12 @@
         "quote": "making numerous studies of the clouds over the Heath",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n19",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-n20",
-    "chapter": "society",
     "topic": "Theatre",
     "style": "truefalse",
     "question": "William Shakespeare died in 1616.",
@@ -7241,11 +7418,12 @@
         "quote": "He died on 23 April 1616 at the age of 52",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n20",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-n21",
-    "chapter": "society",
     "topic": "Castles",
     "style": "truefalse",
     "question": "Work on the Tower of London began in the Norman period.",
@@ -7279,11 +7457,12 @@
         "quote": "a start was made on the Tower of London",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n21",
+    "chapter": "society",
+    "category": "places"
   },
   {
-    "id": "soc-n23",
-    "chapter": "society",
     "topic": "National days",
     "style": "truefalse",
     "question": "Commonwealth Day is celebrated on the second Friday in March.",
@@ -7317,11 +7496,12 @@
         "quote": "celebrated throughout the Commonwealth on the second Monday in March",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n23",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "soc-n24",
-    "chapter": "society",
     "topic": "Famous Britons",
     "style": "truefalse",
     "question": "The American colony of Virginia was named in honour of Mary I.",
@@ -7355,11 +7535,12 @@
         "quote": "The colony of Virginia in America was named after the",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n24",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "soc-n26",
-    "chapter": "society",
     "topic": "Cathedrals and churches",
     "style": "multi2",
     "question": "Which TWO of these monarchs are buried in St George's Chapel, Windsor?",
@@ -7402,11 +7583,12 @@
         "quote": "Henry VIII, Charles I, George III, George IV, William IV",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n26",
+    "chapter": "society",
+    "category": "places"
   },
   {
-    "id": "soc-n27",
-    "chapter": "society",
     "topic": "Palaces",
     "style": "multi2",
     "question": "Which TWO of these monarchs were born at Greenwich?",
@@ -7455,11 +7637,12 @@
         "quote": "was born at Greenwich Palace on 28th June 1491",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n27",
+    "chapter": "society",
+    "category": "places"
   },
   {
-    "id": "soc-n28",
-    "chapter": "society",
     "topic": "Painters",
     "style": "multi2",
     "question": "Which TWO statements about John Constable are correct?",
@@ -7508,11 +7691,12 @@
         "quote": "They married in 1816, despite opposition from her family, and eventually had seven children.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n28",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-n29",
-    "chapter": "society",
     "topic": "Theatre",
     "style": "multi2",
     "question": "Which TWO statements about William Shakespeare are correct?",
@@ -7561,11 +7745,12 @@
         "quote": "rebuild it on the south bank of the River Thames, renaming it The Globe.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n29",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-n30",
-    "chapter": "society",
     "topic": "Palaces",
     "style": "multi2",
     "question": "Which TWO statements about Queen Victoria are correct?",
@@ -7614,11 +7799,12 @@
         "quote": "Victoria was born at Kensington Palace, London, on 24 May 1819.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-n30",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "val-o01",
-    "chapter": "values",
     "topic": "Equality law",
     "style": "single",
     "question": "Which law brought together existing equality legislation and protects people from discrimination?",
@@ -7654,11 +7840,12 @@
         "quote": "The Equality Act 2010 brought together existing equality legislation.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-o01",
+    "chapter": "values",
+    "category": "equality-rights"
   },
   {
-    "id": "val-o02",
-    "chapter": "values",
     "topic": "Protected characteristics",
     "style": "single",
     "question": "What does equality law call personal features such as age, disability and race, which people must not be treated unfairly because of?",
@@ -7694,11 +7881,12 @@
         "quote": "These are called ‘protected characteristics’.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-o02",
+    "chapter": "values",
+    "category": "equality-rights"
   },
   {
-    "id": "val-o03",
-    "chapter": "values",
     "topic": "Protected characteristics",
     "style": "single",
     "question": "Which of these is a protected characteristic under UK equality law?",
@@ -7734,11 +7922,12 @@
         "quote": "gender reassignment",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-o03",
+    "chapter": "values",
+    "category": "equality-rights"
   },
   {
-    "id": "val-o05",
-    "chapter": "values",
     "topic": "Protected characteristics",
     "style": "truefalse",
     "question": "True or False: Being married or in a civil partnership is a protected characteristic.",
@@ -7772,11 +7961,12 @@
         "quote": "being married or in a civil partnership",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-o05",
+    "chapter": "values",
+    "category": "equality-rights"
   },
   {
-    "id": "val-o06",
-    "chapter": "values",
     "topic": "Protected characteristics",
     "style": "truefalse",
     "question": "True or False: Supporting a particular football club is one of the protected characteristics in equality law.",
@@ -7810,11 +8000,12 @@
         "quote": "These are called ‘protected characteristics’.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-o06",
+    "chapter": "values",
+    "category": "equality-rights"
   },
   {
-    "id": "val-o07",
-    "chapter": "values",
     "topic": "Protected characteristics",
     "style": "multi2",
     "question": "Which TWO of these are protected characteristics under equality law?",
@@ -7851,11 +8042,12 @@
         "quote": "being pregnant or on maternity leave",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-o07",
+    "chapter": "values",
+    "category": "equality-rights"
   },
   {
-    "id": "val-o08",
-    "chapter": "values",
     "topic": "Rule of law",
     "style": "single",
     "question": "Under the rule of law, how should people be treated in the eyes of the law?",
@@ -7891,11 +8083,12 @@
         "quote": "Everyone is treated the same under the law.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-o08",
+    "chapter": "values",
+    "category": "core-values"
   },
   {
-    "id": "val-o09",
-    "chapter": "values",
     "topic": "Rule of law",
     "style": "truefalse",
     "question": "True or False: Because they are independent, judges are above the law.",
@@ -7929,11 +8122,12 @@
         "quote": "it is not right to say that judges are above the law.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-o09",
+    "chapter": "values",
+    "category": "core-values"
   },
   {
-    "id": "val-o12",
-    "chapter": "values",
     "topic": "Protected characteristics",
     "style": "truefalse",
     "question": "True or False: Religion or belief is a protected characteristic.",
@@ -7967,11 +8161,12 @@
         "quote": "religion or belief",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-o12",
+    "chapter": "values",
+    "category": "equality-rights"
   },
   {
-    "id": "gov-q01",
-    "chapter": "government",
     "topic": "The Prime Minister and Cabinet",
     "style": "single",
     "question": "Who can the Prime Minister choose as government ministers?",
@@ -8007,11 +8202,12 @@
         "quote": "Ministers are chosen by the Prime Minister from the members of the House of Commons and House of Lords.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-q01",
+    "chapter": "government",
+    "category": "democracy"
   },
   {
-    "id": "gov-q02",
-    "chapter": "government",
     "topic": "The Prime Minister and Cabinet",
     "style": "single",
     "question": "Which government post does the Lord Chancellor also hold today?",
@@ -8047,11 +8243,12 @@
         "quote": "Lord Chancellor and Secretary of State for Justice",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-q02",
+    "chapter": "government",
+    "category": "democracy"
   },
   {
-    "id": "gov-q04",
-    "chapter": "government",
     "topic": "Parliament",
     "style": "single",
     "question": "In which year were the Houses of Parliament destroyed by fire?",
@@ -8087,11 +8284,12 @@
         "quote": "when the Houses of Parliament were destroyed by fire in 1834",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-q04",
+    "chapter": "government",
+    "category": "democracy"
   },
   {
-    "id": "gov-q05",
-    "chapter": "government",
     "topic": "The armed forces",
     "style": "single",
     "question": "Where is a gun fired in London to mark the start of the two-minute silence on Remembrance Sunday?",
@@ -8127,11 +8325,12 @@
         "quote": "National two-minute silence marked by the firing of guns from King’s Troop on Horse Guards Parade.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-q05",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "gov-q06",
-    "chapter": "government",
     "topic": "Parliament",
     "style": "multi2",
     "question": "Which TWO parliamentary occasions are days when the Union Flag must be flown on UK government buildings?",
@@ -8168,11 +8367,12 @@
         "quote": "the day of the prorogation of a Session of the Houses of Parliament",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-q06",
+    "chapter": "government",
+    "category": "democracy"
   },
   {
-    "id": "gov-q07",
-    "chapter": "government",
     "topic": "Parliament",
     "style": "truefalse",
     "question": "Charles I dissolved Parliament several times and decided to govern without it.",
@@ -8206,11 +8406,12 @@
         "quote": "The King dissolved Parliament several times and decided to govern without it.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-q07",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "gov-q08",
-    "chapter": "government",
     "topic": "General elections",
     "style": "single",
     "question": "Earl Grey led the push for parliamentary reform in the early 1830s. Which party did he lead?",
@@ -8246,11 +8447,12 @@
         "quote": "Whig leader Earl Grey led the charge for reform.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-q08",
+    "chapter": "government",
+    "category": "democracy"
   },
   {
-    "id": "gov-q09",
-    "chapter": "government",
     "topic": "The Prime Minister and Cabinet",
     "style": "single",
     "question": "Which Prime Minister's government passed the Royal Titles Act that made Queen Victoria Empress of India?",
@@ -8286,11 +8488,12 @@
         "quote": "Victoria became Empress of India under the Royal Titles Act passed by Disraeli's government.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-q09",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "gov-q10",
-    "chapter": "government",
     "topic": "The constitution and monarchy",
     "style": "single",
     "question": "Which anti-monarchy movement grew strong during Queen Victoria's reign?",
@@ -8326,11 +8529,12 @@
         "quote": "to stem a growing republican movement in Britain",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-q10",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "gov-q11",
-    "chapter": "government",
     "topic": "The monarch's role in government",
     "style": "multi2",
     "question": "After Prince Albert died, Queen Victoria withdrew from public life. Which TWO duties did she keep up?",
@@ -8367,11 +8571,12 @@
         "quote": "she never neglected her official Correspondence, and continued to give audiences to her ministers and official visitors",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-q11",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "gov-q12",
-    "chapter": "government",
     "topic": "The Prime Minister and Cabinet",
     "style": "single",
     "question": "Which of Henry VIII's advisers served as Lord Chancellor?",
@@ -8407,11 +8612,12 @@
         "quote": "Thomas Wolsey, an Ipswich butcher's son, who became Lord Chancellor in 1515.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-q12",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-r01",
-    "chapter": "history",
     "topic": "Stuart monarchs",
     "style": "single",
     "question": "Which French princess did King Charles I marry?",
@@ -8447,11 +8653,12 @@
         "quote": "he had married a Roman Catholic, Henrietta Maria of France",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-r01",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-r02",
-    "chapter": "history",
     "topic": "Elizabethan England",
     "style": "multi2",
     "question": "Which TWO of these were leading ministers of Elizabeth I?",
@@ -8488,11 +8695,12 @@
         "quote": "chose her ministers well; these included William Cecil",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-r02",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-r03",
-    "chapter": "history",
     "topic": "Elizabethan England",
     "style": "single",
     "question": "Elizabeth I said she did not want to \"make windows into men's souls\". What did she ask of her subjects in religion?",
@@ -8528,11 +8736,12 @@
         "quote": "she asked for outward uniformity",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-r03",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-r04",
-    "chapter": "history",
     "topic": "Elizabethan England",
     "style": "single",
     "question": "What name was given to the regional tours that Elizabeth I made around her kingdom?",
@@ -8568,11 +8777,12 @@
         "quote": "touring the country in regional visits known as 'progresses'",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-r04",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-r05",
-    "chapter": "history",
     "topic": "Tudor monarchs",
     "style": "truefalse",
     "question": "Elizabeth I was the last Tudor monarch.",
@@ -8606,11 +8816,12 @@
         "quote": "Elizabeth I - the last Tudor",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-r05",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-r06",
-    "chapter": "history",
     "topic": "Stuart monarchs",
     "style": "multi2",
     "question": "Which TWO statements about Queen Anne are correct?",
@@ -8659,11 +8870,12 @@
         "quote": "She married Prince George of Denmark",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-r06",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-r07",
-    "chapter": "history",
     "topic": "Hanoverian monarchs",
     "style": "single",
     "question": "Which language did King George I, the first Hanoverian king, speak only a little?",
@@ -8699,11 +8911,12 @@
         "quote": "George I spoke German and French and a little English",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-r07",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-r08",
-    "chapter": "history",
     "topic": "Hanoverian monarchs",
     "style": "single",
     "question": "During the reign of George I, a Jacobite rising in 1715 aimed to put the son of which former king on the throne?",
@@ -8739,11 +8952,12 @@
         "quote": "James Stuart, Roman Catholic son of James II, who landed in Scotland in 1715",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-r08",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-r09",
-    "chapter": "history",
     "topic": "Hanoverian monarchs",
     "style": "single",
     "question": "Who was the father of King George III?",
@@ -8779,11 +8993,12 @@
         "quote": "the eldest son of Frederick, Prince of Wales",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-r09",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-r10",
-    "chapter": "history",
     "topic": "Hanoverian monarchs",
     "style": "multi2",
     "question": "Which TWO statements about King William IV are correct?",
@@ -8832,11 +9047,12 @@
         "quote": "William married Princess Adelaide of Saxe-Meiningen in 1818, but their children died in infancy",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-r10",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-r12",
-    "chapter": "history",
     "topic": "Norman Conquest",
     "style": "single",
     "question": "In which Norman town was William the Conqueror buried?",
@@ -8872,11 +9088,12 @@
         "quote": "William was buried in his abbey foundation of St Stephen at Caen",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-r12",
+    "chapter": "history",
+    "category": "middle-ages"
   },
   {
-    "id": "hist-r14",
-    "chapter": "history",
     "topic": "Tudor England",
     "style": "truefalse",
     "question": "Catherine Parr, the last of Henry VIII's six wives, died before him.",
@@ -8910,11 +9127,12 @@
         "quote": "Catherine Parr (who survived Henry to die in 1548)",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-r14",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-r15",
-    "chapter": "history",
     "topic": "Tudor England",
     "style": "single",
     "question": "What was the main change to church services brought in by the Prayer Book of Edward VI's reign?",
@@ -8950,11 +9168,12 @@
         "quote": "The imposition of the Prayer Book (which replaced Latin services with English)",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-r15",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "soc-r01",
-    "chapter": "society",
     "topic": "Architecture",
     "style": "single",
     "question": "Before he became best known as an architect, Christopher Wren was a professor of which subject?",
@@ -8990,11 +9209,12 @@
         "quote": "appointed Professor of Astronomy at Gresham College, London",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-r01",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-r02",
-    "chapter": "society",
     "topic": "Architecture",
     "style": "single",
     "question": "After the Great Fire of London in 1666, how many new city churches did Christopher Wren design?",
@@ -9030,11 +9250,12 @@
         "quote": "Wren designed 51 new churches",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-r02",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-r03",
-    "chapter": "society",
     "topic": "Architecture",
     "style": "truefalse",
     "question": "Sir Christopher Wren is buried in Westminster Abbey.",
@@ -9068,11 +9289,12 @@
         "quote": "St Paul's cathedral where he is buried",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-r03",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-r04",
-    "chapter": "society",
     "topic": "Theatre and literature",
     "style": "single",
     "question": "Roughly how many new plays a year did William Shakespeare write for his acting company?",
@@ -9108,11 +9330,12 @@
         "quote": "he produced roughly two a year until around 1611",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-r04",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-r05",
-    "chapter": "society",
     "topic": "Science",
     "style": "multi2",
     "question": "Which TWO posts did Isaac Newton hold in his later life?",
@@ -9155,11 +9378,12 @@
         "quote": "Newton elected president of the Royal Society",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-r05",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
-    "id": "soc-r08",
-    "chapter": "society",
     "topic": "Science",
     "style": "single",
     "question": "Charles Darwin studied at a university in Scotland before moving to Cambridge. Which one?",
@@ -9195,11 +9419,12 @@
         "quote": "Darwin secured a place at Edinburgh",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-r08",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
-    "id": "soc-r09",
-    "chapter": "society",
     "topic": "Science",
     "style": "truefalse",
     "question": "Charles Darwin is buried in Westminster Abbey.",
@@ -9233,11 +9458,12 @@
         "quote": "is buried in the north aisle of the nave of Westminster Abbey",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-r09",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
-    "id": "soc-r10",
-    "chapter": "society",
     "topic": "Engineering",
     "style": "single",
     "question": "During the Crimean War, Isambard Kingdom Brunel designed a prefabricated version of which building, to be sent to Turkey?",
@@ -9273,11 +9499,12 @@
         "quote": "Brunel was asked by the British Government to make a pre-fabricated hospital",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-r10",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
-    "id": "soc-r11",
-    "chapter": "society",
     "topic": "Engineering",
     "style": "multi2",
     "question": "Which TWO of these ships did Isambard Kingdom Brunel design?",
@@ -9320,11 +9547,12 @@
         "quote": "His achievements include the steamships Great Western",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-r11",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
-    "id": "soc-r12",
-    "chapter": "society",
     "topic": "Art",
     "style": "single",
     "question": "In which year did John Constable first exhibit at the Royal Academy?",
@@ -9360,11 +9588,12 @@
         "quote": "He first exhibited at the Royal Academy in 1802",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-r12",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-r13",
-    "chapter": "society",
     "topic": "Literature and history",
     "style": "single",
     "question": "Besides his famous diary, Samuel Pepys is remembered for helping to reform which service?",
@@ -9400,11 +9629,12 @@
         "quote": "He was responsible for some important naval reforms",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-r13",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "soc-r14",
-    "chapter": "society",
     "topic": "Wales",
     "style": "multi2",
     "question": "Which TWO plants are traditionally worn on St David's Day in Wales?",
@@ -9441,11 +9671,12 @@
         "quote": "to wear either a leek or a daffodil",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-r14",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "soc-r15",
-    "chapter": "society",
     "topic": "Wales",
     "style": "truefalse",
     "question": "St David's Day became a national festival in Wales during the 18th century.",
@@ -9479,11 +9710,12 @@
         "quote": "the day of his birth became a national festival during the 18th century",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-r15",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "uk-p02",
-    "chapter": "what-is-uk",
     "topic": "Capitals of the UK nations",
     "style": "single",
     "question": "Which city is the capital of Scotland?",
@@ -9519,11 +9751,12 @@
         "quote": "With Edinburgh now recognised as Scotland's capital",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-p02",
+    "chapter": "what-is-uk",
+    "category": "uk-nations"
   },
   {
-    "id": "uk-p03",
-    "chapter": "what-is-uk",
     "topic": "Flags and patron saints",
     "style": "truefalse",
     "question": "True or False: England's flag, the cross of St George, is a blue cross on a white background.",
@@ -9557,11 +9790,12 @@
         "quote": "is a red cross on a white ground",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-p03",
+    "chapter": "what-is-uk",
+    "category": "union-flag"
   },
   {
-    "id": "uk-p05",
-    "chapter": "what-is-uk",
     "topic": "Geography of the UK nations",
     "style": "single",
     "question": "The city of St David's, named after Wales's patron saint, lies in which part of Wales?",
@@ -9597,11 +9831,12 @@
         "quote": "westernmost tip of the beautiful Welsh county of Pembrokeshire",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-p05",
+    "chapter": "what-is-uk",
+    "category": "uk-nations"
   },
   {
-    "id": "uk-p06",
-    "chapter": "what-is-uk",
     "topic": "Great Britain, the UK and Ireland",
     "style": "single",
     "question": "Since 1921, which part of the island of Ireland has belonged to the United Kingdom?",
@@ -9637,11 +9872,12 @@
         "quote": "since 1921 only Northern Ireland has been part of the United Kingdom",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-p06",
+    "chapter": "what-is-uk",
+    "category": "uk-nations"
   },
   {
-    "id": "uk-p07",
-    "chapter": "what-is-uk",
     "topic": "The Union Flag",
     "style": "truefalse",
     "question": "True or False: The Union Flag must be flown on UK government buildings on the day Parliament is opened for a new session.",
@@ -9675,11 +9911,12 @@
         "quote": "The day of the opening of a Session of the Houses of Parliament by His Majesty",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-p07",
+    "chapter": "what-is-uk",
+    "category": "union-flag"
   },
   {
-    "id": "uk-p08",
-    "chapter": "what-is-uk",
     "topic": "Welsh traditions",
     "style": "single",
     "question": "What do children in Wales traditionally wear on St David's Day?",
@@ -9715,11 +9952,12 @@
         "quote": "for children to wear the national costume",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-p08",
+    "chapter": "society",
+    "category": "customs"
   },
   {
-    "id": "val-p02",
-    "chapter": "values",
     "topic": "Equality law and protected characteristics",
     "style": "single",
     "question": "What did the Equality Act 2010 do to the many earlier anti-discrimination laws?",
@@ -9755,11 +9993,12 @@
         "quote": "It replaced previous anti-discrimination laws with a single act",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-p02",
+    "chapter": "values",
+    "category": "equality-rights"
   },
   {
-    "id": "val-p03",
-    "chapter": "values",
     "topic": "Rule of law",
     "style": "truefalse",
     "question": "True or False: Under the rule of law in the UK, judges are above the law and do not have to obey it.",
@@ -9793,11 +10032,12 @@
         "quote": "it is not right to say that judges are above the law",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-p03",
+    "chapter": "values",
+    "category": "core-values"
   },
   {
-    "id": "val-s02",
-    "chapter": "values",
     "topic": "Equality law",
     "style": "truefalse",
     "question": "True or False: Sexual orientation is one of the protected characteristics listed in equality law.",
@@ -9831,11 +10071,12 @@
         "quote": "sex sexual orientation These are called ‘protected characteristics’.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-s02",
+    "chapter": "values",
+    "category": "equality-rights"
   },
   {
-    "id": "val-s03",
-    "chapter": "values",
     "topic": "Equality law",
     "style": "multi2",
     "question": "Which TWO of these are covered by \"race\" in the list of protected characteristics?",
@@ -9872,11 +10113,12 @@
         "quote": "race including colour, nationality, ethnic or national origin",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-s03",
+    "chapter": "values",
+    "category": "equality-rights"
   },
   {
-    "id": "val-s04",
-    "chapter": "values",
     "topic": "Rule of law",
     "style": "truefalse",
     "question": "True or False: Under the rule of law, the government is allowed to ignore laws that everyone else must follow.",
@@ -9910,11 +10152,12 @@
         "quote": "Everyone is treated the same under the law.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-s04",
+    "chapter": "values",
+    "category": "core-values"
   },
   {
-    "id": "gov-u01",
-    "chapter": "government",
     "topic": "Union of 1707",
     "style": "single",
     "question": "Which of these did Scotland keep as its own after the Union of 1707?",
@@ -9950,11 +10193,12 @@
         "quote": "both Scotland and Ireland, and later Northern Ireland, retained their own legal systems and traditions under the Acts of Union 1707 and 1800",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-u01",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "gov-u03",
-    "chapter": "government",
     "topic": "Early government: Alfred the Great",
     "style": "single",
     "question": "Which of these did Alfred the Great put in place to help govern his kingdom?",
@@ -9990,11 +10234,12 @@
         "quote": "Alfred established a legal code; he assembled the laws of Offa and other predecessors",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-u03",
+    "chapter": "history",
+    "category": "early-britain"
   },
   {
-    "id": "gov-u04",
-    "chapter": "government",
     "topic": "Prime Ministers: Wellington",
     "style": "single",
     "question": "Which office did the Duke of Wellington hold when his Tory government lost the general election of August 1830?",
@@ -10030,11 +10275,12 @@
         "quote": "1828 - Prime minister",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-u04",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "gov-u05",
-    "chapter": "government",
     "topic": "Prime Ministers: Walpole",
     "style": "single",
     "question": "Robert Walpole took charge of the government after the South Sea Bubble crisis of 1720. Which office is he known for holding?",
@@ -10070,11 +10316,12 @@
         "quote": "known as the first 'Prime Minister'",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "gov-u05",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "uk-t02",
-    "chapter": "what-is-uk",
     "topic": "Crown Dependencies",
     "style": "single",
     "question": "Which of these places is NOT in the Channel Islands?",
@@ -10110,11 +10357,12 @@
         "quote": "the Bailiwicks of Jersey and Guernsey which make up Channel Islands, and the Isle of Man",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-t02",
+    "chapter": "what-is-uk",
+    "category": "crown-dependencies"
   },
   {
-    "id": "uk-t04",
-    "chapter": "what-is-uk",
     "topic": "Union Flag",
     "style": "truefalse",
     "question": "True or False: The Welsh dragon does not appear on the Union Flag because Wales was already united with England when the first Union Flag was created in 1606.",
@@ -10148,11 +10396,12 @@
         "quote": "when the first Union Flag was created in 1606, the Principality of Wales by that time was already united with England",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-t04",
+    "chapter": "what-is-uk",
+    "category": "union-flag"
   },
   {
-    "id": "uk-t05",
-    "chapter": "what-is-uk",
     "topic": "Devolved governments",
     "style": "multi2",
     "question": "Which TWO of these are devolved governments in the UK?",
@@ -10195,11 +10444,12 @@
         "quote": "the Welsh Government",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "uk-t05",
+    "chapter": "government",
+    "category": "devolved"
   },
   {
-    "id": "hist-v01",
-    "chapter": "history",
     "topic": "Norman Conquest",
     "style": "single",
     "question": "Shortly before the Battle of Hastings in 1066, King Harold's army defeated an invading force from which country at Stamford Bridge?",
@@ -10235,11 +10485,12 @@
         "quote": "Having defeated an earlier invasion by the King of Norway at the Battle of Stamford Bridge",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-v01",
+    "chapter": "history",
+    "category": "middle-ages"
   },
   {
-    "id": "hist-v02",
-    "chapter": "history",
     "topic": "Charles I and Parliament",
     "style": "single",
     "question": "Before the English Civil War, what did King Charles I decide to do about Parliament?",
@@ -10275,11 +10526,12 @@
         "quote": "Charles's decision to rule without Parliament was technically within the King's royal prerogative",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-v02",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-v03",
-    "chapter": "history",
     "topic": "English Civil War",
     "style": "single",
     "question": "In which year did civil war break out in England between supporters of Charles I and Parliament?",
@@ -10315,11 +10567,12 @@
         "quote": "and then England (1642-46 and 1648)",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-v03",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-v04",
-    "chapter": "history",
     "topic": "Tudors",
     "style": "single",
     "question": "Which of Henry VIII's wives was the mother of his son, the future Edward VI?",
@@ -10355,11 +10608,12 @@
         "quote": "Henry's third wife Jane Seymour, finally bore him a son, who was later to become Edward VI",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-v04",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-v05",
-    "chapter": "history",
     "topic": "Alfred the Great",
     "style": "single",
     "question": "In 871, King Alfred defeated a Viking army at which battle?",
@@ -10395,11 +10649,12 @@
         "quote": "At the battle of Ashdown in 871, Alfred routed the Viking army",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-v05",
+    "chapter": "history",
+    "category": "early-britain"
   },
   {
-    "id": "hist-v06",
-    "chapter": "history",
     "topic": "Alfred the Great",
     "style": "single",
     "question": "Alfred the Great was a keen scholar. Which language did he learn in his late thirties?",
@@ -10435,11 +10690,12 @@
         "quote": "learnt Latin in his late thirties",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-v06",
+    "chapter": "history",
+    "category": "early-britain"
   },
   {
-    "id": "hist-v07",
-    "chapter": "history",
     "topic": "Danelaw",
     "style": "single",
     "question": "Under the peace made with the Vikings, the area of England under Danish control became known as what?",
@@ -10475,11 +10731,12 @@
         "quote": "later known as the 'Danelaw'",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-v07",
+    "chapter": "history",
+    "category": "early-britain"
   },
   {
-    "id": "hist-v08",
-    "chapter": "history",
     "topic": "Elizabeth I",
     "style": "single",
     "question": "At which palace did Elizabeth I die in March 1603?",
@@ -10515,11 +10772,12 @@
         "quote": "She died at Richmond Palace on 24 March 1603",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-v08",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-v09",
-    "chapter": "history",
     "topic": "Elizabeth I",
     "style": "single",
     "question": "Who was the young courtier, the 2nd Earl of Essex, who enjoyed Elizabeth I's favour in the later part of her reign?",
@@ -10555,11 +10813,12 @@
         "quote": "a young and gallant courtier, Robert Devereux, the 2nd Earl of Essex",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-v09",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-v10",
-    "chapter": "history",
     "topic": "Elizabeth I",
     "style": "truefalse",
     "question": "Elizabeth I never married.",
@@ -10593,11 +10852,12 @@
         "quote": "Elizabeth always refused to marry and provide an heir",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-v10",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-v11",
-    "chapter": "history",
     "topic": "Norman Conquest",
     "style": "truefalse",
     "question": "At the Battle of Hastings, William's forces killed King Edward the Confessor.",
@@ -10631,11 +10891,12 @@
         "quote": "During a Norman assault, Harold was killed",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-v11",
+    "chapter": "history",
+    "category": "middle-ages"
   },
   {
-    "id": "hist-v13",
-    "chapter": "history",
     "topic": "Henry VIII's wives",
     "style": "multi2",
     "question": "Which TWO of Henry VIII's wives were executed?",
@@ -10672,11 +10933,12 @@
         "quote": "Katherine Howard (executed on grounds of adultery in 1542)",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-v13",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-v14",
-    "chapter": "history",
     "topic": "George IV",
     "style": "multi2",
     "question": "Which TWO of these statements about the marriages of George IV are correct?",
@@ -10713,11 +10975,12 @@
         "quote": "He had secretly and illegally married a Roman Catholic, Mrs Fitzherbert, in 1785.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-v14",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-v15",
-    "chapter": "history",
     "topic": "Elizabethan explorers",
     "style": "multi2",
     "question": "Which TWO of these men made voyages of discovery in the reign of Elizabeth I?",
@@ -10754,11 +11017,12 @@
         "quote": "many brave voyages of discovery, including those of Francis Drake, Walter Raleigh and Humphrey Gilbert",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-v15",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "soc-v01",
-    "chapter": "society",
     "topic": "Welsh landmarks",
     "style": "single",
     "question": "At which Welsh castle have ceremonies been held to invest the Prince of Wales, including in 1911 and 1969?",
@@ -10794,11 +11058,12 @@
         "quote": "to mark the investiture of the Prince of Wales at Caernarfon",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-v01",
+    "chapter": "society",
+    "category": "places"
   },
   {
-    "id": "soc-v03",
-    "chapter": "society",
     "topic": "Visual arts",
     "style": "single",
     "question": "Jeremy Deller won which prestigious award for visual artists in 2004?",
@@ -10834,11 +11099,12 @@
         "quote": "Winner: Jeremy Deller",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-v03",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-v04",
-    "chapter": "society",
     "topic": "Architecture and theatre",
     "style": "single",
     "question": "Which architect designed the Queen's House at Greenwich and also collaborated with the playwright Ben Jonson on court masques?",
@@ -10874,11 +11140,12 @@
         "quote": "it was designed by Inigo Jones in the 17th century",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-v04",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-v05",
-    "chapter": "society",
     "topic": "Literature and diaries",
     "style": "single",
     "question": "Which famous diarist attended Charles II's coronation and described the service in his diary?",
@@ -10914,11 +11181,12 @@
         "quote": "the Great Fire of London and Charles II's coronation",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-v05",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-v06",
-    "chapter": "society",
     "topic": "Arts and crafts",
     "style": "single",
     "question": "Grinling Gibbons, who worked with Christopher Wren, was famous as what?",
@@ -10954,11 +11222,12 @@
         "quote": "wood carver Grinling Gibbons",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-v06",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-v07",
-    "chapter": "society",
     "topic": "National parks",
     "style": "single",
     "question": "Northumberland National Park stretches northwards from which Roman monument?",
@@ -10994,11 +11263,12 @@
         "quote": "stretching from Hadrian’s Wall northwards to the Cheviot Hills",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-v07",
+    "chapter": "society",
+    "category": "places"
   },
   {
-    "id": "soc-v09",
-    "chapter": "society",
     "topic": "Painting",
     "style": "single",
     "question": "The landscape painter John Constable married which woman in 1816, after opposition from her father?",
@@ -11034,11 +11304,12 @@
         "quote": "after much opposition from her father, Constable married Maria Bicknell",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-v09",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-v10",
-    "chapter": "society",
     "topic": "Charles Darwin",
     "style": "truefalse",
     "question": "Charles Darwin's grandfather, Erasmus Darwin, was a doctor who also published ideas on evolution.",
@@ -11072,11 +11343,12 @@
         "quote": "Erasmus Darwin (1731-1802) who was a doctor",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-v10",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
-    "id": "soc-v11",
-    "chapter": "society",
     "topic": "Charles Darwin",
     "style": "truefalse",
     "question": "Charles Darwin published The Descent of Man in 1859.",
@@ -11110,11 +11382,12 @@
         "quote": "February 1871 - Darwin publishes",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-v11",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
-    "id": "soc-v13",
-    "chapter": "society",
     "topic": "Architecture",
     "style": "multi2",
     "question": "Which TWO of these buildings are linked to the architect Christopher Wren?",
@@ -11151,11 +11424,12 @@
         "quote": "South Front of Hampton Court Palace",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-v13",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-v14",
-    "chapter": "society",
     "topic": "Literature",
     "style": "multi2",
     "question": "Which TWO of these writers were working in Elizabethan England?",
@@ -11192,11 +11466,12 @@
         "quote": "Shakespeare, Spenser and Marlowe created poetry and drama",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-v14",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "soc-v15",
-    "chapter": "society",
     "topic": "Music",
     "style": "multi2",
     "question": "Which TWO composers worked in Elizabeth I's court and at the Chapel Royal?",
@@ -11233,11 +11508,12 @@
         "quote": "Composers such as William Byrd and Thomas Tallis worked in Elizabeth's court",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-v15",
+    "chapter": "society",
+    "category": "arts-culture"
   },
   {
-    "id": "val-z02",
-    "chapter": "values",
     "topic": "Equality and protected characteristics",
     "style": "single",
     "question": "Equality law makes it unlawful to treat someone unfairly because of which of these personal features?",
@@ -11273,11 +11549,12 @@
         "quote": "It is against the law to discriminate against anyone because of:",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-z02",
+    "chapter": "values",
+    "category": "equality-rights"
   },
   {
-    "id": "val-z03",
-    "chapter": "values",
     "topic": "Equality and protected characteristics",
     "style": "single",
     "question": "The Scottish Government says no one should be denied rights or opportunities because of which of these?",
@@ -11313,11 +11590,12 @@
         "quote": "No one should be denied rights or opportunities because of their gender.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-z03",
+    "chapter": "values",
+    "category": "equality-rights"
   },
   {
-    "id": "val-z04",
-    "chapter": "values",
     "topic": "Tolerance of different faiths and beliefs",
     "style": "single",
     "question": "Government guidance on British values says people with a different faith, or no faith at all, should be treated in which way?",
@@ -11353,11 +11631,12 @@
         "quote": "should be accepted and tolerated, and should not be the cause of prejudicial or discriminatory behaviour",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-z04",
+    "chapter": "values",
+    "category": "core-values"
   },
   {
-    "id": "val-z06",
-    "chapter": "values",
     "topic": "Rule of law and freedoms",
     "style": "multi2",
     "question": "Which TWO freedoms does the rule of law help to protect, according to the government's rule of law campaign?",
@@ -11394,11 +11673,12 @@
         "quote": "it helps ensure you can speak freely, practise your beliefs, and live without unfair treatment.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-z06",
+    "chapter": "values",
+    "category": "core-values"
   },
   {
-    "id": "val-z07",
-    "chapter": "values",
     "topic": "Rule of law and fair trial",
     "style": "single",
     "question": "Under the rule of law, access to justice includes being able to do which of these?",
@@ -11434,11 +11714,12 @@
         "quote": "This includes being able to get legal advice, go to court, and receive a fair hearing.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "val-z07",
+    "chapter": "values",
+    "category": "core-values"
   },
   {
-    "id": "hist-aa01",
-    "chapter": "history",
     "topic": "Battle of Hastings",
     "style": "single",
     "question": "After the Battle of Hastings, William the Conqueror had Battle Abbey built. What marked the spot where King Harold fell?",
@@ -11474,11 +11755,12 @@
         "quote": "The high altar of the church at Battle Abbey reputedly marked the spot where he fell",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa01",
+    "chapter": "history",
+    "category": "middle-ages"
   },
   {
-    "id": "hist-aa02",
-    "chapter": "history",
     "topic": "Victorian royals",
     "style": "single",
     "question": "In 1871, the future Edward VII, then Prince of Wales, became seriously ill but recovered. Which disease did he have?",
@@ -11514,11 +11796,12 @@
         "quote": "her son and heir Edward fell ill with typhoid",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa02",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-aa04",
-    "chapter": "history",
     "topic": "Henry VIII",
     "style": "single",
     "question": "In 1509 Henry VIII married the widow of his elder brother Arthur. Who was she?",
@@ -11554,11 +11837,12 @@
         "quote": "Henry had married his brother's widow, Catherine of Aragon, in 1509.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa04",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-aa05",
-    "chapter": "history",
     "topic": "Queen Anne",
     "style": "single",
     "question": "Which Duke is remembered for his military victories in Europe during the reign of Queen Anne?",
@@ -11594,11 +11878,12 @@
         "quote": "A series of military victories by John Churchill, Duke of Marlborough",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa05",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-aa06",
-    "chapter": "history",
     "topic": "George IV",
     "style": "single",
     "question": "George IV spent lavishly on a seaside pleasure palace, the Royal Pavilion. In which town is it?",
@@ -11634,11 +11919,12 @@
         "quote": "built the Royal Pavilion at Brighton",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa06",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-aa07",
-    "chapter": "history",
     "topic": "Medieval England",
     "style": "single",
     "question": "Thomas Becket, who was murdered in the 12th century, was Archbishop of Canterbury and also held which senior royal office?",
@@ -11674,11 +11960,12 @@
         "quote": "Henry II, who made him his chancellor",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa07",
+    "chapter": "history",
+    "category": "middle-ages"
   },
   {
-    "id": "hist-aa08",
-    "chapter": "history",
     "topic": "Edward VIII",
     "style": "single",
     "question": "Which title was Edward VIII given in 1937, after he had given up the throne?",
@@ -11714,11 +12001,12 @@
         "quote": "In 1937, Edward was created Duke of Windsor",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa08",
+    "chapter": "history",
+    "category": "twentieth-century"
   },
   {
-    "id": "hist-aa10",
-    "chapter": "history",
     "topic": "Alfred the Great",
     "style": "single",
     "question": "After Alfred the Great beat the Danes at Edington in 878, what happened to their king, Guthrum?",
@@ -11754,11 +12042,12 @@
         "quote": "King Guthrum was converted to Christianity with Alfred as godfather",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa10",
+    "chapter": "history",
+    "category": "early-britain"
   },
   {
-    "id": "hist-aa11",
-    "chapter": "history",
     "topic": "Queen Victoria",
     "style": "single",
     "question": "Queen Victoria's father, who died shortly after her birth, held which dukedom?",
@@ -11794,11 +12083,12 @@
         "quote": "She was the only daughter of Edward, Duke of Kent, fourth son of George III.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa11",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-aa12",
-    "chapter": "history",
     "topic": "Shakespeare",
     "style": "single",
     "question": "In which year was the playwright William Shakespeare born in Stratford-upon-Avon?",
@@ -11834,11 +12124,12 @@
         "quote": "baptised a few days later on 26 April 1564",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa12",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-aa15",
-    "chapter": "history",
     "topic": "George III",
     "style": "single",
     "question": "Which of the Hanoverian monarchs was the first to be born in England?",
@@ -11874,11 +12165,12 @@
         "quote": "the first one to be born in England and to use English as his first language",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa15",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-aa16",
-    "chapter": "history",
     "topic": "Tudors",
     "style": "single",
     "question": "In which year was Henry VIII's son, the future Edward VI, born?",
@@ -11914,11 +12206,12 @@
         "quote": "Edward was born at Hampton Court Palace on 12th October 1537",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa16",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-aa17",
-    "chapter": "history",
     "topic": "Alfred the Great",
     "style": "multi2",
     "question": "Which TWO statements about the birth of Alfred the Great are correct?",
@@ -11955,11 +12248,12 @@
         "quote": "Alfred was born at Wantage in Oxfordshire in 849, fourth or fifth son of Aethelwulf, king of the West Saxons.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa17",
+    "chapter": "history",
+    "category": "early-britain"
   },
   {
-    "id": "hist-aa18",
-    "chapter": "history",
     "topic": "Edward VII",
     "style": "multi2",
     "question": "Which TWO statements about the wedding of Edward VII and Princess Alexandra are correct?",
@@ -11996,11 +12290,12 @@
         "quote": "they were married on 10 March 1863 at St George's Chapel, Windsor",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa18",
+    "chapter": "history",
+    "category": "twentieth-century"
   },
   {
-    "id": "hist-aa19",
-    "chapter": "history",
     "topic": "Elizabeth I",
     "style": "multi2",
     "question": "Which TWO nicknames were given to Elizabeth I?",
@@ -12037,11 +12332,12 @@
         "quote": "The Queen herself was often called",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa19",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-aa20",
-    "chapter": "history",
     "topic": "Isaac Newton",
     "style": "multi2",
     "question": "Which TWO statements about the birth of Isaac Newton are correct?",
@@ -12078,11 +12374,12 @@
         "quote": "Newton was born prematurely on Christmas morning, in Woolsthorpe, Lincolnshire.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa20",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
-    "id": "hist-aa22",
-    "chapter": "history",
     "topic": "Charles I",
     "style": "truefalse",
     "question": "During the Civil War, Charles I was held prisoner on the Isle of Man.",
@@ -12116,11 +12413,12 @@
         "quote": "captivity at Carisbrooke Castle on the Isle of Wight",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa22",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "hist-aa23",
-    "chapter": "history",
     "topic": "William IV",
     "style": "truefalse",
     "question": "William IV was the eldest son of George III.",
@@ -12154,11 +12452,12 @@
         "quote": "William IV was the third son of George III and the brother of George IV.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa23",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "hist-aa24",
-    "chapter": "history",
     "topic": "Alfred the Great",
     "style": "truefalse",
     "question": "Alfred the Great was buried in Winchester.",
@@ -12192,11 +12491,12 @@
         "quote": "was buried in Winchester, the burial place of the West Saxon royal family",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa24",
+    "chapter": "history",
+    "category": "early-britain"
   },
   {
-    "id": "hist-aa25",
-    "chapter": "history",
     "topic": "The Normans",
     "style": "truefalse",
     "question": "William the Conqueror married Matilda, the daughter of the Count of Brittany.",
@@ -12230,11 +12530,12 @@
         "quote": "his marriage to Mathilda, daughter of Count Baldwin V of Flanders",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "hist-aa25",
+    "chapter": "history",
+    "category": "middle-ages"
   },
   {
-    "id": "soc-ab01",
-    "chapter": "society",
     "topic": "Charles Darwin",
     "style": "single",
     "question": "In which year did Charles Darwin set sail on HMS Beagle on his voyage around the world?",
@@ -12270,11 +12571,12 @@
         "quote": "1831 - Setting sail around the world",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-ab01",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
-    "id": "soc-ab02",
-    "chapter": "society",
     "topic": "Charles Darwin",
     "style": "single",
     "question": "On his voyage in HMS Beagle, Darwin studied finches, tortoises and mockingbirds on which group of islands?",
@@ -12310,11 +12612,12 @@
         "quote": "Darwin did not have a great eureka moment on the Galapagos. He studied finches",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-ab02",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
-    "id": "soc-ab03",
-    "chapter": "society",
     "topic": "Queen Victoria",
     "style": "single",
     "question": "Victoria became queen in 1837. In which year was she crowned?",
@@ -12350,11 +12653,12 @@
         "quote": "Queen Victoria was crowned on 28th June 1838, aged 19.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-ab03",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "soc-ab04",
-    "chapter": "society",
     "topic": "Isambard Kingdom Brunel",
     "style": "single",
     "question": "Brunel's Royal Albert Bridge, opened shortly before his death, crosses which river at Saltash?",
@@ -12390,11 +12694,12 @@
         "quote": "The Royal Albert Bridge across the Tamar river at Saltash in Devon was opened shortly before his death.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-ab04",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
-    "id": "soc-ab05",
-    "chapter": "society",
     "topic": "Isambard Kingdom Brunel",
     "style": "single",
     "question": "Who was the engineer and inventor father of Isambard Kingdom Brunel?",
@@ -12430,11 +12735,12 @@
         "quote": "Isambard was the son of Sir Marc Isambard Brunel (1769-1849)",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-ab05",
+    "chapter": "history",
+    "category": "science-inventions"
   },
   {
-    "id": "soc-ab06",
-    "chapter": "society",
     "topic": "Elizabeth I and Mary, Queen of Scots",
     "style": "single",
     "question": "Which plot of 1586 linked Mary, Queen of Scots to a conspiracy against Elizabeth I?",
@@ -12470,11 +12776,12 @@
         "quote": "such as the Babington Plot of 1586",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-ab06",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "soc-ab07",
-    "chapter": "society",
     "topic": "William Wilberforce",
     "style": "single",
     "question": "Which future prime minister became a lasting friend of William Wilberforce while Wilberforce studied at Cambridge?",
@@ -12510,11 +12817,12 @@
         "quote": "a lasting friendship with the future prime minister, William Pitt the Younger",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-ab07",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "soc-ab08",
-    "chapter": "society",
     "topic": "Captain James Cook",
     "style": "single",
     "question": "Which botanist sailed with Captain Cook on HMS Endeavour?",
@@ -12550,11 +12858,12 @@
         "quote": "botanist Joseph Banks",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-ab08",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "soc-ab09",
-    "chapter": "society",
     "topic": "Elizabeth I and Mary, Queen of Scots",
     "style": "single",
     "question": "In which year did Mary, Queen of Scots flee to England, where Elizabeth I later held her prisoner?",
@@ -12590,11 +12899,12 @@
         "quote": "who had fled to England in 1568",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-ab09",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "soc-ab11",
-    "chapter": "society",
     "topic": "Elizabeth I and Mary, Queen of Scots",
     "style": "truefalse",
     "question": "Elizabeth I kept Mary, Queen of Scots a prisoner for about 19 years.",
@@ -12628,11 +12938,12 @@
         "quote": "Mary spent 19 years as Elizabeth's prisoner",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-ab11",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "soc-ab12",
-    "chapter": "society",
     "topic": "George I",
     "style": "truefalse",
     "question": "King George I died in 1727 at his palace in London.",
@@ -12666,11 +12977,12 @@
         "quote": "He died on 22nd June 1727 while on a visit to Germany and was buried in Hanover.",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-ab12",
+    "chapter": "history",
+    "category": "global-power"
   },
   {
-    "id": "soc-ab13",
-    "chapter": "society",
     "topic": "Charles I",
     "style": "multi2",
     "question": "Which TWO statements about King Charles I in 1648-1649 are correct?",
@@ -12707,11 +13019,12 @@
         "quote": "The King was buried on 9 February at Windsor, rather than Westminster Abbey",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-ab13",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "soc-ab14",
-    "chapter": "society",
     "topic": "Charles II and James II",
     "style": "multi2",
     "question": "Which TWO statements about the year 1685 are correct?",
@@ -12748,11 +13061,12 @@
         "quote": "Charles died after a stroke in 1685",
         "accessed": "2026-12-03"
       }
-    }
+    },
+    "id": "soc-ab14",
+    "chapter": "history",
+    "category": "tudors-stuarts"
   },
   {
-    "id": "soc-sp01",
-    "chapter": "society",
     "topic": "Sport",
     "style": "single",
     "question": "How many times has London hosted the Olympic Games?",
@@ -12788,11 +13102,12 @@
         "quote": "this year London has the distinction of being the first city in the modern era to host the Games three times.",
         "accessed": "2026-12-05"
       }
-    }
+    },
+    "id": "soc-sp01",
+    "chapter": "society",
+    "category": "sport"
   },
   {
-    "id": "soc-sp02",
-    "chapter": "society",
     "topic": "Sport",
     "style": "truefalse",
     "question": "London was the first city ever to host the Olympic Games three times.",
@@ -12826,11 +13141,12 @@
         "quote": "this year London has the distinction of being the first city in the modern era to host the Games three times.",
         "accessed": "2026-12-05"
       }
-    }
+    },
+    "id": "soc-sp02",
+    "chapter": "society",
+    "category": "sport"
   },
   {
-    "id": "soc-sp03",
-    "chapter": "society",
     "topic": "Sport",
     "style": "single",
     "question": "Where did the Paralympic movement begin?",
@@ -12866,11 +13182,12 @@
         "quote": "Guttmann had organised the very first Stoke Mandeville games, where his patients competed with veterans",
         "accessed": "2026-12-05"
       }
-    }
+    },
+    "id": "soc-sp03",
+    "chapter": "society",
+    "category": "sport"
   },
   {
-    "id": "soc-sp04",
-    "chapter": "society",
     "topic": "Sport",
     "style": "single",
     "question": "Who organised the 1948 sports competition at Stoke Mandeville that led to the Paralympic Games?",
@@ -12906,11 +13223,12 @@
         "quote": "Guttmann had organised the very first Stoke Mandeville games, where his patients competed with veterans",
         "accessed": "2026-12-05"
       }
-    }
+    },
+    "id": "soc-sp04",
+    "chapter": "society",
+    "category": "sport"
   },
   {
-    "id": "soc-sp05",
-    "chapter": "society",
     "topic": "Sport",
     "style": "single",
     "question": "In which year were the first Stoke Mandeville Games held?",
@@ -12946,11 +13264,12 @@
         "quote": "The same year as the first referenced visit, 1948, Guttmann had organised the very first Stoke Mandeville games",
         "accessed": "2026-12-05"
       }
-    }
+    },
+    "id": "soc-sp05",
+    "chapter": "society",
+    "category": "sport"
   },
   {
-    "id": "soc-sp06",
-    "chapter": "society",
     "topic": "Sport",
     "style": "truefalse",
     "question": "The Paralympic movement began with a sports competition for injured war veterans at Stoke Mandeville hospital.",
@@ -12984,11 +13303,12 @@
         "quote": "Guttmann had organised the very first Stoke Mandeville games, where his patients competed with veterans",
         "accessed": "2026-12-05"
       }
-    }
+    },
+    "id": "soc-sp06",
+    "chapter": "society",
+    "category": "sport"
   },
   {
-    "id": "soc-sp07",
-    "chapter": "society",
     "topic": "Sport",
     "style": "single",
     "question": "How many Olympic gold medals has Sir Chris Hoy won?",
@@ -13024,11 +13344,12 @@
         "quote": "surpassing Sir Chris Hoy’s total of 6 Olympic Gold medals.",
         "accessed": "2026-12-05"
       }
-    }
+    },
+    "id": "soc-sp07",
+    "chapter": "society",
+    "category": "sport"
   },
   {
-    "id": "soc-sp08",
-    "chapter": "society",
     "topic": "Sport",
     "style": "single",
     "question": "Who was the first British cyclist to win the Tour de France?",
@@ -13064,11 +13385,12 @@
         "quote": "I send you my warmest congratulations on becoming the first British cyclist ever to win the Tour de France.",
         "accessed": "2026-12-05"
       }
-    }
+    },
+    "id": "soc-sp08",
+    "chapter": "society",
+    "category": "sport"
   },
   {
-    "id": "soc-sp09",
-    "chapter": "society",
     "topic": "Sport",
     "style": "single",
     "question": "How many Paralympic gold medals did Baroness Tanni Grey-Thompson win?",
@@ -13104,11 +13426,12 @@
         "quote": "Tanni Grey-Thompson won 16 Paralympic medals, including 11 Gold medals",
         "accessed": "2026-12-05"
       }
-    }
+    },
+    "id": "soc-sp09",
+    "chapter": "society",
+    "category": "sport"
   },
   {
-    "id": "soc-sp10",
-    "chapter": "society",
     "topic": "Sport",
     "style": "truefalse",
     "question": "Tanni Grey-Thompson won 16 Paralympic medals, including 11 gold medals.",
@@ -13142,11 +13465,12 @@
         "quote": "Tanni Grey-Thompson won 16 Paralympic medals, including 11 Gold medals",
         "accessed": "2026-12-05"
       }
-    }
+    },
+    "id": "soc-sp10",
+    "chapter": "society",
+    "category": "sport"
   },
   {
-    "id": "soc-sp11",
-    "chapter": "society",
     "topic": "Sport",
     "style": "single",
     "question": "In which year did Andy Murray first win the men's singles title at Wimbledon?",
@@ -13182,11 +13506,12 @@
         "quote": "On Sunday July 7th 2013, Andy Murray ended a 77 year wait for a British Champion at Wimbledon after Fred Perry.",
         "accessed": "2026-12-05"
       }
-    }
+    },
+    "id": "soc-sp11",
+    "chapter": "society",
+    "category": "sport"
   },
   {
-    "id": "soc-sp12",
-    "chapter": "society",
     "topic": "Sport",
     "style": "truefalse",
     "question": "When Andy Murray won Wimbledon in 2013, he became the first British man to win the singles title in over 70 years.",
@@ -13220,11 +13545,12 @@
         "quote": "On Sunday July 7th 2013, Andy Murray ended a 77 year wait for a British Champion at Wimbledon after Fred Perry.",
         "accessed": "2026-12-05"
       }
-    }
+    },
+    "id": "soc-sp12",
+    "chapter": "society",
+    "category": "sport"
   },
   {
-    "id": "soc-sp13",
-    "chapter": "society",
     "topic": "Sport",
     "style": "truefalse",
     "question": "Andy Murray was the first British man ever to win the men's singles title at Wimbledon.",
@@ -13258,11 +13584,12 @@
         "quote": "Prior to Andy Murray, Fred Perry was the last British player to win the men’s Championship at Wimbledon.",
         "accessed": "2026-12-05"
       }
-    }
+    },
+    "id": "soc-sp13",
+    "chapter": "society",
+    "category": "sport"
   },
   {
-    "id": "soc-sp14",
-    "chapter": "society",
     "topic": "Sport",
     "style": "single",
     "question": "Which country of the UK is generally considered the home of golf?",
@@ -13298,11 +13625,12 @@
         "quote": "Golf has been played at St Andrews Links, the Home of Golf, for 600 years.",
         "accessed": "2026-12-05"
       }
-    }
+    },
+    "id": "soc-sp14",
+    "chapter": "society",
+    "category": "sport"
   },
   {
-    "id": "soc-sp15",
-    "chapter": "society",
     "topic": "Sport",
     "style": "multi2",
     "question": "Which TWO of the following statements are true?",
@@ -13351,11 +13679,12 @@
         "quote": "this year London has the distinction of being the first city in the modern era to host the Games three times.",
         "accessed": "2026-12-05"
       }
-    }
+    },
+    "id": "soc-sp15",
+    "chapter": "society",
+    "category": "sport"
   },
   {
-    "id": "uk-sp01",
-    "chapter": "what-is-uk",
     "topic": "Capitals of the UK nations",
     "style": "single",
     "question": "Which city is the capital of Wales?",
@@ -13391,11 +13720,12 @@
         "quote": "Cardiff is the capital of Wales",
         "accessed": "2026-12-05"
       }
-    }
+    },
+    "id": "uk-sp01",
+    "chapter": "what-is-uk",
+    "category": "uk-nations"
   },
   {
-    "id": "uk-sp02",
-    "chapter": "what-is-uk",
     "topic": "Capitals of the UK nations",
     "style": "truefalse",
     "question": "True or False: Swansea is the capital city of Wales.",
@@ -13429,6 +13759,9 @@
         "quote": "Cardiff is the capital of Wales",
         "accessed": "2026-12-05"
       }
-    }
+    },
+    "id": "uk-sp02",
+    "chapter": "what-is-uk",
+    "category": "uk-nations"
   }
 ]

@@ -3,7 +3,7 @@
 // Usage: npm run check:liuk [-- path/to/file.json]
 // On a Vercel production build it also requires the launch size (300 verified questions).
 import { readFileSync } from 'node:fs';
-import { CHAPTERS, STYLES, BANNED, sourceDomain, normaliseText } from '../lib/liuk-bank.js';
+import { CHAPTERS, CATEGORIES, STYLES, BANNED, sourceDomain, normaliseText } from '../lib/liuk-bank.js';
 
 const file = process.argv[2] || new URL('../content/liuk/questions.json', import.meta.url).pathname;
 // Production builds (or LIUK_STRICT=1) enforce launch size and chapter balance.
@@ -28,6 +28,8 @@ for (const q of bank) {
   ids.add(q.id);
 
   if (!CHAPTERS[q.chapter]) fail(id, `unknown chapter "${q.chapter}"`);
+  if (!CATEGORIES[q.category]) fail(id, `unknown category "${q.category}"`);
+  else if (CATEGORIES[q.category].chapter !== q.chapter) fail(id, `category "${q.category}" belongs to chapter "${CATEGORIES[q.category].chapter}"`);
   if (!q.topic || typeof q.topic !== 'string') fail(id, 'missing topic');
   if (![1, 2, 3].includes(q.difficulty)) fail(id, 'difficulty must be 1, 2 or 3');
 
@@ -73,15 +75,20 @@ for (let i = 0; i < words.length; i++) {
   }
 }
 
-// Chapter balance.
+// Chapter totals (for information) and category pools for the mock blueprint.
 const counts = Object.fromEntries(Object.keys(CHAPTERS).map((c) => [c, 0]));
 for (const q of bank) if (counts[q.chapter] !== undefined) counts[q.chapter]++;
 console.log(`Questions: ${bank.length}`);
-for (const [c, n] of Object.entries(counts)) {
-  const pct = bank.length ? Math.round((n / bank.length) * 100) : 0;
-  console.log(`  ${c.padEnd(11)} ${String(n).padStart(4)}  ${pct}%`);
-  if (bank.length && n / bank.length < 0.1) {
-    const msg = `chapter "${c}" is under 10% of the bank (${pct}%)`;
+for (const [c, n] of Object.entries(counts)) console.log(`  ${c.padEnd(11)} ${String(n).padStart(4)}  ${bank.length ? Math.round((n / bank.length) * 100) : 0}%`);
+// Each category needs at least 4x its per-mock count, so mocks don't keep repeating questions.
+const cats = Object.fromEntries(Object.keys(CATEGORIES).map((c) => [c, 0]));
+for (const q of bank) if (cats[q.category] !== undefined) cats[q.category]++;
+console.log('Categories (in bank / per mock):');
+for (const [c, n] of Object.entries(cats)) {
+  const per = CATEGORIES[c].mock;
+  console.log(`  ${c.padEnd(19)} ${String(n).padStart(4)} / ${per}`);
+  if (per && n < per * 4) {
+    const msg = `category "${c}" has ${n} questions; at least ${per * 4} are needed for ${per} per mock`;
     if (STRICT) errors.push(msg); else console.warn(`  warning: ${msg} (an error on production builds)`);
   }
 }

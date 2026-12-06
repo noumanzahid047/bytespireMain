@@ -1031,13 +1031,13 @@ ${guideLinks()}`,
   ],
 });
 
-// Hardest questions: our difficulty-3 questions, a stable spread across chapters.
+// Hardest questions: our difficulty-3 questions, a stable spread across categories.
 const BANK = JSON.parse(readFileSync(new URL('../content/liuk/questions.json', import.meta.url), 'utf8'));
 const HARD = (() => {
   const key = (q) => createHash('sha256').update(`hard:${q.question}`).digest('hex');
   const hard = BANK.filter((q) => q.difficulty === 3).sort((a, b) => key(a).localeCompare(key(b)));
   const per = {}; const out = [];
-  for (const q of hard) { if ((per[q.chapter] || 0) < 3 && out.length < 15) { per[q.chapter] = (per[q.chapter] || 0) + 1; out.push(q); } }
+  for (const q of hard) { if ((per[q.category] || 0) < 2 && out.length < 15) { per[q.category] = (per[q.category] || 0) + 1; out.push(q); } }
   return out;
 })();
 const hardestPage = () => page({
