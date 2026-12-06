@@ -73,6 +73,7 @@
   async function load() {
     try {
       render(await S.api('admin', { query: `&days=${$('days').value}` }));
+      try { localStorage.setItem('bs.notrack', '1'); } catch {} // the owner's own visits are not counted
     } catch (e) {
       if (e.code === 'signin') { only('signin'); return; }
       only('fatal'); $('fatal').textContent = e.message; $('signout').hidden = false;

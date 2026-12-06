@@ -126,5 +126,10 @@
   // Back from a refresh: resume an unfinished test or show the last result.
   let saved = null; try { saved = JSON.parse(sessionStorage.getItem(RESULT) || 'null'); } catch {}
   let inProgress = null; try { inProgress = sessionStorage.getItem(KEY); } catch {}
-  if (inProgress) start(); else if (saved) render(saved); else intro();
+  // ?start=1 (homepage buttons) starts the test straight away, without the extra click.
+  const autostart = new URLSearchParams(location.search).get('start') === '1';
+  if (autostart) history.replaceState(null, '', location.pathname);
+  if (inProgress) start();
+  else if (autostart) { intro(); window.bsTrack?.('free_start', 'direct'); start(); }
+  else if (saved) render(saved); else intro();
 })();
