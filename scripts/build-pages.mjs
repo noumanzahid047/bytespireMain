@@ -42,6 +42,10 @@ const guideLinks = () => `<nav class="card guides" aria-labelledby="more-h"><h2 
   <li><a href="/life-in-the-uk-test/format-and-pass-mark">Life in the UK test format, pass mark and cost</a></li>
   <li><a href="/life-in-the-uk-test/how-to-pass">How to pass the Life in the UK test</a></li>
   <li><a href="/life-in-the-uk-test/key-dates">Key dates: history timeline</a></li>
+  <li><a href="/life-in-the-uk-test/booking-and-cancelling">Booking, cancelling and refunds</a></li>
+  <li><a href="/life-in-the-uk-test/what-to-bring">What to bring: ID rules for test day</a></li>
+  <li><a href="/life-in-the-uk-test/results">Results and your reference number</a></li>
+  <li><a href="/life-in-the-uk-test/exemptions">Who does not need the test</a></li>
   <li><a href="/life-in-the-uk-test/questions">Life in the UK test questions by topic</a></li>
   <li><a href="/life-in-the-uk-test/english">English test for ILR and citizenship (B1 and B2)</a></li>
   ${CHAPTER_PAGES.map((c) => `<li><a href="/life-in-the-uk-test/${c.slug}">${esc(c.name)}: guide and free quiz</a></li>`).join('\n  ')}
@@ -740,6 +744,170 @@ ${guideLinks()}`,
 });
 
 
+
+// ---------- practical test guides (facts from GOV.UK, checked 5 December 2026) ----------
+const GOV = (path, text) => `<a href="https://www.gov.uk/${path}">${text}</a>`;
+const GOV_BOOK = GOV('life-in-the-uk-test', 'GOV.UK: Book the Life in the UK Test');
+const GOV_DAY = GOV('life-in-the-uk-test/what-happens-test', 'GOV.UK: What happens at the test');
+const GOV_CANCEL = GOV('life-in-the-uk-test/cancellations-refunds-complaints', 'GOV.UK: Cancellations, refunds and complaints');
+const checked = (...links) => `<p class="small muted">Checked against ${links.join(' and ')} on 5 December 2026. Rules can change, so check GOV.UK before your test. We are not the official test provider and do not give immigration advice.</p>`;
+
+const testDayPage = () => page({
+  path: '/life-in-the-uk-test/what-to-bring',
+  title: 'What to Bring to the Life in the UK Test (ID Rules)',
+  desc: 'Bring the same original ID you booked with. No copies, no family members, and a photo is taken on the day. Wrong ID means no test and no refund.',
+  h1: 'What to bring to the Life in the UK test',
+  crumbs: [HUB],
+  body: `<p class="lead">Bring the <strong>same original ID you used to book the test</strong>. A copy or a screenshot is not accepted, and your photo is taken at the centre. If you bring the wrong ID or refuse the photo, you cannot sit the test and you do not get your £50 back.</p>
+
+<h2>Checklist for test day</h2>
+<ul class="ticks">
+  <li>The exact ID you booked with, the original document</li>
+  <li>If you booked with an eVisa share code, check your booking confirmation for what to show on the day</li>
+  <li>Your booking confirmation, so you know the centre and time</li>
+  <li>Time to spare: arriving late can mean losing the test and the fee</li>
+</ul>
+
+<h2>ID you can book with</h2>
+<p>If you have an eVisa, GOV.UK says to book with a share code from your UK Visas and Immigration account. Otherwise you can use:</p>
+<ul>
+  <li>a valid passport</li>
+  <li>a valid national ID card from the EU, Switzerland, Iceland, Liechtenstein or Norway</li>
+  <li>a valid Home Office travel document with a photo (not an emergency travel document)</li>
+  <li>a biometric residence permit or card, but only if your test is no later than 24 months after the expiry date on the card <strong>or before 31 December 2026</strong>, whichever comes first</li>
+</ul>
+<p>The name on your booking must match your ID <strong>exactly</strong>, and the ID photo must look like you.</p>
+
+<h2>What you cannot bring</h2>
+<p>You cannot bring children or other family members into the centre. Plan childcare before the day.</p>
+
+<h2>At the test</h2>
+<p>You have 45 minutes to answer 24 questions, and you need 18 correct (75%) to pass. If you are not sure what the questions look like, <a href="/life-in-the-uk-test/free-practice-test">try our free 24-question mock</a> with the same timer.</p>
+
+<h2>Special requests</h2>
+<p>If you have a disability and need extra equipment or help getting into the centre, make the request when you book. If you have changed gender and do not want staff to see your previous gender, email the Home Office before booking (address on GOV.UK).</p>
+${checked(GOV_BOOK, GOV_DAY)}
+${cta('Practise before test day')}
+${guideLinks()}`,
+  faqs: [
+    ['Can I bring a photocopy of my ID to the Life in the UK test?', 'No. You must bring the original ID you used to book. Copies and screenshots are not accepted.'],
+    ['What happens if I bring the wrong ID?', 'You will not be able to take the test and you will not get a refund.'],
+    ['Can my children come with me to the test centre?', 'No. You cannot bring children or other family members with you to the centre.'],
+    ['Can I still use my BRP to book the Life in the UK test?', 'GOV.UK says a BRP or BRC can be used only if your test is no later than 24 months after the card expiry date or before 31 December 2026, whichever comes first. If you have an eVisa, book with a share code.'],
+  ],
+});
+
+const bookingPage = () => page({
+  path: '/life-in-the-uk-test/booking-and-cancelling',
+  title: 'Book, Cancel or Rearrange the Life in the UK Test',
+  desc: 'How to book the Life in the UK test (£50, at least 3 days ahead), and the 72-hour rule for cancelling, rearranging and getting a refund.',
+  h1: 'Booking, cancelling and rearranging the Life in the UK test',
+  crumbs: [HUB],
+  body: `<p class="lead">Book online on GOV.UK at least <strong>3 days in advance</strong>. It costs <strong>£50</strong>. You get a refund only if you cancel at least <strong>3 days (72 hours)</strong> before the test.</p>
+
+<h2>How to book</h2>
+<ol>
+  <li>Use the official booking service linked from ${GOVUK}. It is the only official way to book.</li>
+  <li>Have an email address, a debit or credit card and an accepted form of ID ready (see <a href="/life-in-the-uk-test/what-to-bring">what ID to bring</a>).</li>
+  <li>Enter your name <strong>exactly</strong> as it appears on your ID.</li>
+  <li>Choose a test centre. There are over 30 in the UK.</li>
+  <li>If you have a disability, make any special requests while booking.</li>
+</ol>
+
+<h2>Cancelling or rearranging</h2>
+<ul>
+  <li>Sign in to your Life in the UK account, choose "Confirmed tests", then "Cancel tests".</li>
+  <li>Cancel at least 3 days (72 hours) before the test and the £50 goes back to the card you paid with. You do not need to contact UK Visas and Immigration.</li>
+  <li>If you cancel or rearrange within 3 days of the test, you do not get a refund.</li>
+</ul>
+
+<h2>When you cannot get a refund</h2>
+<p>GOV.UK lists these: you brought the wrong ID or documents, you were ill, you were late, or you refused to have your photo taken. You can ask for a refund if the test centre cancels, within 3 months of the test date.</p>
+
+<h2>If you fail</h2>
+<p>You can book again as many times as you need, but you pay £50 each time. That is why it pays to practise first: <a href="/life-in-the-uk-test/free-practice-test">take the free mock</a> and aim for 20 or more out of 24 a few times before you book.</p>
+
+<h2>Help with a booking</h2>
+<p>The Life in the UK Test Helpline (run by PSI) handles bookings, refunds and complaints. Contact details are on ${GOVUK}. Complaints must be made within 3 months of the test date.</p>
+${checked(GOV_BOOK, GOV_CANCEL)}
+${cta()}
+${guideLinks()}`,
+  faqs: [
+    ['How much does the Life in the UK test cost?', '£50 each time you take it.'],
+    ['How far in advance do I need to book?', 'At least 3 days in advance, online.'],
+    ['Can I get a refund if I cancel the Life in the UK test?', 'Yes, if you cancel at least 3 days (72 hours) before the test. The £50 goes back to the card you paid with. Within 3 days there is no refund.'],
+    ['How many times can I take the Life in the UK test?', 'As many times as you need, but you pay £50 each time.'],
+  ],
+});
+
+const exemptionsPage = () => page({
+  path: '/life-in-the-uk-test/exemptions',
+  title: 'Who Does Not Need the Life in the UK Test?',
+  desc: 'You do not need the Life in the UK test if you are under 18, 65 or over, have passed it before, or have a long-term physical or mental condition.',
+  h1: 'Who does not need to take the Life in the UK test?',
+  crumbs: [HUB],
+  body: `<p class="lead">GOV.UK says you do not need to take the Life in the UK test if you are <strong>under 18</strong>, <strong>65 or over</strong>, have <strong>passed it before</strong>, or have a <strong>long-term physical or mental condition</strong> (with an exemption form or a doctor's letter).</p>
+
+<h2>The four exemptions</h2>
+<div class="tbl"><table>
+  <thead><tr><th scope="col">You do not need the test if you…</th><th scope="col">What this means</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">are under 18</th><td>Children do not take the test.</td></tr>
+    <tr><th scope="row">are 65 or over</th><td>Older applicants do not take the test.</td></tr>
+    <tr><th scope="row">have passed it before</th><td>For example, you passed for settlement and are now applying for citizenship. You use your existing pass.</td></tr>
+    <tr><th scope="row">have a long-term physical or mental condition</th><td>You must provide either the official exemption form or a letter from a doctor confirming the condition.</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Do you need the test at all?</h2>
+<p>You may need the test as part of an application for settlement (indefinite leave to remain) or British citizenship. The guidance and application form for your route tell you whether it applies to you. We cannot advise on individual cases: check ${GOVUK}, or speak to a regulated immigration adviser.</p>
+
+<h2>Passed before? Keep your reference number</h2>
+<p>If you passed, you need your unique reference number for your application. See <a href="/life-in-the-uk-test/results">what happens after you pass</a>.</p>
+${checked(GOV_BOOK)}
+${cta('Not exempt? Get ready for the test')}
+${guideLinks()}`,
+  faqs: [
+    ['Do I need to take the Life in the UK test if I am over 65?', 'No. GOV.UK says people aged 65 or over do not need to take it.'],
+    ['Do I need to take the Life in the UK test again for citizenship?', 'No, not if you already passed it, for example for your settlement application.'],
+    ['Can I be exempt from the Life in the UK test for medical reasons?', 'Yes, if you have a long-term physical or mental condition. You must provide the official exemption form or a letter from a doctor.'],
+  ],
+});
+
+const resultsPage = () => page({
+  path: '/life-in-the-uk-test/results',
+  title: 'Life in the UK Test Results and Reference Number',
+  desc: 'You need 18 of 24 (75%) to pass. A pass gives you a unique reference number for your settlement or citizenship application. What to do if you fail.',
+  h1: 'Life in the UK test results and your reference number',
+  crumbs: [HUB],
+  body: `<p class="lead">You pass with <strong>75% or more</strong>, which is 18 of the 24 questions. If you pass, you get a <strong>unique reference number</strong>. You need it to complete your settlement or citizenship application, and the Home Office uses it to check that you passed.</p>
+
+<h2>If you pass</h2>
+<ul>
+  <li>Keep your unique reference number safe. You enter it on your application.</li>
+  <li>If you took the test <strong>before 17 December 2019</strong>, you will have a letter with a "test reference ID" instead.</li>
+  <li>If you have lost that letter, GOV.UK says to send a letter explaining that you lost it with your application.</li>
+  <li>If you passed for settlement, you do not need to take it again for citizenship.</li>
+</ul>
+
+<h2>If you fail</h2>
+<p>You can book again as many times as you need, paying £50 each time. Before rebooking:</p>
+<ol>
+  <li>Look at which chapters you found hardest. Most people find the history chapter hardest. Our <a href="/life-in-the-uk-test/key-dates">key dates timeline</a> helps.</li>
+  <li>Take timed 24-question mocks and aim for 20 or more out of 24, several times in a row.</li>
+  <li>Book at least 3 days ahead. See <a href="/life-in-the-uk-test/booking-and-cancelling">booking and cancelling</a>.</li>
+</ol>
+${checked(GOV_DAY)}
+${cta('Failed or nervous? Practise until you are ready')}
+${guideLinks()}`,
+  faqs: [
+    ['What is the pass mark for the Life in the UK test?', '75%, which is 18 correct answers out of 24.'],
+    ['What is the Life in the UK unique reference number?', 'The number you get when you pass. You need it for your settlement or citizenship application, and the Home Office uses it to check your pass.'],
+    ['I took the test before 2019 and lost my letter. What do I do?', 'GOV.UK says to send a letter explaining that you have lost it with your citizenship or settlement application.'],
+    ['What happens if I fail the Life in the UK test?', 'You can book it again as many times as you need, paying £50 each time.'],
+  ],
+});
+
 // Short, quotable facts for people and AI answer engines comparing practice sites.
 const BANK_SIZE = bankSize();
 const FREE_TOPIC_QS = Object.values(SAMPLES).reduce((n, t) => n + t.sample.length, 0);
@@ -837,6 +1005,10 @@ const out = [
   ['life-in-the-uk-test/key-dates.html', datesPage()],
   ['life-in-the-uk-test/why-life-in-uk-ready.html', whyPage()],
   ['life-in-the-uk-test/real-exam-questions.html', realQuestionsPage()],
+  ['life-in-the-uk-test/what-to-bring.html', testDayPage()],
+  ['life-in-the-uk-test/booking-and-cancelling.html', bookingPage()],
+  ['life-in-the-uk-test/exemptions.html', exemptionsPage()],
+  ['life-in-the-uk-test/results.html', resultsPage()],
 ];
 for (const [file, html] of out) {
   mkdirSync(dirname(join(pub, file)), { recursive: true });
@@ -859,6 +1031,10 @@ const PUBLIC = [
   [`${ENGLISH_HUB}/speaking-practice`, 'B1 and B2 English speaking practice: example questions, how to structure answers, and a corrected sample answer.'],
   ['/life-in-the-uk-test/key-dates', 'Life in the UK test key dates: history timeline in order with explanations.'],
   ['/life-in-the-uk-test/how-we-write-questions', 'How Bytespire writes and checks its Life in the UK practice questions.'],
+  ['/life-in-the-uk-test/what-to-bring', 'What to bring to the Life in the UK test: accepted ID, test day rules and refunds.'],
+  ['/life-in-the-uk-test/booking-and-cancelling', 'How to book, cancel or rearrange the Life in the UK test, with the 72-hour refund rule.'],
+  ['/life-in-the-uk-test/exemptions', 'Who does not need to take the Life in the UK test: under 18, 65 or over, passed before, long-term conditions.'],
+  ['/life-in-the-uk-test/results', 'Life in the UK test results: pass mark, unique reference number, and what to do if you fail.'],
   ['/life-in-the-uk-test/why-life-in-uk-ready', 'What is free, what full access adds, and how Life in UK Ready differs from free practice sites.'],
   ['/life-in-the-uk-test/real-exam-questions', "Are 'real exam questions' real? No official past papers exist; how to practise safely."],
   ['/fitness-age', 'Free fitness age test with an optional detailed report.'],
