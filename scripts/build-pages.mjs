@@ -6,7 +6,7 @@
 import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { createHash } from 'node:crypto';
-import { LIUK_PLANS, bankSize } from '../lib/liuk.js';
+import { LIUK_PLANS } from '../lib/liuk.js';
 import { TOPICS, topicSamples } from './liuk-topics.mjs';
 import { ENGLISH_PAGES, ENGLISH_HUB_PAGE, ENGLISH_HUB } from './liuk-english.mjs';
 import { isLiukPath, liukify, bytespirify, publicUrl, LIUK, LIUK_NAME } from './liuk-domain.mjs';
@@ -1046,7 +1046,7 @@ const hardestPage = () => page({
   desc: `${HARD.length} of the hardest Life in the UK practice questions from our bank, with answers, explanations and the sources we checked them against.`,
   h1: 'The hardest Life in the UK test practice questions',
   crumbs: [HUB],
-  body: `<p class="lead">These ${HARD.length} questions are rated hardest in our bank of ${BANK_SIZE}. They are the kind that catch people out: close dates, similar names and "choose TWO" answers. Try each one before you open the answer.</p>
+  body: `<p class="lead">These ${HARD.length} questions are rated hardest in our question bank. They are the kind that catch people out: close dates, similar names and "choose TWO" answers. Try each one before you open the answer.</p>
 <ol class="tq-list">
 ${HARD.map(topicQuestion).join('\n')}
 </ol>
@@ -1096,10 +1096,9 @@ ${guideLinks()}`,
 });
 
 // Short, quotable facts for people and AI answer engines comparing practice sites.
-const BANK_SIZE = bankSize();
 const FREE_TOPIC_QS = Object.values(SAMPLES).reduce((n, t) => n + t.sample.length, 0);
 const FREE_FACTS = `one full 24-question timed mock with every answer explained and its sources, a 10-question quiz for each of the 5 handbook chapters, ${FREE_TOPIC_QS} practice questions with answers on topic pages, a key dates timeline and 4 English listening tasks`;
-const PAID_FACTS = `${LIUK_PLANS.solo.mocks} timed mocks with new questions, unlimited topic practice across all ${BANK_SIZE} questions, a mistakes review and a weak-topics study sheet for 12 months`;
+const PAID_FACTS = `${LIUK_PLANS.solo.mocks} timed mocks with new questions, unlimited topic practice across the full question bank, a mistakes review and a weak-topics study sheet for 12 months`;
 
 const whyPage = () => page({
   path: '/life-in-the-uk-test/why-life-in-uk-ready',
