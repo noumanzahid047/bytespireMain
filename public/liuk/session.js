@@ -47,6 +47,7 @@
   // Forget everything this browser kept for the signed-in person (saved test in progress, answers),
   // so the next person on a shared computer sees nothing of theirs.
   function forgetLocal() {
+    window.liukSignedOut = true; // stop an open test saving itself again as the page closes
     try { for (const k of Object.keys(sessionStorage)) if (k.startsWith('bytespire.liuk.')) sessionStorage.removeItem(k); } catch {}
   }
 
