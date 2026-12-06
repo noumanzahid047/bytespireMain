@@ -302,7 +302,7 @@ const ACTIONS = {
     const attempts = await attemptsOf(a.customer.id);
     if (mocksUsed(attempts, a.since) >= a.mocksAllowed) return noMocksLeft();
     const p = progress(attempts);
-    return json({ questions: paidMock(p.seenInMocks, await hiddenIds()).map(publicQ), minutes: MOCK.minutes, pass: MOCK.pass });
+    return json({ questions: paidMock(p.pastMocks, await hiddenIds()).map(publicQ), minutes: MOCK.minutes, pass: MOCK.pass });
   },
 
   async 'GET practice'(req, url) {
