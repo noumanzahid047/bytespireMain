@@ -12749,5 +12749,686 @@
         "accessed": "2026-12-03"
       }
     }
+  },
+  {
+    "id": "soc-sp01",
+    "chapter": "society",
+    "topic": "Sport",
+    "style": "single",
+    "question": "How many times has London hosted the Olympic Games?",
+    "options": [
+      "Three times",
+      "Twice",
+      "Once",
+      "Four times"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "London has hosted the Olympic Games three times, most recently in 2012. It was the first city ever to host them three times.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/news/celebrating-olympic-legacy",
+        "title": "Celebrating Olympic legacy - GOV.UK",
+        "quote": "London becomes the first city ever to host the Games for the third time",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.royal.uk/queens-speech-ioc-reception-23-july-2012",
+        "title": "The Queen's speech at the IOC reception, 23 July 2012 - The Royal Family",
+        "quote": "This is the third time that London has hosted the Olympic Games.",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://history.blog.gov.uk/2012/06/01/prime-ministers-and-the-olympic-games",
+        "quote": "this year London has the distinction of being the first city in the modern era to host the Games three times.",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "soc-sp02",
+    "chapter": "society",
+    "topic": "Sport",
+    "style": "truefalse",
+    "question": "London was the first city ever to host the Olympic Games three times.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "When London hosted the 2012 Games, it became the first city to host the Olympic Games for a third time.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/news/celebrating-olympic-legacy",
+        "title": "Celebrating Olympic legacy - GOV.UK",
+        "quote": "London becomes the first city ever to host the Games for the third time",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.royal.uk/queens-speech-ioc-reception-23-july-2012",
+        "title": "The Queen's speech at the IOC reception, 23 July 2012 - The Royal Family",
+        "quote": "This is the third time that London has hosted the Olympic Games.",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://history.blog.gov.uk/2012/06/01/prime-ministers-and-the-olympic-games",
+        "quote": "this year London has the distinction of being the first city in the modern era to host the Games three times.",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "soc-sp03",
+    "chapter": "society",
+    "topic": "Sport",
+    "style": "single",
+    "question": "Where did the Paralympic movement begin?",
+    "options": [
+      "Wembley",
+      "St Andrews",
+      "Wimbledon",
+      "Stoke Mandeville"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The Paralympic movement began in 1948 at Stoke Mandeville hospital in Buckinghamshire, with sports competitions for injured patients.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.buckinghamshire.gov.uk/culture-and-tourism/theatres/paralympic-heritage/",
+        "title": "Paralympic heritage - Buckinghamshire Council",
+        "quote": "Stoke Mandeville is the birthplace of the Paralympic movement.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.sciencemuseum.org.uk/objects-and-stories/medicine/medicine-aftermath-war",
+        "title": "Medicine in the aftermath of war - Science Museum",
+        "quote": "Ludwig Guttmann organised the first Stoke Mandeville Games for disabled patients on 28 July 1948",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/sir-ludwig-guttmann-and-the-birth-of-the-paralympic-games/",
+        "quote": "Guttmann had organised the very first Stoke Mandeville games, where his patients competed with veterans",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "soc-sp04",
+    "chapter": "society",
+    "topic": "Sport",
+    "style": "single",
+    "question": "Who organised the 1948 sports competition at Stoke Mandeville that led to the Paralympic Games?",
+    "options": [
+      "Sir Roger Bannister",
+      "Sir Steve Redgrave",
+      "Sir Alexander Fleming",
+      "Dr Ludwig Guttmann"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Dr Ludwig Guttmann, a neurologist at Stoke Mandeville hospital, organised a sports competition for his patients in 1948. It was the start of the Paralympic movement.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/sir-ludwig-guttmann-and-the-birth-of-the-paralympic-games/",
+        "title": "Sir Ludwig Guttmann and the birth of the Paralympic Games - The National Archives",
+        "quote": "In the summer of 1948, neurologist Ludwig Guttmann set up a sporting competition between his patients.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.sciencemuseum.org.uk/objects-and-stories/medicine/medicine-aftermath-war",
+        "title": "Medicine in the aftermath of war - Science Museum",
+        "quote": "Ludwig Guttmann organised the first Stoke Mandeville Games for disabled patients on 28 July 1948",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/sir-ludwig-guttmann-and-the-birth-of-the-paralympic-games/",
+        "quote": "Guttmann had organised the very first Stoke Mandeville games, where his patients competed with veterans",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "soc-sp05",
+    "chapter": "society",
+    "topic": "Sport",
+    "style": "single",
+    "question": "In which year were the first Stoke Mandeville Games held?",
+    "options": [
+      "1908",
+      "2012",
+      "1966",
+      "1948"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The first Stoke Mandeville Games were held in 1948, on the same day the London 1948 Olympic Games began.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/news/500-days-to-go-until-london-2012-paralympic-games",
+        "title": "500 days to go until London 2012 Paralympic Games - GOV.UK",
+        "quote": "In 1948, Doctor Ludwig Guttmann organised a sports competition for a group of wounded British war veterans at Stoke Mandeville hospital in Buckinghamshire.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.sciencemuseum.org.uk/objects-and-stories/medicine/medicine-aftermath-war",
+        "title": "Medicine in the aftermath of war - Science Museum",
+        "quote": "Ludwig Guttmann organised the first Stoke Mandeville Games for disabled patients on 28 July 1948",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/sir-ludwig-guttmann-and-the-birth-of-the-paralympic-games/",
+        "quote": "The same year as the first referenced visit, 1948, Guttmann had organised the very first Stoke Mandeville games",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "soc-sp06",
+    "chapter": "society",
+    "topic": "Sport",
+    "style": "truefalse",
+    "question": "The Paralympic movement began with a sports competition for injured war veterans at Stoke Mandeville hospital.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "In 1948 Dr Ludwig Guttmann organised a sports competition for wounded British war veterans at Stoke Mandeville hospital in Buckinghamshire.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/news/500-days-to-go-until-london-2012-paralympic-games",
+        "title": "500 days to go until London 2012 Paralympic Games - GOV.UK",
+        "quote": "In 1948, Doctor Ludwig Guttmann organised a sports competition for a group of wounded British war veterans at Stoke Mandeville hospital in Buckinghamshire.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.sciencemuseum.org.uk/objects-and-stories/medicine/medicine-aftermath-war",
+        "title": "Medicine in the aftermath of war - Science Museum",
+        "quote": "Ludwig Guttmann organised the first Stoke Mandeville Games for disabled patients on 28 July 1948",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/sir-ludwig-guttmann-and-the-birth-of-the-paralympic-games/",
+        "quote": "Guttmann had organised the very first Stoke Mandeville games, where his patients competed with veterans",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "soc-sp07",
+    "chapter": "society",
+    "topic": "Sport",
+    "style": "single",
+    "question": "How many Olympic gold medals has Sir Chris Hoy won?",
+    "options": [
+      "Six",
+      "Four",
+      "Eleven",
+      "Three"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Sir Chris Hoy, the Scottish cyclist, won six Olympic gold medals and one silver, making him one of Britain's most successful Olympians.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://news.cityoflondon.gov.uk/sir-chris-and-lady-sarra-hoy-receive-freedom-of-the-city-of-london/",
+        "title": "Sir Chris and Lady Sarra Hoy receive Freedom of the City of London - City of London",
+        "quote": "Sir Chris Hoy MBE is one of Great Britain's most successful Olympic athletes, with six gold medals and one silver.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.parliament.scot/chamber-and-committees/official-report/what-was-said-in-parliament/meeting-of-parliament-08-09-2021?meeting=13281&iob=120462",
+        "title": "Meeting of the Parliament: 08/09/2021 - Scottish Parliament",
+        "quote": "helped Chris Hoy to win his six Olympic gold medals",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/publications/new-year-honours-list-2022-high-awards/new-year-honours-list-2022-high-awards-html",
+        "quote": "surpassing Sir Chris Hoy’s total of 6 Olympic Gold medals.",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "soc-sp08",
+    "chapter": "society",
+    "topic": "Sport",
+    "style": "single",
+    "question": "Who was the first British cyclist to win the Tour de France?",
+    "options": [
+      "Sir Mo Farah",
+      "Sir Andy Murray",
+      "Sir Bradley Wiggins",
+      "Sir Chris Hoy"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Bradley Wiggins won the Tour de France in 2012, becoming the first Briton to do so.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/queens-message-bradley-wiggins",
+        "title": "The Queen's message to Bradley Wiggins - The Royal Family",
+        "quote": "becoming the first British cyclist ever to win the Tour de France",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.uksport.gov.uk/news/2012/08/01/bradley-wiggins-wins-britains-second-gold-medal-of-the-day",
+        "title": "Bradley Wiggins wins Britain's second gold medal of the day - UK Sport",
+        "quote": "his historic 2012 Tour de France win, becoming the first Briton to do so",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.royal.uk/queens-message-bradley-wiggins",
+        "quote": "I send you my warmest congratulations on becoming the first British cyclist ever to win the Tour de France.",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "soc-sp09",
+    "chapter": "society",
+    "topic": "Sport",
+    "style": "single",
+    "question": "How many Paralympic gold medals did Baroness Tanni Grey-Thompson win?",
+    "options": [
+      "Six",
+      "Five",
+      "Sixteen",
+      "Eleven"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Tanni Grey-Thompson won 16 Paralympic medals in wheelchair racing, including 11 gold medals.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.wales/st-david-awards/tanni-grey-thompson",
+        "title": "Tanni Grey-Thompson - St David Awards - GOV.WALES",
+        "quote": "Tanni Grey-Thompson won 16 Paralympic medals, including 11 Gold medals",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.uksport.gov.uk/about-us/our-board-and-panels/baroness-tanni-grey-thompson",
+        "title": "Baroness Tanni Grey-Thompson - UK Sport",
+        "quote": "Tanni is a multi-Paralympic medallist, including 11 gold medals",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.wales/st-david-awards/tanni-grey-thompson",
+        "quote": "Tanni Grey-Thompson won 16 Paralympic medals, including 11 Gold medals",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "soc-sp10",
+    "chapter": "society",
+    "topic": "Sport",
+    "style": "truefalse",
+    "question": "Tanni Grey-Thompson won 16 Paralympic medals, including 11 gold medals.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Tanni Grey-Thompson, the Welsh wheelchair athlete, won 16 Paralympic medals, 11 of them gold.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.wales/st-david-awards/tanni-grey-thompson",
+        "title": "Tanni Grey-Thompson - St David Awards - GOV.WALES",
+        "quote": "Tanni Grey-Thompson won 16 Paralympic medals, including 11 Gold medals",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.uksport.gov.uk/about-us/our-board-and-panels/baroness-tanni-grey-thompson",
+        "title": "Baroness Tanni Grey-Thompson - UK Sport",
+        "quote": "Tanni is a multi-Paralympic medallist, including 11 gold medals",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.wales/st-david-awards/tanni-grey-thompson",
+        "quote": "Tanni Grey-Thompson won 16 Paralympic medals, including 11 Gold medals",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "soc-sp11",
+    "chapter": "society",
+    "topic": "Sport",
+    "style": "single",
+    "question": "In which year did Andy Murray first win the men's singles title at Wimbledon?",
+    "options": [
+      "2016",
+      "2008",
+      "2012",
+      "2013"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Andy Murray won the Wimbledon men's singles title in 2013, ending a 77-year wait for a British men's champion.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/news/andy-murray-visits-downing-street",
+        "title": "Andy Murray visits Downing Street - GOV.UK",
+        "quote": "Andy Murray, the 2013 Wimbledon men's champion",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://petition.parliament.uk/archived/petitions/52493",
+        "title": "Petition 52493 - UK Parliament",
+        "quote": "On Sunday July 7th 2013, Andy Murray ended a 77 year wait for a British Champion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://petition.parliament.uk/archived/petitions/52493",
+        "quote": "On Sunday July 7th 2013, Andy Murray ended a 77 year wait for a British Champion at Wimbledon after Fred Perry.",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "soc-sp12",
+    "chapter": "society",
+    "topic": "Sport",
+    "style": "truefalse",
+    "question": "When Andy Murray won Wimbledon in 2013, he became the first British man to win the singles title in over 70 years.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Before Murray's win in 2013, the last British man to win the Wimbledon singles title was Fred Perry, 77 years earlier.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.royal.uk/duke-kent-reflects-his-presidency-all-england-lawn-tennis-club-article-telegraph",
+        "title": "The Duke of Kent reflects on his Presidency of the All England Lawn Tennis Club - The Royal Family",
+        "quote": "the first British man to win the Singles title in over seventy years",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://petition.parliament.uk/archived/petitions/52493",
+        "title": "Petition 52493 - UK Parliament",
+        "quote": "On Sunday July 7th 2013, Andy Murray ended a 77 year wait for a British Champion",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://petition.parliament.uk/archived/petitions/52493",
+        "quote": "On Sunday July 7th 2013, Andy Murray ended a 77 year wait for a British Champion at Wimbledon after Fred Perry.",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "soc-sp13",
+    "chapter": "society",
+    "topic": "Sport",
+    "style": "truefalse",
+    "question": "Andy Murray was the first British man ever to win the men's singles title at Wimbledon.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Fred Perry won the title before him. Murray was the first British man to win it in over 70 years, not the first ever.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/ip-insight-july-2014/ip-insight-july-2014",
+        "title": "IP insight: July 2014 - GOV.UK",
+        "quote": "Prior to Andy Murray, Fred Perry was the last British player to win the men's Championship at Wimbledon.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.royal.uk/duke-kent-reflects-his-presidency-all-england-lawn-tennis-club-article-telegraph",
+        "title": "The Duke of Kent reflects on his Presidency of the All England Lawn Tennis Club - The Royal Family",
+        "quote": "the first British man to win the Singles title in over seventy years",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.gov.uk/government/publications/ip-insight-july-2014/ip-insight-july-2014",
+        "quote": "Prior to Andy Murray, Fred Perry was the last British player to win the men’s Championship at Wimbledon.",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "soc-sp14",
+    "chapter": "society",
+    "topic": "Sport",
+    "style": "single",
+    "question": "Which country of the UK is generally considered the home of golf?",
+    "options": [
+      "Northern Ireland",
+      "Scotland",
+      "England",
+      "Wales"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Scotland is generally considered the home of golf. The game has been played there for centuries, including at St Andrews.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/",
+        "title": "Early moments in Scottish golf - National Library of Scotland",
+        "quote": "Scotland is generally considered to be the home of golf.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.gov.scot/news/scottish-golf-backed-by-gbp-3m-funding/",
+        "title": "Scottish golf backed by £3m funding - gov.scot",
+        "quote": "underline Scotland's status as the home of golf",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://www.historicenvironment.scot/about-us/news/st-andrews-links-golf-merchandise-now-available-at-heritage-sites/",
+        "quote": "Golf has been played at St Andrews Links, the Home of Golf, for 600 years.",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "soc-sp15",
+    "chapter": "society",
+    "topic": "Sport",
+    "style": "multi2",
+    "question": "Which TWO of the following statements are true?",
+    "options": [
+      "The Paralympic movement began in Wales",
+      "London has hosted the Olympic Games three times",
+      "London has hosted the Olympic Games only once",
+      "The Paralympic movement began at Stoke Mandeville in Buckinghamshire"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "London hosted the Olympics for the third time in 2012, and the Paralympic movement began at Stoke Mandeville hospital in Buckinghamshire in 1948.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/news/celebrating-olympic-legacy",
+        "title": "Celebrating Olympic legacy - GOV.UK",
+        "quote": "London becomes the first city ever to host the Games for the third time",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.royal.uk/queens-speech-ioc-reception-23-july-2012",
+        "title": "The Queen's speech at the IOC reception, 23 July 2012 - The Royal Family",
+        "quote": "This is the third time that London has hosted the Olympic Games.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.buckinghamshire.gov.uk/culture-and-tourism/theatres/paralympic-heritage/",
+        "title": "Paralympic heritage - Buckinghamshire Council",
+        "quote": "Stoke Mandeville is the birthplace of the Paralympic movement.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://www.sciencemuseum.org.uk/objects-and-stories/medicine/medicine-aftermath-war",
+        "title": "Medicine in the aftermath of war - Science Museum",
+        "quote": "Ludwig Guttmann organised the first Stoke Mandeville Games for disabled patients on 28 July 1948",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://history.blog.gov.uk/2012/06/01/prime-ministers-and-the-olympic-games",
+        "quote": "this year London has the distinction of being the first city in the modern era to host the Games three times.",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "uk-sp01",
+    "chapter": "what-is-uk",
+    "topic": "Capitals of the UK nations",
+    "style": "single",
+    "question": "Which city is the capital of Wales?",
+    "options": [
+      "Swansea",
+      "Newport",
+      "Cardiff",
+      "Wrexham"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Cardiff is the capital city of Wales. The Senedd, the Welsh Parliament, meets in Cardiff Bay.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.wales/welcome-pack-refugees-and-asylum-seekers-html",
+        "title": "Welcome pack for refugees and asylum seekers - GOV.WALES",
+        "quote": "Cardiff is our capital city.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://museum.wales/articles/1334/Medieval-Cardiff",
+        "title": "Medieval Cardiff - Museum Wales",
+        "quote": "Travelling around Cardiff, capital city of Wales",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://museum.wales/spnhc2014/cardiff/",
+        "quote": "Cardiff is the capital of Wales",
+        "accessed": "2026-12-05"
+      }
+    }
+  },
+  {
+    "id": "uk-sp02",
+    "chapter": "what-is-uk",
+    "topic": "Capitals of the UK nations",
+    "style": "truefalse",
+    "question": "True or False: Swansea is the capital city of Wales.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The capital of Wales is Cardiff, not Swansea.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://www.gov.wales/welcome-pack-refugees-and-asylum-seekers-html",
+        "title": "Welcome pack for refugees and asylum seekers - GOV.WALES",
+        "quote": "Cardiff is our capital city.",
+        "accessed": "2026-12-05"
+      },
+      {
+        "url": "https://museum.wales/articles/1334/Medieval-Cardiff",
+        "title": "Medieval Cardiff - Museum Wales",
+        "quote": "Travelling around Cardiff, capital city of Wales",
+        "accessed": "2026-12-05"
+      }
+    ],
+    "status": "verified",
+    "check": {
+      "source": {
+        "url": "https://museum.wales/spnhc2014/cardiff/",
+        "quote": "Cardiff is the capital of Wales",
+        "accessed": "2026-12-05"
+      }
+    }
   }
 ]
