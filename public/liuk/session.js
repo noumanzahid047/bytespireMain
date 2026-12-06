@@ -44,10 +44,16 @@
     return j;
   }
 
+  // Forget everything this browser kept for the signed-in person (saved test in progress, answers),
+  // so the next person on a shared computer sees nothing of theirs.
+  function forgetLocal() {
+    try { for (const k of Object.keys(sessionStorage)) if (k.startsWith('bytespire.liuk.')) sessionStorage.removeItem(k); } catch {}
+  }
+
   async function signOut() {
-    const s = read(); write(null);
+    const s = read(); write(null); forgetLocal();
     if (s) { try { const c = await config(); await fetch(`${c.supabaseUrl}/auth/v1/logout`, { method: 'POST', headers: { apikey: c.supabaseKey, authorization: `Bearer ${s.access_token}` } }); } catch {} }
   }
 
-  window.LiukSession = { fromHash, token, api, signOut, authHeaders: async () => { const t = await token(); return t ? { authorization: `Bearer ${t}` } : {}; } };
+  window.LiukSession = { fromHash, token, api, signOut, forgetLocal, authHeaders: async () => { const t = await token(); return t ? { authorization: `Bearer ${t}` } : {}; } };
 })();

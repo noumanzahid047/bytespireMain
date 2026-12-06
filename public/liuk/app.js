@@ -128,8 +128,12 @@
     flash('Your payment is still being confirmed. Refresh in a minute to see your extra mock tests.');
   }
 
-  const topupId = new URLSearchParams(location.search).get('topup');
-  const current = keep.get();
-  if (topupId) afterTopup(topupId).then(dashboard).catch(fail);
-  else if (current) startRun(current.mode, null, '', current.data); else dashboard().catch(fail);
+  (async () => {
+    // Signed out (or the session expired): never show a saved test from the last person.
+    if (!(await S.token())) { S.forgetLocal(); location.replace('/liuk/login'); return; }
+    const topupId = new URLSearchParams(location.search).get('topup');
+    const current = keep.get();
+    if (topupId) afterTopup(topupId).then(dashboard).catch(fail);
+    else if (current) startRun(current.mode, null, '', current.data); else dashboard().catch(fail);
+  })();
 })();
