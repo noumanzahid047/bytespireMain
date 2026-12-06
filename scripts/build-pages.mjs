@@ -5,6 +5,7 @@
 // Usage: node scripts/build-pages.mjs   (re-run after editing content here)
 import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
+import { createHash } from 'node:crypto';
 import { LIUK_PLANS, bankSize } from '../lib/liuk.js';
 import { TOPICS, topicSamples } from './liuk-topics.mjs';
 import { ENGLISH_PAGES, ENGLISH_HUB_PAGE, ENGLISH_HUB } from './liuk-english.mjs';
@@ -42,6 +43,10 @@ const guideLinks = () => `<nav class="card guides" aria-labelledby="more-h"><h2 
   <li><a href="/life-in-the-uk-test/format-and-pass-mark">Life in the UK test format, pass mark and cost</a></li>
   <li><a href="/life-in-the-uk-test/how-to-pass">How to pass the Life in the UK test</a></li>
   <li><a href="/life-in-the-uk-test/key-dates">Key dates: history timeline</a></li>
+  <li><a href="/life-in-the-uk-test/kings-and-queens">Kings and queens in order</a></li>
+  <li><a href="/life-in-the-uk-test/sport">Sport: events and famous sportspeople</a></li>
+  <li><a href="/life-in-the-uk-test/hardest-questions">Hardest practice questions</a></li>
+  <li><a href="/life-in-the-uk-test/how-hard-is-it">How hard is the test?</a></li>
   <li><a href="/life-in-the-uk-test/booking-and-cancelling">Booking, cancelling and refunds</a></li>
   <li><a href="/life-in-the-uk-test/what-to-bring">What to bring: ID rules for test day</a></li>
   <li><a href="/life-in-the-uk-test/results">Results and your reference number</a></li>
@@ -908,6 +913,188 @@ ${guideLinks()}`,
   ],
 });
 
+
+// ---------- study guides: monarchs, sport, hardest questions, difficulty ----------
+const ROYAL = '<a href="https://www.royal.uk/">The Royal Family (royal.uk)</a>';
+const MONARCHS = [
+  ['Alfred the Great', '871–899', 'King of Wessex who defended England against the Vikings.'],
+  ['William I (the Conqueror)', '1066–1087', 'Won the Battle of Hastings in 1066; ordered the Domesday Book.'],
+  ['Edward I', '1272–1307', 'Conquered Wales and built castles such as Conwy and Caernarfon.'],
+  ['Robert the Bruce (Scotland)', '1306–1329', 'Defeated the English at Bannockburn in 1314.'],
+  ['Henry V', '1413–1422', 'Won the Battle of Agincourt in 1415.'],
+  ['Richard III', '1483–1485', 'Killed at the Battle of Bosworth Field, ending the Wars of the Roses.'],
+  ['Henry VII', '1485–1509', 'First Tudor king; united the houses of Lancaster and York.'],
+  ['Henry VIII', '1509–1547', 'Married six times and broke away from the Church of Rome, creating the Church of England.'],
+  ['Edward VI', '1547–1553', 'Protestant boy king, son of Henry VIII.'],
+  ['Mary I', '1553–1558', 'Catholic queen, known as "Bloody Mary" for persecuting Protestants.'],
+  ['Elizabeth I', '1558–1603', 'Last Tudor; her navy defeated the Spanish Armada in 1588.'],
+  ['James I (James VI of Scotland)', '1603–1625', 'First king to rule England and Scotland; the King James Bible was published in his reign.'],
+  ['Charles I', '1625–1649', 'Lost the Civil War against Parliament and was executed in 1649.'],
+  ['(No monarch: the Commonwealth)', '1649–1660', 'Britain was a republic; Oliver Cromwell became Lord Protector.'],
+  ['Charles II', '1660–1685', 'The Restoration of the monarchy in 1660.'],
+  ['James II', '1685–1688', 'Catholic king replaced in the Glorious Revolution of 1688.'],
+  ['William III and Mary II', '1689–1702', 'Ruled jointly after 1688; the Bill of Rights 1689 limited royal power.'],
+  ['Anne', '1702–1714', 'The Act of Union 1707 created the Kingdom of Great Britain.'],
+  ['George I', '1714–1727', 'First Hanoverian king; Robert Walpole became the first Prime Minister.'],
+  ['Victoria', '1837–1901', 'Reigned almost 64 years over a period of industry and empire.'],
+  ['George VI', '1936–1952', 'King through the Second World War.'],
+  ['Elizabeth II', '1952–2022', 'The longest-reigning monarch in British history.'],
+  ['Charles III', '2022–', 'The current King.'],
+];
+const monarchsPage = () => page({
+  path: '/life-in-the-uk-test/kings-and-queens',
+  title: 'Kings and Queens for the Life in the UK Test',
+  desc: 'British kings and queens in order with their dates and the one fact to remember for each, from Alfred the Great to Charles III.',
+  h1: 'Kings and queens to know for the Life in the UK test',
+  crumbs: [HUB],
+  body: `<p class="lead">You do not need to learn every monarch. Learn the order of the main kings and queens below and one fact about each. Most test questions about monarchs link a ruler to an event, such as Elizabeth I and the Spanish Armada or Anne and the Act of Union.</p>
+
+<div class="tbl"><table>
+  <thead><tr><th scope="col">Monarch</th><th scope="col">Reigned</th><th scope="col">Remember</th></tr></thead>
+  <tbody>
+${MONARCHS.map(([n, d, f]) => `    <tr><th scope="row">${esc(n)}</th><td>${d}</td><td>${esc(f)}</td></tr>`).join('\n')}
+  </tbody>
+</table></div>
+
+<h2>Memory tips</h2>
+<ul>
+  <li><strong>Tudors in one line:</strong> Henry VII, Henry VIII, Edward VI, Mary I, Elizabeth I (1485–1603).</li>
+  <li><strong>1603 is the hinge:</strong> Elizabeth I dies, and James VI of Scotland becomes James I of England.</li>
+  <li><strong>The 1600s turn on Parliament:</strong> Civil War, a king executed (1649), the Restoration (1660), the Glorious Revolution (1688).</li>
+  <li><strong>"Great Britain" starts in 1707</strong> under Queen Anne.</li>
+</ul>
+<p>For the events between the reigns, see the <a href="/life-in-the-uk-test/key-dates">key dates timeline</a>, then test yourself on <a href="/life-in-the-uk-test/questions/tudors-and-stuarts">Tudors and Stuarts questions</a>.</p>
+<p class="small muted">Reign dates from ${ROYAL} and standard histories. This page is a study aid; the official handbook is what the test is based on.</p>
+${cta('Test yourself on history')}
+${guideLinks()}`,
+  faqs: [
+    ['Who was the first Tudor king?', 'Henry VII, who became king in 1485 after the Battle of Bosworth Field.'],
+    ['Which monarch was executed?', 'Charles I, in 1649, after losing the Civil War.'],
+    ['Under which monarch did the Act of Union 1707 happen?', 'Queen Anne.'],
+    ['Who is the longest-reigning British monarch?', 'Elizabeth II, who reigned from 1952 to 2022.'],
+  ],
+});
+
+const SPORT = [
+  ['Sir Roger Bannister', 'Athletics', 'First man to run a mile in under four minutes, in 1954.'],
+  ['Bobby Moore', 'Football', 'Captained England to win the World Cup in 1966.'],
+  ['Sir Jackie Stewart', 'Motor racing', 'Scottish driver who won the Formula 1 world championship three times.'],
+  ['Sir Ian Botham', 'Cricket', 'England all-rounder who captained the national team.'],
+  ['Jayne Torvill and Christopher Dean', 'Ice dancing', 'Won Olympic gold in 1984.'],
+  ['Sir Steve Redgrave', 'Rowing', 'Won gold medals at five Olympic Games in a row.'],
+  ['Baroness Tanni Grey-Thompson', 'Paralympic athletics', 'Won 16 Paralympic medals, 11 of them gold.'],
+  ['Dame Kelly Holmes', 'Athletics', 'Won two gold medals at the 2004 Olympics.'],
+  ['Dame Ellen MacArthur', 'Sailing', 'Set a record in 2004 for the fastest solo sail around the world.'],
+  ['Sir Chris Hoy', 'Cycling', 'Scottish cyclist who has won six Olympic gold medals.'],
+  ['David Weir', 'Paralympic wheelchair racing', 'Won six Paralympic gold medals.'],
+  ['Bradley Wiggins', 'Cycling', 'First Briton to win the Tour de France, in 2012.'],
+  ['Mo Farah', 'Athletics', 'Won gold in the 5,000 and 10,000 metres at the 2012 Olympics.'],
+  ['Jessica Ennis', 'Athletics', 'Won the heptathlon gold at the 2012 Olympics.'],
+  ['Andy Murray', 'Tennis', 'Won the US Open in 2012, the first British man to win a singles Grand Slam since 1936, and Wimbledon in 2013.'],
+  ['Ellie Simmonds', 'Paralympic swimming', 'Won gold medals at the 2008 and 2012 Paralympics.'],
+];
+const sportPage = () => page({
+  path: '/life-in-the-uk-test/sport',
+  title: 'Sport in the Life in the UK Test: Facts to Know',
+  desc: 'Sport for the Life in the UK test: Olympic Games held in London, the Paralympics, major events like Wimbledon and the famous British sportspeople to know.',
+  h1: 'Sport in the Life in the UK test',
+  crumbs: [HUB],
+  body: `<p class="lead">Sport is part of the "modern, thriving society" chapter. Questions usually ask about the major events, where sports began, and famous British sportspeople and what they achieved.</p>
+
+<h2>Key facts</h2>
+<ul>
+  <li><strong>London has hosted the Olympic Games three times:</strong> 1908, 1948 and 2012.</li>
+  <li><strong>The Paralympics</strong> grew out of games for injured servicemen at Stoke Mandeville hospital in Buckinghamshire.</li>
+  <li><strong>Wimbledon</strong> is the oldest tennis tournament in the world and the only Grand Slam played on grass.</li>
+  <li><strong>Golf:</strong> St Andrews in Scotland is known as the home of golf. The Open Championship is the major British tournament.</li>
+  <li><strong>Horse racing:</strong> the Grand National is run at Aintree, near Liverpool. Royal Ascot is a famous race meeting in Berkshire.</li>
+  <li><strong>Rugby</strong> began in England in the early 19th century. The Six Nations Championship is played between England, Scotland, Wales, Ireland, France and Italy.</li>
+  <li><strong>Football</strong> is the UK's most popular sport. England, Scotland, Wales and Northern Ireland have separate national teams.</li>
+  <li><strong>Motor sport:</strong> the British Grand Prix is part of the Formula 1 championship.</li>
+</ul>
+
+<h2>Famous British sportspeople</h2>
+<div class="tbl"><table>
+  <thead><tr><th scope="col">Name</th><th scope="col">Sport</th><th scope="col">Remember</th></tr></thead>
+  <tbody>
+${SPORT.map(([n, sp, f]) => `    <tr><th scope="row">${esc(n)}</th><td>${sp}</td><td>${esc(f)}</td></tr>`).join('\n')}
+  </tbody>
+</table></div>
+<p class="small muted">These are the sportspeople and facts covered in the official handbook. Achievements are as described there; some people have won more since.</p>
+${cta()}
+${guideLinks()}`,
+  faqs: [
+    ['How many times has London hosted the Olympic Games?', 'Three times: 1908, 1948 and 2012.'],
+    ['Where did the Paralympic Games begin?', 'At Stoke Mandeville hospital in Buckinghamshire, with games for injured servicemen.'],
+    ['Who was the first man to run a mile in under four minutes?', 'Sir Roger Bannister, in 1954.'],
+    ['Which British rower won gold at five Olympic Games in a row?', 'Sir Steve Redgrave.'],
+  ],
+});
+
+// Hardest questions: our difficulty-3 questions, a stable spread across chapters.
+const BANK = JSON.parse(readFileSync(new URL('../content/liuk/questions.json', import.meta.url), 'utf8'));
+const HARD = (() => {
+  const key = (q) => createHash('sha256').update(`hard:${q.question}`).digest('hex');
+  const hard = BANK.filter((q) => q.difficulty === 3).sort((a, b) => key(a).localeCompare(key(b)));
+  const per = {}; const out = [];
+  for (const q of hard) { if ((per[q.chapter] || 0) < 3 && out.length < 15) { per[q.chapter] = (per[q.chapter] || 0) + 1; out.push(q); } }
+  return out;
+})();
+const hardestPage = () => page({
+  path: '/life-in-the-uk-test/hardest-questions',
+  title: 'Hardest Life in the UK Test Questions (With Answers)',
+  desc: `${HARD.length} of the hardest Life in the UK practice questions from our bank, with answers, explanations and the sources we checked them against.`,
+  h1: 'The hardest Life in the UK test practice questions',
+  crumbs: [HUB],
+  body: `<p class="lead">These ${HARD.length} questions are rated hardest in our bank of ${BANK_SIZE}. They are the kind that catch people out: close dates, similar names and "choose TWO" answers. Try each one before you open the answer.</p>
+<ol class="tq-list">
+${HARD.map(topicQuestion).join('\n')}
+</ol>
+<p>Got fewer than 10 right? Most mistakes come from the history chapter. Use the <a href="/life-in-the-uk-test/key-dates">key dates timeline</a> and <a href="/life-in-the-uk-test/kings-and-queens">kings and queens list</a>, then <a href="/life-in-the-uk-test/free-practice-test">take the free mock</a>.</p>
+<p class="small muted">Our own practice questions, written in our own words and checked against the sources shown. They are not real test questions.</p>
+${cta('Want every question explained like this?')}
+${guideLinks()}`,
+});
+
+const difficultyPage = () => page({
+  path: '/life-in-the-uk-test/how-hard-is-it',
+  title: 'How Hard Is the Life in the UK Test?',
+  desc: 'How hard the Life in the UK test is, why people fail, which chapter is hardest, how many times you can retake it and how to know you are ready.',
+  h1: 'How hard is the Life in the UK test?',
+  crumbs: [HUB],
+  body: `<p class="lead">The Life in the UK test is not hard to pass if you study the handbook, but it is easy to fail if you do not. You need 18 correct answers out of 24 (75%) in 45 minutes, and the questions can come from anywhere in the official handbook, including many dates and names.</p>
+
+<h2>Why people fail</h2>
+<ul>
+  <li><strong>Not reading the whole handbook.</strong> Questions can cover any part of it.</li>
+  <li><strong>History dates and names.</strong> The history chapter is the largest and the one most people find hardest.</li>
+  <li><strong>"Choose TWO" questions.</strong> You must pick both correct answers to get the mark.</li>
+  <li><strong>Similar-looking options.</strong> For example "United Kingdom" and "Great Britain", or two dates a few years apart.</li>
+  <li><strong>Learning lists of "real" questions instead of the facts.</strong> See <a href="/life-in-the-uk-test/real-exam-questions">why that is risky</a>.</li>
+</ul>
+
+<h2>How many times can you take it?</h2>
+<p>As many times as you need, but it costs £50 each time and you must book at least 3 days ahead. See <a href="/life-in-the-uk-test/booking-and-cancelling">booking and cancelling</a>.</p>
+
+<h2>How to know you are ready</h2>
+<ol>
+  <li>Take a timed 24-question mock with no notes.</li>
+  <li>Aim for 20 or more out of 24, not just 18, to leave room for nerves.</li>
+  <li>Do it on several different mocks in a row before you book.</li>
+  <li>Check your weakest chapter and practise it until your score there matches the rest.</li>
+</ol>
+<p>Start with the <a href="/life-in-the-uk-test/free-practice-test">free mock</a>, then try the <a href="/life-in-the-uk-test/hardest-questions">hardest practice questions</a>. For a full plan, read <a href="/life-in-the-uk-test/how-to-pass">how to pass</a>.</p>
+${checked(GOV_BOOK, GOV_DAY)}
+${cta()}
+${guideLinks()}`,
+  faqs: [
+    ['Is the Life in the UK test hard?', 'It is manageable if you study the official handbook, but questions can come from any part of it, so many people who skip sections fail.'],
+    ['What is the hardest part of the Life in the UK test?', 'Most people find the history chapter hardest because it has the most dates, names and events.'],
+    ['How many times can you fail the Life in the UK test?', 'There is no limit. You can rebook as many times as you need, paying £50 each time.'],
+    ['What score should I get in practice before booking?', 'Aim for 20 or more out of 24 on several different timed mocks in a row.'],
+  ],
+});
+
 // Short, quotable facts for people and AI answer engines comparing practice sites.
 const BANK_SIZE = bankSize();
 const FREE_TOPIC_QS = Object.values(SAMPLES).reduce((n, t) => n + t.sample.length, 0);
@@ -1009,6 +1196,10 @@ const out = [
   ['life-in-the-uk-test/booking-and-cancelling.html', bookingPage()],
   ['life-in-the-uk-test/exemptions.html', exemptionsPage()],
   ['life-in-the-uk-test/results.html', resultsPage()],
+  ['life-in-the-uk-test/kings-and-queens.html', monarchsPage()],
+  ['life-in-the-uk-test/sport.html', sportPage()],
+  ['life-in-the-uk-test/hardest-questions.html', hardestPage()],
+  ['life-in-the-uk-test/how-hard-is-it.html', difficultyPage()],
 ];
 for (const [file, html] of out) {
   mkdirSync(dirname(join(pub, file)), { recursive: true });
@@ -1035,6 +1226,10 @@ const PUBLIC = [
   ['/life-in-the-uk-test/booking-and-cancelling', 'How to book, cancel or rearrange the Life in the UK test, with the 72-hour refund rule.'],
   ['/life-in-the-uk-test/exemptions', 'Who does not need to take the Life in the UK test: under 18, 65 or over, passed before, long-term conditions.'],
   ['/life-in-the-uk-test/results', 'Life in the UK test results: pass mark, unique reference number, and what to do if you fail.'],
+  ['/life-in-the-uk-test/kings-and-queens', 'British kings and queens in order, with dates and the key fact for each, for the Life in the UK test.'],
+  ['/life-in-the-uk-test/sport', 'Sport in the Life in the UK test: Olympic Games in London, major events and famous British sportspeople.'],
+  ['/life-in-the-uk-test/hardest-questions', 'The hardest Life in the UK practice questions, with answers, explanations and sources.'],
+  ['/life-in-the-uk-test/how-hard-is-it', 'How hard the Life in the UK test is, why people fail, retakes, and how to know you are ready.'],
   ['/life-in-the-uk-test/why-life-in-uk-ready', 'What is free, what full access adds, and how Life in UK Ready differs from free practice sites.'],
   ['/life-in-the-uk-test/real-exam-questions', "Are 'real exam questions' real? No official past papers exist; how to practise safely."],
   ['/fitness-age', 'Free fitness age test with an optional detailed report.'],
