@@ -30,7 +30,6 @@
     $('s-ready').textContent = me.readiness === null ? '–' : `${me.readiness}%`;
     $('s-mocks').textContent = me.mocksTaken;
     $('s-seen').textContent = `${me.seenCount}`;
-    $('s-seen-l').textContent = `Questions seen in mocks, out of ${me.bankSize}`;
     $('chart').innerHTML = chart(me.history);
     const scored = me.chapters.filter((c) => c.total);
     $('chaps').innerHTML = scored.length

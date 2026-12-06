@@ -4,7 +4,7 @@ import { json, readJson, originOf, siteUrl } from '../lib/http.js';
 import { stripe } from '../lib/stripe.js';
 import {
   LIUK_PLANS, MOCK, CHAPTERS, freeMock, paidMock, chapterQuiz, topicPractice, score, progress,
-  publicQ, answerQ, getQuestion, bankSize,
+  publicQ, answerQ, getQuestion,
   categoryName,
 } from '../lib/liuk.js';
 import { db, enc, authUser, customerForUser, activeEntitlements, findCustomerByEmail, magicLink } from '../lib/supa.js';
@@ -292,7 +292,7 @@ const ACTIONS = {
       partner = { email: row?.customers?.email || null };
     }
     return json({
-      email: a.customer.email, expiresAt: a.ent.expires_at, bankSize: bankSize(), mistakesCount: mistakes.length, seenCount: seenInMocks.length,
+      email: a.customer.email, expiresAt: a.ent.expires_at, mistakesCount: mistakes.length, seenCount: seenInMocks.length,
       mocksAllowed: a.mocksAllowed, mocksUsed: mocksUsed(attempts, a.since), topup: planInfo(LIUK_PLANS.mocks10), partner, english: Boolean(englishEntitlement(a.ents)), ...rest,
     });
   },
