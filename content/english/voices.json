@@ -44,5 +44,28 @@
   "b2-06": {
     "A": "Lily - Velvety Actress",
     "B": "Alice - Clear, Engaging Educator"
+  },
+  "a1-01": {
+    "A": "George - Warm, Captivating Storyteller",
+    "B": "Alice - Clear, Engaging Educator"
+  },
+  "a1-02": {
+    "A": "Lily - Velvety Actress",
+    "B": "Daniel - Steady Broadcaster"
+  },
+  "a1-03": {
+    "A": "Alice - Clear, Engaging Educator"
+  },
+  "a2-01": {
+    "A": "Lily - Velvety Actress",
+    "B": "Daniel - Steady Broadcaster"
+  },
+  "a2-02": {
+    "A": "Alice - Clear, Engaging Educator",
+    "B": "George - Warm, Captivating Storyteller"
+  },
+  "a2-03": {
+    "A": "Lily - Velvety Actress",
+    "B": "Daniel - Steady Broadcaster"
   }
 }

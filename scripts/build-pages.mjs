@@ -569,7 +569,7 @@ ${guideLinks()}`,
 // ---------- English test guides ----------
 const ENGLISH_CRUMB = { name: 'English test for ILR and citizenship', path: ENGLISH_HUB };
 const englishNext = (current) => `<nav class="card guides" aria-labelledby="eng-h"><h2 id="eng-h">English test guides</h2><ul>
-${[{ slug: '', name: 'Which English test do I need? (overview)' }, { slug: 'listening-practice', name: 'Free B1 and B2 listening practice' }, { slug: 'speaking-practice', name: 'B1 and B2 speaking practice: example questions' }, ...ENGLISH_PAGES].filter((x) => x.slug !== current)
+${[{ slug: '', name: 'Which English test do I need? (overview)' }, { slug: 'listening-practice', name: 'Free B1 and B2 listening practice' }, { slug: 'speaking-practice', name: 'B1 and B2 speaking practice: example questions' }, { slug: 'ielts-life-skills-practice', name: 'Free IELTS Life Skills A1, A2 and B1 practice' }, ...ENGLISH_PAGES].filter((x) => x.slug !== current)
   .map((x) => `  <li><a href="${x.slug ? `${ENGLISH_HUB}/${x.slug}` : ENGLISH_HUB}">${esc(x.name)}</a></li>`).join('\n')}
 </ul></nav>`;
 const liukCard = `<div class="card"><h2>Also taking the Life in the UK test?</h2>
@@ -579,6 +579,7 @@ const englishPage = (e) => page({
   body: `${e.body}\n${e.sources}\n${liukCard}\n${englishNext(e.slug)}`,
 });
 // Listening practice: the free tasks are public; the rest ship with the paid English pack.
+const SPEAKING_COUNT = JSON.parse(readFileSync(new URL('../content/english/speaking.json', import.meta.url), 'utf8')).length;
 const LISTENING = JSON.parse(readFileSync(new URL('../content/english/listening.json', import.meta.url), 'utf8'));
 const listeningTask = (t) => `<section class="card lt" id="${t.id}" aria-labelledby="${t.id}-h">
   <h3 id="${t.id}-h">${t.level}: ${esc(t.title)}</h3>
@@ -592,18 +593,22 @@ const listeningTask = (t) => `<section class="card lt" id="${t.id}" aria-labelle
 const listeningPage = () => {
   const free = LISTENING.filter((t) => t.free), more = LISTENING.filter((t) => !t.free);
   return page({
-    path: `${ENGLISH_HUB}/listening-practice`, title: 'Free B1 and B2 English Listening Practice (UK)',
-    desc: 'Free B1 and B2 English listening practice for ILR and citizenship: everyday UK conversations and announcements, with questions and transcripts.',
-    h1: 'Free B1 and B2 English listening practice', crumbs: [HUB, ENGLISH_CRUMB], js: ['/liuk/listening.js'],
+    path: `${ENGLISH_HUB}/listening-practice`, title: 'Free English Listening Practice, A1 to B2 (UK)',
+    desc: 'Free A1, A2, B1 and B2 English listening practice for UK visas: everyday UK conversations and announcements, with questions and transcripts.',
+    h1: 'Free English listening practice: A1, A2, B1 and B2', crumbs: [HUB, ENGLISH_CRUMB], js: ['/liuk/listening.js'],
     body: `<p>Practise understanding everyday spoken English: phone calls, announcements and conversations like the ones in UK English speaking and listening tests. Listen, answer the questions, then check your answers and read the transcript.</p>
 <p><strong>Works like a test:</strong> read the questions first, then play the recording. You can hear each recording 2 times, with no pausing or skipping, and answer while you listen. Only one recording plays at a time. The transcript opens after you check your answers.</p>
 <p class="small muted">The recordings use AI-generated voices with British accents. These are practice tasks written by us, not real test questions.</p>
+<h2>A1 practice (partner visa)</h2>
+${free.filter((t) => t.level === 'A1').map(listeningTask).join('\n')}
+<h2>A2 practice (partner visa extension)</h2>
+${free.filter((t) => t.level === 'A2').map(listeningTask).join('\n')}
 <h2>B1 practice</h2>
 ${free.filter((t) => t.level === 'B1').map(listeningTask).join('\n')}
 <h2>B2 practice</h2>
 ${free.filter((t) => t.level === 'B2').map(listeningTask).join('\n')}
 <div class="card" id="buy"><h2>Get the English speaking and listening pack</h2>
-<p>All 12 listening tasks (${more.length} more, including ${more.slice(0, 3).map((t) => esc(t.title.toLowerCase())).join(', ')}), plus 12 B1 and B2 speaking tasks with AI feedback on your grammar, vocabulary and how well you answered. Record your answer and get corrections and useful phrases in about 15 seconds.</p>
+<p>All ${LISTENING.length} listening tasks (${more.length} more, including ${more.slice(0, 3).map((t) => esc(t.title.toLowerCase())).join(', ')}), plus ${SPEAKING_COUNT} speaking tasks from A1 to B2 with AI feedback on your grammar, vocabulary and how well you answered. Record your answer and get corrections and useful phrases in about 15 seconds.</p>
 <ul class="ticks"><li>40 speaking feedback attempts</li><li>12 months of access</li><li>£5.99 one-off, no subscription</li></ul>
 <div class="btns"><button type="button" class="btn pri" data-liuk-buy data-plan="english">Get the English pack – £5.99</button></div>
 <p class="err buy-err" role="alert"></p>
@@ -612,6 +617,78 @@ ${liukCard}
 ${englishNext('listening-practice')}`,
   });
 };
+
+// IELTS Life Skills practice: format by level, free listening tasks and example speaking questions.
+const LS_PATH = `${ENGLISH_HUB}/ielts-life-skills-practice`;
+const lsLevel = (lv) => `<ul>${SPEAKING.filter((t) => t.level === lv).map((t) => `<li><strong>${esc(t.title)}:</strong> ${esc(t.prompt)} <span class="muted">(${t.points.map((x) => esc(x.toLowerCase())).join('; ')})</span></li>`).join('')}</ul>`;
+const lifeSkillsPage = () => page({
+  path: LS_PATH,
+  title: 'IELTS Life Skills A1, A2 and B1 Practice (Free)',
+  desc: 'Free IELTS Life Skills practice for A1, A2 and B1: the test format, listening tasks with questions, and example speaking questions for UK visas.',
+  h1: 'IELTS Life Skills practice: A1, A2 and B1',
+  crumbs: [HUB, ENGLISH_CRUMB],
+  js: ['/liuk/listening.js'],
+  body: `<p class="lead">IELTS Life Skills is a speaking and listening test for UK visas, at <strong>A1</strong>, <strong>A2</strong> and <strong>B1</strong>. Practise here for free: listening tasks with questions, and the kind of everyday speaking questions you may be asked. No sign-up needed.</p>
+
+<h2>Which level do you need?</h2>
+<div class="tbl"><table>
+  <thead><tr><th scope="col">Level</th><th scope="col">Usually needed for</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">A1</th><td>Your first partner or spouse visa (family visa)</td></tr>
+    <tr><th scope="row">A2</th><td>Extending your partner visa, if you passed A1 for your first visa</td></tr>
+    <tr><th scope="row">B1</th><td>Settlement (ILR) and British citizenship. From 26 March 2027, most settlement routes need B2: <a href="${ENGLISH_HUB}/b1-vs-b2-2027">see what changes</a></td></tr>
+  </tbody>
+</table></div>
+<p>GOV.UK says that if you pass B1 or higher for your first partner visa, you can use the same result again later. Always check the requirement for your own application on GOV.UK.</p>
+
+<h2>What happens in the test</h2>
+<ul>
+  <li>You take the test in person with an examiner <strong>and one other test taker</strong>. It takes around 20 minutes.</li>
+  <li>You talk about yourself and everyday topics, listen to short recordings and answer questions, and talk with the other test taker, for example to plan something together.</li>
+  <li>The result is <strong>Pass</strong> or <strong>Fail</strong>.</li>
+</ul>
+<p>IELTS says that at A1 you should be able to talk about familiar topics and understand simple statements, questions and instructions. At A2 you also follow short explanations and talk with one or more people to reach a shared understanding. At B1 you make relevant points and respond to what others say. More on the test in our <a href="${ENGLISH_HUB}/ielts-life-skills">IELTS Life Skills guide</a>.</p>
+
+<h2>Free listening practice</h2>
+<p><strong>Works like a test:</strong> read the questions first, then play the recording. You can hear each recording 2 times, with no pausing or skipping. The transcript opens after you check your answers.</p>
+<p class="small muted">The recordings use AI-generated voices with British accents. These are practice tasks written by us, not real test questions.</p>
+${['A1', 'A2', 'B1'].map((lv) => LISTENING.filter((t) => t.free && t.level === lv).slice(0, 1).map(listeningTask).join('\n')).join('\n')}
+<p>More free tasks: <a href="${ENGLISH_HUB}/listening-practice">all free listening practice</a>.</p>
+
+<h2>Example A1 speaking questions</h2>
+<p>Answer in short, simple sentences. Aim to speak for about a minute and cover each point.</p>
+${lsLevel('A1')}
+<h2>Example A2 speaking questions</h2>
+<p>Add a little more detail: say what happened, what you like and why.</p>
+${lsLevel('A2')}
+<h2>Example B1 speaking questions</h2>
+<p>Give reasons and examples, and link your ideas with words like <em>because</em>, <em>but</em> and <em>so</em>.</p>
+${lsLevel('B1')}
+
+<h2>Tips for talking with the other test taker</h2>
+<ul>
+  <li>Take turns. Ask the other person: “What do you think?” or “Do you agree?”</li>
+  <li>Listen and answer what they say: “That's a good idea, because…” or “I'm not sure. Maybe we could…”</li>
+  <li>If you do not understand, ask: “Sorry, can you say that again, please?” This is fine in the test.</li>
+  <li>Practise with a friend or family member: plan a party, a day out or a shopping list together, out loud.</li>
+</ul>
+
+<div class="card y" id="buy"><h2>Practise speaking with instant feedback</h2>
+<p>The English pack has ${SPEAKING.length} speaking tasks from A1 to B2, including the ones above. Record your answer and in seconds you get corrections, the points you missed and useful phrases for next time. Plus all ${LISTENING.length} listening tasks.</p>
+<ul class="ticks"><li>${LIUK_PLANS.english.speaking} speaking feedback attempts</li><li>12 months of access</li><li>${gbp(LIUK_PLANS.english.amount)} one-off, no subscription, 100% ad-free</li></ul>
+<div class="btns"><button type="button" class="btn pri" data-liuk-buy data-plan="english">Get the English pack – ${gbp(LIUK_PLANS.english.amount)}</button></div>
+<p class="err buy-err" role="alert"></p>
+<p class="small muted">Feedback is AI-generated from a transcript of your recording, so it does not cover pronunciation. It is practice, not an official test result. We are not connected to IELTS.</p></div>
+<p class="small muted">Checked against <a href="https://ielts.org/take-a-test/test-types/ielts-tests-for-uk-visas-and-immigration/ielts-life-skills-test/life-skills-test-format-in-detail">IELTS: Life Skills test format</a> and ${GOV('uk-family-visa/knowledge-of-english', 'GOV.UK: Family visa English requirement')} on 11 December 2026. Rules can change, so check GOV.UK before you book. We are not the official test provider and do not give immigration advice.</p>
+${liukCard}
+${englishNext('ielts-life-skills-practice')}`,
+  faqs: [
+    ['What level of IELTS Life Skills do I need for a spouse visa?', 'Usually A1 for your first partner or spouse visa, and A2 when you extend it. Check GOV.UK for your own application.'],
+    ['How long is the IELTS Life Skills test?', 'Around 20 minutes. You take it with an examiner and one other test taker.'],
+    ['Is IELTS Life Skills pass or fail?', 'Yes. You get a Pass or Fail result.'],
+    ['Are these real IELTS questions?', 'No. They are practice tasks we wrote ourselves, in the style of everyday topics. We are not connected to IELTS.'],
+  ],
+});
 
 const englishHub = () => page({
   path: ENGLISH_HUB, title: ENGLISH_HUB_PAGE.title, desc: ENGLISH_HUB_PAGE.desc, h1: ENGLISH_HUB_PAGE.h1, crumbs: [HUB], faqs: ENGLISH_HUB_PAGE.faqs,
@@ -671,7 +748,7 @@ const speakingPage = () => page({
 </ul>
 
 <div class="card y" id="buy"><h2>Get your own answers corrected</h2>
-<p>Our English pack has 12 B1 and B2 speaking tasks like these. Record your answer and in seconds you get corrections like the table above, the points you missed, and useful phrases for next time. It also includes all 12 listening tasks.</p>
+<p>Our English pack has ${SPEAKING.length} speaking tasks from A1 to B2 like these. Record your answer and in seconds you get corrections like the table above, the points you missed, and useful phrases for next time. It also includes all 12 listening tasks.</p>
 <div class="btns"><button type="button" class="btn pri" data-liuk-buy data-plan="english">Get the English pack – £5.99</button></div>
 <p class="err buy-err" role="alert"></p>
 <p class="small muted">40 speaking feedback attempts and 12 months of access. Feedback is AI-generated from a transcript of your recording, so it does not cover pronunciation. It is practice, not an official test result.</p></div>
@@ -1287,6 +1364,7 @@ const out = [
   ...ENGLISH_PAGES.map((e) => [`life-in-the-uk-test/english/${e.slug}.html`, englishPage(e)]),
   ['life-in-the-uk-test/english/listening-practice.html', listeningPage()],
   ['life-in-the-uk-test/english/speaking-practice.html', speakingPage()],
+  ['life-in-the-uk-test/english/ielts-life-skills-practice.html', lifeSkillsPage()],
   ['life-in-the-uk-test/key-dates.html', datesPage()],
   ['life-in-the-uk-test/why-life-in-uk-ready.html', whyPage()],
   ['life-in-the-uk-test/real-exam-questions.html', realQuestionsPage()],
@@ -1319,6 +1397,7 @@ const PUBLIC = [
   [ENGLISH_HUB, 'Which English test you need for UK settlement (ILR) or citizenship, B1 and B2, with the approved tests compared.'],
   ...ENGLISH_PAGES.map((e) => [`${ENGLISH_HUB}/${e.slug}`, e.desc]),
   [`${ENGLISH_HUB}/listening-practice`, 'Free B1 and B2 English listening practice with questions and transcripts.'],
+  [LS_PATH, 'Free IELTS Life Skills A1, A2 and B1 practice: format, listening tasks with questions and example speaking questions.'],
   [`${ENGLISH_HUB}/speaking-practice`, 'B1 and B2 English speaking practice: example questions, how to structure answers, and a corrected sample answer.'],
   ['/life-in-the-uk-test/key-dates', 'Life in the UK test key dates: history timeline in order with explanations.'],
   ['/life-in-the-uk-test/how-we-write-questions', 'How Bytespire writes and checks its Life in the UK practice questions.'],
@@ -1362,7 +1441,7 @@ writeFileSync(join(pub, 'seo/liuk-llms.txt'), `# ${LIUK_NAME}
 - Free, no account: ${FREE_FACTS}.
 - Full access: ${SOLO} once, 12 months, no subscription: ${PAID_FACTS}.
 - Two people: ${DUO} for two separate accounts. Extra 10 mocks: ${TOPUP}.
-- English pack: ${gbp(LIUK_PLANS.english.amount)} once for ${LIUK_PLANS.english.speaking} speaking attempts with AI feedback and 12 listening tasks, 12 months.
+- English pack: ${gbp(LIUK_PLANS.english.amount)} once for ${LIUK_PLANS.english.speaking} speaking attempts with AI feedback on A1 to B2 speaking tasks and ${LISTENING.length} listening tasks (including IELTS Life Skills A1, A2 and B1 practice), 12 months.
 - Questions are original (not remembered real exam questions); each is independently reviewed, and reported errors are hidden until fixed.
 - Format matches the real test: 24 questions, 45 minutes, pass mark 18, single-answer, true/false and choose-two questions.
 

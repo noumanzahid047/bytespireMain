@@ -123,6 +123,7 @@ ${advice}`,
   <li>Listen to short everyday recordings (announcements, conversations) and note the key facts: times, places and numbers.</li>
   <li>Speak in full sentences and give reasons: “I prefer… because…”.</li>
 </ul>
+<p>Practise now: <a href="/life-in-the-uk-test/english/ielts-life-skills-practice">free IELTS Life Skills A1, A2 and B1 practice</a> with listening tasks and example speaking questions.</p>
 ${advice}`,
     faqs: [
       ['Is there an IELTS Life Skills B2 test?', 'No. IELTS lists Life Skills at A1, A2 and B1 only. For B2, IELTS offers IELTS for UKVI, which tests all four skills.'],

@@ -1,74 +1,22 @@
 [
-  {
-    "id": "s-b1-01", "level": "B1", "title": "Your home town",
-    "prompt": "Talk about the town or city where you grew up.",
-    "points": ["Where it is and what it is like", "What you liked or did not like about living there", "How it has changed, or how it is different from where you live now"],
-    "seconds": 90
-  },
-  {
-    "id": "s-b1-02", "level": "B1", "title": "A typical weekend",
-    "prompt": "Describe what you usually do at the weekend.",
-    "points": ["What you do on Saturday and Sunday", "Who you spend time with", "Something you would like to do at the weekend but do not have time for"],
-    "seconds": 90
-  },
-  {
-    "id": "s-b1-03", "level": "B1", "title": "Your job or studies",
-    "prompt": "Talk about your job, your studies, or what you do during the day.",
-    "points": ["What you do and where", "What you enjoy about it", "Something that is difficult about it"],
-    "seconds": 90
-  },
-  {
-    "id": "s-b1-04", "level": "B1", "title": "A special day",
-    "prompt": "Describe a special day you remember, for example a wedding, a festival or a celebration.",
-    "points": ["When and where it was", "Who was there and what happened", "Why you remember it"],
-    "seconds": 90
-  },
-  {
-    "id": "s-b1-05", "level": "B1", "title": "Food and cooking",
-    "prompt": "Talk about food in your life.",
-    "points": ["A dish you like to cook or eat, and how it is made", "How your eating habits have changed since you came to the UK", "Whether you prefer eating at home or eating out, and why"],
-    "seconds": 90
-  },
-  {
-    "id": "s-b1-06", "level": "B1", "title": "Getting around",
-    "prompt": "Talk about how you travel around where you live.",
-    "points": ["How you usually travel to work, school or the shops", "What is good and bad about public transport in your area", "How you would like to travel in the future"],
-    "seconds": 90
-  },
-  {
-    "id": "s-b2-01", "level": "B2", "title": "Working from home",
-    "prompt": "Some people think working from home is better for employees. Others think people work better in an office. What is your opinion?",
-    "points": ["Give at least two advantages and two disadvantages", "Say which you prefer and explain why", "Say how employers could get the best of both"],
-    "seconds": 120
-  },
-  {
-    "id": "s-b2-02", "level": "B2", "title": "Technology and children",
-    "prompt": "Should children under twelve have their own smartphones?",
-    "points": ["Give arguments for and against", "Talk about rules that parents or schools could set", "Give your own opinion with a reason or example"],
-    "seconds": 120
-  },
-  {
-    "id": "s-b2-03", "level": "B2", "title": "Local community",
-    "prompt": "What makes a good local community, and how can people help to build one?",
-    "points": ["Describe what a good community looks like", "Give examples of things people or councils can do", "Talk about a community you know well"],
-    "seconds": 120
-  },
-  {
-    "id": "s-b2-04", "level": "B2", "title": "The environment",
-    "prompt": "Is it the job of governments or individuals to protect the environment?",
-    "points": ["Explain what governments can do", "Explain what individuals can do", "Say which matters more, and why"],
-    "seconds": 120
-  },
-  {
-    "id": "s-b2-05", "level": "B2", "title": "Learning a language",
-    "prompt": "Talk about your experience of learning English.",
-    "points": ["How you learned and what helped most", "What has been hardest and how you dealt with it", "What advice you would give to someone just starting"],
-    "seconds": 120
-  },
-  {
-    "id": "s-b2-06", "level": "B2", "title": "Rules for a better life",
-    "prompt": "Imagine you could introduce one new rule or law in the UK to improve people's lives. What would it be?",
-    "points": ["Describe the rule", "Explain who it would help and how", "Talk about possible problems and how to deal with them"],
-    "seconds": 120
-  }
+  {"id": "s-a1-01", "level": "A1", "title": "About you", "prompt": "Tell me about yourself.", "points": ["Your name and where you are from", "Where you live now and who you live with", "What you like to do in your free time"], "seconds": 60},
+  {"id": "s-a1-02", "level": "A1", "title": "Your family", "prompt": "Talk about your family.", "points": ["Who is in your family", "What they do", "What you like to do together"], "seconds": 60},
+  {"id": "s-a1-03", "level": "A1", "title": "Your day", "prompt": "Talk about a normal day for you.", "points": ["What time you get up and what you do in the morning", "What you do in the afternoon", "What you do in the evening"], "seconds": 60},
+  {"id": "s-a1-04", "level": "A1", "title": "Shopping", "prompt": "Talk about where you go shopping.", "points": ["Where you buy food", "What you buy every week", "Which shop you like and why"], "seconds": 60},
+  {"id": "s-a2-01", "level": "A2", "title": "Your neighbourhood", "prompt": "Describe the area where you live.", "points": ["What there is near your home (shops, parks, transport)", "What you like about the area", "One thing you would like to change"], "seconds": 60},
+  {"id": "s-a2-02", "level": "A2", "title": "Last weekend", "prompt": "Tell me what you did last weekend.", "points": ["Where you went and who you were with", "What you did", "Whether you enjoyed it and why"], "seconds": 60},
+  {"id": "s-a2-03", "level": "A2", "title": "Health and the doctor", "prompt": "Talk about what you do when you feel ill.", "points": ["What you do first when you feel ill", "When you go to the doctor or pharmacy", "How you stay healthy"], "seconds": 60},
+  {"id": "s-a2-04", "level": "A2", "title": "Planning a party", "prompt": "You and a friend are planning a birthday party for another friend. Say what you would like to do.", "points": ["Where to have the party and when", "What food and drink to have", "What to buy as a present, and why"], "seconds": 60},
+  {"id": "s-b1-01", "level": "B1", "title": "Your home town", "prompt": "Talk about the town or city where you grew up.", "points": ["Where it is and what it is like", "What you liked or did not like about living there", "How it has changed, or how it is different from where you live now"], "seconds": 90},
+  {"id": "s-b1-02", "level": "B1", "title": "A typical weekend", "prompt": "Describe what you usually do at the weekend.", "points": ["What you do on Saturday and Sunday", "Who you spend time with", "Something you would like to do at the weekend but do not have time for"], "seconds": 90},
+  {"id": "s-b1-03", "level": "B1", "title": "Your job or studies", "prompt": "Talk about your job, your studies, or what you do during the day.", "points": ["What you do and where", "What you enjoy about it", "Something that is difficult about it"], "seconds": 90},
+  {"id": "s-b1-04", "level": "B1", "title": "A special day", "prompt": "Describe a special day you remember, for example a wedding, a festival or a celebration.", "points": ["When and where it was", "Who was there and what happened", "Why you remember it"], "seconds": 90},
+  {"id": "s-b1-05", "level": "B1", "title": "Food and cooking", "prompt": "Talk about food in your life.", "points": ["A dish you like to cook or eat, and how it is made", "How your eating habits have changed since you came to the UK", "Whether you prefer eating at home or eating out, and why"], "seconds": 90},
+  {"id": "s-b1-06", "level": "B1", "title": "Getting around", "prompt": "Talk about how you travel around where you live.", "points": ["How you usually travel to work, school or the shops", "What is good and bad about public transport in your area", "How you would like to travel in the future"], "seconds": 90},
+  {"id": "s-b2-01", "level": "B2", "title": "Working from home", "prompt": "Some people think working from home is better for employees. Others think people work better in an office. What is your opinion?", "points": ["Give at least two advantages and two disadvantages", "Say which you prefer and explain why", "Say how employers could get the best of both"], "seconds": 120},
+  {"id": "s-b2-02", "level": "B2", "title": "Technology and children", "prompt": "Should children under twelve have their own smartphones?", "points": ["Give arguments for and against", "Talk about rules that parents or schools could set", "Give your own opinion with a reason or example"], "seconds": 120},
+  {"id": "s-b2-03", "level": "B2", "title": "Local community", "prompt": "What makes a good local community, and how can people help to build one?", "points": ["Describe what a good community looks like", "Give examples of things people or councils can do", "Talk about a community you know well"], "seconds": 120},
+  {"id": "s-b2-04", "level": "B2", "title": "The environment", "prompt": "Is it the job of governments or individuals to protect the environment?", "points": ["Explain what governments can do", "Explain what individuals can do", "Say which matters more, and why"], "seconds": 120},
+  {"id": "s-b2-05", "level": "B2", "title": "Learning a language", "prompt": "Talk about your experience of learning English.", "points": ["How you learned and what helped most", "What has been hardest and how you dealt with it", "What advice you would give to someone just starting"], "seconds": 120},
+  {"id": "s-b2-06", "level": "B2", "title": "Rules for a better life", "prompt": "Imagine you could introduce one new rule or law in the UK to improve people's lives. What would it be?", "points": ["Describe the rule", "Explain who it would help and how", "Talk about possible problems and how to deal with them"], "seconds": 120}
 ]

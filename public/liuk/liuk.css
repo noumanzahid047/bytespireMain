@@ -152,3 +152,4 @@ ul.plain{list-style:none;padding:0}
 .calc .checks li span{font-weight:800}
 .calc .checks li.ok span{color:#2e9e5b}
 .calc .checks li.bad span{color:#c8372d}
+.lvl-pick{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-weight:700;margin:6px 0 18px}.lvl-pick select.btn{min-width:240px}

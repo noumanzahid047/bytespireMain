@@ -1,11 +1,13 @@
-// Buyers' English pack: speaking tasks with AI feedback, and all 12 listening tasks.
+// Buyers' English pack: speaking tasks with AI feedback, and all listening tasks.
 // Kept light: one API call on load, recordings are fetched only when played, listening.js
 // loads only once the tasks are on the page, and answers are recorded at a low bitrate.
 (() => {
   const $ = (id) => document.getElementById(id);
   const S = window.LiukSession;
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const LEVEL = { below_b1: 'Below B1', b1: 'B1', b2: 'B2', above_b2: 'Above B2' };
+  const LEVEL = { below_a1: 'Below A1', a1: 'A1', a2: 'A2', below_b1: 'Below B1', b1: 'B1', b2: 'B2', above_b2: 'Above B2' };
+  let lvl = ''; try { lvl = localStorage.getItem('liuk.englvl') || ''; } catch { /* private mode */ }
+  const atLvl = (t) => !lvl || t.level === lvl;
   const MAX_SEC = 150;
   let me, task, rec, chunks = [], timer, started = 0;
 
@@ -50,7 +52,7 @@
     $('s-left').textContent = left();
     $('s-done').textContent = me.speakingUsed;
     const done = new Set(me.attempts.map((a) => a.task_id));
-    $('sp-list').innerHTML = me.speaking.map((t) => `<button type="button" class="card sp-task" data-id="${t.id}"><span class="eyebrow">${t.level} · ${t.seconds / 60} min${done.has(t.id) ? ' · done' : ''}</span><strong>${esc(t.title)}</strong><span class="small muted">${esc(t.prompt)}</span></button>`).join('');
+    $('sp-list').innerHTML = me.speaking.filter(atLvl).map((t) => `<button type="button" class="card sp-task" data-id="${t.id}"><span class="eyebrow">${t.level} · ${t.seconds % 60 ? `${t.seconds} sec` : `${t.seconds / 60} min`}${done.has(t.id) ? ' · done' : ''}</span><strong>${esc(t.title)}</strong><span class="small muted">${esc(t.prompt)}</span></button>`).join('');
     const recent = me.attempts.slice(0, 5);
     $('recent').innerHTML = recent.length ? `<h3 style="margin-top:22px">Your recent answers</h3><ul class="plain">${recent.map((a) => {
       const t = me.speaking.find((x) => x.id === a.task_id);
@@ -67,7 +69,8 @@
       <p><button type="button" class="btn pri lt-check">Check my answers</button> <span class="lt-score" role="status"></span></p>
       <details class="lt-transcript"><summary>Show the transcript</summary>${t.lines.map(([who, text]) => `<p>${t.multi ? `<strong>${who === 'A' ? 'Speaker 1' : 'Speaker 2'}:</strong> ` : ''}${esc(text)}</p>`).join('')}</details>
     </section></details>`;
-    $('lt-list').innerHTML = me.listening.map(box).join('');
+    $('s-lt').textContent = me.listening.length;
+    $('lt-list').innerHTML = me.listening.filter(atLvl).map(box).join('');
     const s = document.createElement('script'); s.src = '/liuk/listening.js'; document.body.append(s);
   }
 
@@ -141,6 +144,8 @@
     me = m;
     $('who').textContent = `Signed in as ${me.email}. Access until ${new Date(me.expiresAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}.`;
     if (me.liuk) $('nav-liuk').hidden = false;
+    $('lvl').value = lvl;
+    $('lvl').addEventListener('change', () => { lvl = $('lvl').value; try { localStorage.setItem('liuk.englvl', lvl); } catch { /* private mode */ } home(); listening(); });
     home(); listening(); show('home');
   }).catch(fail);
 })();
