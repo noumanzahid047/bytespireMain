@@ -52,7 +52,7 @@
     $('s-left').textContent = left();
     $('s-done').textContent = me.speakingUsed;
     const done = new Set(me.attempts.map((a) => a.task_id));
-    $('sp-list').innerHTML = me.speaking.filter(atLvl).map((t) => `<button type="button" class="card sp-task" data-id="${t.id}"><span class="eyebrow">${t.level} · ${t.seconds % 60 ? `${t.seconds} sec` : `${t.seconds / 60} min`}${done.has(t.id) ? ' · done' : ''}</span><strong>${esc(t.title)}</strong><span class="small muted">${esc(t.prompt)}</span></button>`).join('');
+    $('sp-list').innerHTML = me.speaking.filter(atLvl).map((t) => `<button type="button" class="card sp-task" data-id="${t.id}"><span class="eyebrow">${t.level} · ${t.seconds === 90 ? '1½ min' : t.seconds % 60 ? `${t.seconds} sec` : `${t.seconds / 60} min`}${done.has(t.id) ? ' · done' : ''}</span><strong>${esc(t.title)}</strong><span class="small muted">${esc(t.prompt)}</span></button>`).join('');
     const recent = me.attempts.slice(0, 5);
     $('recent').innerHTML = recent.length ? `<h3 style="margin-top:22px">Your recent answers</h3><ul class="plain">${recent.map((a) => {
       const t = me.speaking.find((x) => x.id === a.task_id);
