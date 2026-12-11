@@ -51,6 +51,8 @@ const guideLinks = () => `<nav class="card guides" aria-labelledby="more-h"><h2 
   <li><a href="/life-in-the-uk-test/what-to-bring">What to bring: ID rules for test day</a></li>
   <li><a href="/life-in-the-uk-test/results">Results and your reference number</a></li>
   <li><a href="/life-in-the-uk-test/exemptions">Who does not need the test</a></li>
+  <li><a href="/life-in-the-uk-test/ilr-absence-calculator">ILR absence calculator (180-day rule)</a></li>
+  <li><a href="/life-in-the-uk-test/citizenship-calculator">Citizenship absence and eligibility calculator</a></li>
   <li><a href="/life-in-the-uk-test/questions">Life in the UK test questions by topic</a></li>
   <li><a href="/life-in-the-uk-test/english">English test for ILR and citizenship (B1 and B2)</a></li>
   ${CHAPTER_PAGES.map((c) => `<li><a href="/life-in-the-uk-test/${c.slug}">${esc(c.name)}: guide and free quiz</a></li>`).join('\n  ')}
@@ -125,7 +127,7 @@ ${faqs.length ? faqHtml(faqs) : ''}
 <footer class="band"><div class="wrap">
   <p class="disclaimer"><strong>Bytespire is an independent practice resource. Not affiliated with or endorsed by the Home Office or the UK Government.</strong> Book the official test at ${GOVUK}. We do not give immigration advice.</p>
   <div class="cols">
-    <div><a class="brand" href="/" style="color:var(--ink)">Bytespire</a><p class="small" style="margin-top:6px">Online assessments and practice tests. One-off prices, no subscriptions.</p></div>
+    <div><a class="brand" href="/" style="color:var(--ink)">Bytespire</a><p class="small" style="margin-top:6px">Online assessments and practice tests. One-off prices, no subscriptions, 100% ad-free.</p></div>
     <div><strong style="color:var(--ink)">Life in the UK</strong><a href="/life-in-the-uk-test/free-practice-test">Free practice test</a><a href="/life-in-the-uk-test/format-and-pass-mark">Format and pass mark</a><a href="/life-in-the-uk-test/how-to-pass">How to pass</a><a href="/life-in-the-uk-test/questions">Questions by topic</a><a href="/life-in-the-uk-test/english">English test (B1/B2)</a><a href="/life-in-the-uk-test/how-we-write-questions">How we write questions</a></div>
     <div><strong style="color:var(--ink)">Company</strong><a href="/about">About Bytespire</a><a href="/terms">Terms &amp; conditions</a><a href="/privacy">Privacy policy</a><a href="/refunds">Refund policy</a></div>
   </div>
@@ -1175,6 +1177,103 @@ ${guideLinks()}`,
   ],
 });
 
+// ---------- absence calculators (all maths runs in the browser: public/liuk/absence.js) ----------
+const GOV_CIT = GOV('apply-citizenship-indefinite-leave-to-remain/eligibility', 'GOV.UK: Citizenship if you have settlement');
+const GOV_CIT_SPOUSE = GOV('apply-citizenship-spouse/eligibility', 'GOV.UK: Citizenship if your spouse is British');
+const GOV_CR = GOV('guidance/immigration-rules/immigration-rules-appendix-continuous-residence', 'Immigration Rules: Appendix Continuous Residence');
+const NOT_ADVICE = '<p class="small muted"><strong>General information, not immigration advice.</strong> This calculator shows the standard limits only. The Home Office can apply discretion, some routes and older permissions have different rules, and rules can change. For advice on your own case, speak to a regulated immigration adviser.</p>';
+const tripsCard = (mode, fields) => `<section class="card calc" id="calc" data-mode="${mode}" aria-labelledby="calc-h">
+  <h2 id="calc-h">Your trips outside the UK</h2>
+  <p class="small muted">Add every trip in the period. Your dates stay in this browser only: nothing is sent to us, and you do not need an account.</p>
+  <div class="trips"></div>
+  <div class="btns"><button type="button" class="btn" data-add>Add a trip</button><button type="button" class="btn ghost" data-clear>Clear all trips</button></div>
+  <div class="opts-row">${fields}</div>
+  <div class="calc-out" aria-live="polite"></div>
+</section>`;
+const calcLinks = (current) => `<p>${[
+  ['/life-in-the-uk-test/ilr-absence-calculator', 'ILR absence calculator (180-day rule)'],
+  ['/life-in-the-uk-test/citizenship-calculator', 'Citizenship absence and eligibility date calculator'],
+].filter(([p]) => !p.endsWith(current)).map(([p, t]) => `Also try the <a href="${p}">${t}</a>.`).join(' ')}</p>`;
+const appField = '<label>Date you will apply<input type="date" name="app"></label>';
+const calcLd = (name, path, desc) => ({ '@type': 'WebApplication', name, url: publicUrl(path), description: desc, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'GBP' } });
+
+const ILR_CALC_PATH = '/life-in-the-uk-test/ilr-absence-calculator';
+const ILR_CALC_DESC = 'Free ILR absence calculator: add your trips abroad and check the 180 days in any 12 months rule. No sign-up, and your dates never leave your device.';
+const ilrCalcPage = () => page({
+  path: ILR_CALC_PATH,
+  title: 'ILR Absence Calculator: 180-Day Rule Checker',
+  desc: ILR_CALC_DESC,
+  h1: 'ILR absence calculator: check the 180-day rule',
+  crumbs: [HUB],
+  js: ['/liuk/absence.js'],
+  ld: [calcLd('ILR absence calculator', ILR_CALC_PATH, ILR_CALC_DESC)],
+  body: `<p class="lead">For most routes to indefinite leave to remain (ILR), you must not have spent <strong>more than 180 days outside the UK in any 12-month period</strong> during your qualifying period. Add your trips below and this calculator finds your worst 12 months.</p>
+${tripsCard('ilr', `${appField}<label>Qualifying period<select name="years"><option value="2">2 years</option><option value="3">3 years</option><option value="5" selected>5 years</option><option value="10">10 years</option></select></label>`)}
+${NOT_ADVICE}
+
+<h2>How the 180-day rule works</h2>
+<p>The Immigration Rules say you must not have been outside the UK for more than 180 days in <em>any</em> 12-month period. That means every possible 12 months, not just calendar years or the 12 months before you apply. A long trip that crosses two years can push one 12-month period over the limit even if each calendar year looks fine.</p>
+<p>Only whole days count: the day you leave the UK and the day you come back are not counted as days abroad. So a trip leaving on 1 March and returning on 10 March counts as 8 days.</p>
+<p>Your qualifying period depends on your route, for example 5 years on many work routes. Check the guidance for your route on GOV.UK. Some absences, such as for serious illness or a crisis, may not count; this calculator cannot judge those.</p>
+
+<h2>Next step: the Life in the UK test</h2>
+<p>Most people applying for ILR also need to pass the Life in the UK test. <a href="/life-in-the-uk-test/free-practice-test">Take a free 24-question mock</a>: no sign-up needed.</p>
+${calcLinks('ilr-absence-calculator')}
+${checked(GOV_CR)}
+${cta()}
+${guideLinks()}`,
+  faqs: [
+    ['How many days can I spend outside the UK before ILR?', 'On most routes, no more than 180 days in any 12-month period during your qualifying period. Check the rules for your route on GOV.UK.'],
+    ['Do the days I travel count as days abroad?', 'No. Only whole days outside the UK count, so the day you leave and the day you return are not counted.'],
+    ['Is it 180 days per calendar year?', 'No. It is any 12-month period, so the calculator checks every possible 12 months in your qualifying period.'],
+    ['Do you store my travel dates?', 'No. The calculator runs in your browser and your dates are saved only on your device. Nothing is sent to us and you do not need an account.'],
+  ],
+});
+
+const CIT_CALC_PATH = '/life-in-the-uk-test/citizenship-calculator';
+const CIT_CALC_DESC = 'Free British citizenship calculator: check the 450-day and 90-day absence limits and find the earliest date you can apply. No sign-up needed.';
+const citCalcPage = () => page({
+  path: CIT_CALC_PATH,
+  title: 'Citizenship Absence Calculator and Earliest Apply Date',
+  desc: CIT_CALC_DESC,
+  h1: 'British citizenship calculator: absences and earliest date to apply',
+  crumbs: [HUB],
+  js: ['/liuk/absence.js'],
+  ld: [calcLd('British citizenship absence calculator', CIT_CALC_PATH, CIT_CALC_DESC)],
+  body: `<p class="lead">To apply for British citizenship you must usually have spent <strong>no more than 450 days outside the UK in the 5 years</strong> before your application, and <strong>no more than 90 days in the last 12 months</strong>. If your husband, wife or civil partner is British, the limit is 270 days in 3 years. This calculator checks your trips and finds the earliest date you can apply.</p>
+${tripsCard('cit', `<label>How are you applying?<select name="route"><option value="standard">I have ILR or settled status (5 years)</option><option value="spouse">My spouse or civil partner is British (3 years)</option></select></label>
+<label>Date you started living in the UK<input type="date" name="arrived"></label>
+<label>Date you got ILR or settled status<input type="date" name="ilr"></label>
+${appField}`)}
+${NOT_ADVICE}
+
+<h2>The rules this calculator checks</h2>
+<div class="tbl"><table>
+  <thead><tr><th scope="col">Rule</th><th scope="col">ILR or settled status</th><th scope="col">Spouse or civil partner of a British citizen</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Lived in the UK for</th><td>5 years</td><td>3 years</td></tr>
+    <tr><th scope="row">Most days outside the UK in that time</th><td>450</td><td>270</td></tr>
+    <tr><th scope="row">Most days outside the UK in the last 12 months</th><td>90</td><td>90</td></tr>
+    <tr><th scope="row">In the UK exactly 5 or 3 years before the Home Office receives your application</th><td>Yes</td><td>Yes</td></tr>
+    <tr><th scope="row">Held ILR or settled status for</th><td>12 months</td><td>Can apply as soon as you have it</td></tr>
+  </tbody>
+</table></div>
+<p>Dates count from the day the Home Office <em>receives</em> your application. As with ILR, only whole days abroad count: the day you leave and the day you return are not counted. You also need to meet the other requirements, including the English language requirement, the Life in the UK test and good character.</p>
+
+<h2>Have you passed the Life in the UK test?</h2>
+<p>You need a pass to apply for citizenship. If you passed it for ILR, you use the same pass. If not, <a href="/life-in-the-uk-test/free-practice-test">try a free 24-question mock</a>: no sign-up needed.</p>
+${calcLinks('citizenship-calculator')}
+${checked(GOV_CIT, GOV_CIT_SPOUSE)}
+${cta()}
+${guideLinks()}`,
+  faqs: [
+    ['How many days can I be out of the UK before applying for citizenship?', 'Usually no more than 450 days in the 5 years before your application and no more than 90 days in the last 12 months. If your spouse or civil partner is British, it is 270 days in 3 years and 90 days in the last 12 months.'],
+    ['Do I need to be in the UK exactly 5 years before I apply?', 'Yes. GOV.UK says you must have been physically present in the UK exactly 5 years (or 3 years if your spouse is British) before the day the Home Office receives your application.'],
+    ['How long after ILR can I apply for citizenship?', 'Usually 12 months after getting ILR or settled status. If you are married to or in a civil partnership with a British citizen, you can apply as soon as you have it.'],
+    ['Do you store my travel dates?', 'No. The calculator runs in your browser and your dates are saved only on your device. Nothing is sent to us and you do not need an account.'],
+  ],
+});
+
 // ---------- write ----------
 const out = [
   ['life-in-the-uk-test/format-and-pass-mark.html', formatPage()],
@@ -1199,6 +1298,8 @@ const out = [
   ['life-in-the-uk-test/sport.html', sportPage()],
   ['life-in-the-uk-test/hardest-questions.html', hardestPage()],
   ['life-in-the-uk-test/how-hard-is-it.html', difficultyPage()],
+  ['life-in-the-uk-test/ilr-absence-calculator.html', ilrCalcPage()],
+  ['life-in-the-uk-test/citizenship-calculator.html', citCalcPage()],
 ];
 for (const [file, html] of out) {
   mkdirSync(dirname(join(pub, file)), { recursive: true });
@@ -1231,6 +1332,8 @@ const PUBLIC = [
   ['/life-in-the-uk-test/how-hard-is-it', 'How hard the Life in the UK test is, why people fail, retakes, and how to know you are ready.'],
   ['/life-in-the-uk-test/why-life-in-uk-ready', 'What is free, what full access adds, and how Life in UK Ready differs from free practice sites.'],
   ['/life-in-the-uk-test/real-exam-questions', "Are 'real exam questions' real? No official past papers exist; how to practise safely."],
+  [ILR_CALC_PATH, 'Free ILR absence calculator: check the 180 days in any 12 months rule. Runs in your browser, no sign-up.'],
+  [CIT_CALC_PATH, 'Free British citizenship calculator: 450-day and 90-day absence limits and the earliest date to apply.'],
   ['/fitness-age', 'Free fitness age test with an optional detailed report.'],
   ['/about', 'About Bytespire Ltd, a UK company, with contact details.'],
   ['/terms', 'Terms and conditions.'],

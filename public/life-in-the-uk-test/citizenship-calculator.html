@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Citizenship Absence Calculator and Earliest Apply Date</title>
+<meta name="description" content="Free British citizenship calculator: check the 450-day and 90-day absence limits and find the earliest date you can apply. No sign-up needed.">
+<link rel="canonical" href="https://lifeinukready.co.uk/citizenship-calculator">
+<meta property="og:type" content="article">
+<meta property="og:title" content="British citizenship calculator: absences and earliest date to apply">
+<meta property="og:description" content="Free British citizenship calculator: check the 450-day and 90-day absence limits and find the earliest date you can apply. No sign-up needed.">
+<meta property="og:url" content="https://lifeinukready.co.uk/citizenship-calculator">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/liuk/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/liuk/apple-touch-icon.png"><link rel="manifest" href="/liuk/site.webmanifest"><meta name="theme-color" content="#1d4ed8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script><script src="/theme.js" defer></script>
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/test.css">
+<link rel="stylesheet" href="/liuk/liuk.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://bytespire.store/#org","name":"Bytespire Ltd","url":"https://bytespire.store","logo":"https://bytespire.store/favicon.svg","contactPoint":{"@type":"ContactPoint","email":"info@bytespire.store","contactType":"customer support"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Life in UK Ready","item":"https://lifeinukready.co.uk/"},{"@type":"ListItem","position":2,"name":"British citizenship calculator: absences and earliest date to apply","item":"https://lifeinukready.co.uk/citizenship-calculator"}]},{"@type":"Article","headline":"British citizenship calculator: absences and earliest date to apply","description":"Free British citizenship calculator: check the 450-day and 90-day absence limits and find the earliest date you can apply. No sign-up needed.","dateModified":"2026-12-03","author":{"@id":"https://bytespire.store/#org"},"publisher":{"@id":"https://bytespire.store/#org"},"mainEntityOfPage":"https://lifeinukready.co.uk/citizenship-calculator"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many days can I be out of the UK before applying for citizenship?","acceptedAnswer":{"@type":"Answer","text":"Usually no more than 450 days in the 5 years before your application and no more than 90 days in the last 12 months. If your spouse or civil partner is British, it is 270 days in 3 years and 90 days in the last 12 months."}},{"@type":"Question","name":"Do I need to be in the UK exactly 5 years before I apply?","acceptedAnswer":{"@type":"Answer","text":"Yes. GOV.UK says you must have been physically present in the UK exactly 5 years (or 3 years if your spouse is British) before the day the Home Office receives your application."}},{"@type":"Question","name":"How long after ILR can I apply for citizenship?","acceptedAnswer":{"@type":"Answer","text":"Usually 12 months after getting ILR or settled status. If you are married to or in a civil partnership with a British citizen, you can apply as soon as you have it."}},{"@type":"Question","name":"Do you store my travel dates?","acceptedAnswer":{"@type":"Answer","text":"No. The calculator runs in your browser and your dates are saved only on your device. Nothing is sent to us and you do not need an account."}}]},{"@type":"WebApplication","name":"British citizenship absence calculator","url":"https://lifeinukready.co.uk/citizenship-calculator","description":"Free British citizenship calculator: check the 450-day and 90-day absence limits and find the earliest date you can apply. No sign-up needed.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}}]}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="Life in UK Ready home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#ffd84a"/><path d="M9 16.5l4.6 4.6L23.5 11" fill="none" stroke="#0b1f4d" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Life in UK Ready</a>
+  <nav aria-label="Main"><a href="/">Life in the UK test</a><a href="/free-practice-test">Free practice test</a><a href="/#pricing">Pricing</a><a href="/liuk/login">Sign in</a></nav>
+</div></header>
+
+<main class="band"><article class="doc guide">
+  <nav aria-label="Breadcrumb" class="small muted"><a href="/">Home</a> › British citizenship calculator: absences and earliest date to apply</nav>
+  <h1>British citizenship calculator: absences and earliest date to apply</h1>
+  <p class="meta">Last updated 3 December 2026 · By Bytespire · <a href="/how-we-write-questions">How we write our questions</a></p>
+<p class="lead">To apply for British citizenship you must usually have spent <strong>no more than 450 days outside the UK in the 5 years</strong> before your application, and <strong>no more than 90 days in the last 12 months</strong>. If your husband, wife or civil partner is British, the limit is 270 days in 3 years. This calculator checks your trips and finds the earliest date you can apply.</p>
+<section class="card calc" id="calc" data-mode="cit" aria-labelledby="calc-h">
+  <h2 id="calc-h">Your trips outside the UK</h2>
+  <p class="small muted">Add every trip in the period. Your dates stay in this browser only: nothing is sent to us, and you do not need an account.</p>
+  <div class="trips"></div>
+  <div class="btns"><button type="button" class="btn" data-add>Add a trip</button><button type="button" class="btn ghost" data-clear>Clear all trips</button></div>
+  <div class="opts-row"><label>How are you applying?<select name="route"><option value="standard">I have ILR or settled status (5 years)</option><option value="spouse">My spouse or civil partner is British (3 years)</option></select></label>
+<label>Date you started living in the UK<input type="date" name="arrived"></label>
+<label>Date you got ILR or settled status<input type="date" name="ilr"></label>
+<label>Date you will apply<input type="date" name="app"></label></div>
+  <div class="calc-out" aria-live="polite"></div>
+</section>
+<p class="small muted"><strong>General information, not immigration advice.</strong> This calculator shows the standard limits only. The Home Office can apply discretion, some routes and older permissions have different rules, and rules can change. For advice on your own case, speak to a regulated immigration adviser.</p>
+
+<h2>The rules this calculator checks</h2>
+<div class="tbl"><table>
+  <thead><tr><th scope="col">Rule</th><th scope="col">ILR or settled status</th><th scope="col">Spouse or civil partner of a British citizen</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Lived in the UK for</th><td>5 years</td><td>3 years</td></tr>
+    <tr><th scope="row">Most days outside the UK in that time</th><td>450</td><td>270</td></tr>
+    <tr><th scope="row">Most days outside the UK in the last 12 months</th><td>90</td><td>90</td></tr>
+    <tr><th scope="row">In the UK exactly 5 or 3 years before the Home Office receives your application</th><td>Yes</td><td>Yes</td></tr>
+    <tr><th scope="row">Held ILR or settled status for</th><td>12 months</td><td>Can apply as soon as you have it</td></tr>
+  </tbody>
+</table></div>
+<p>Dates count from the day the Home Office <em>receives</em> your application. As with ILR, only whole days abroad count: the day you leave and the day you return are not counted. You also need to meet the other requirements, including the English language requirement, the Life in the UK test and good character.</p>
+
+<h2>Have you passed the Life in the UK test?</h2>
+<p>You need a pass to apply for citizenship. If you passed it for ILR, you use the same pass. If not, <a href="/free-practice-test">try a free 24-question mock</a>: no sign-up needed.</p>
+<p>Also try the <a href="/ilr-absence-calculator">ILR absence calculator (180-day rule)</a>.</p>
+<p class="small muted">Checked against <a href="https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain/eligibility">GOV.UK: Citizenship if you have settlement</a> and <a href="https://www.gov.uk/apply-citizenship-spouse/eligibility">GOV.UK: Citizenship if your spouse is British</a> on 5 December 2026. Rules can change, so check GOV.UK before your test. We are not the official test provider and do not give immigration advice.</p>
+<div class="card y">
+  <h2>Ready for full timed mocks?</h2>
+  <p>Full access is £6.99 once: 10 timed mock tests, unlimited topic practice, every answer explained and a weak-topics study sheet, for 12 months. Applying with a partner? Two separate accounts cost £9.99.</p>
+  <div class="btns"><button type="button" class="btn pri" data-liuk-buy data-plan="solo">Get full access – £6.99</button><button type="button" class="btn" data-liuk-buy data-plan="duo">For 2 people – £9.99</button></div>
+  <p class="err buy-err" role="alert"></p>
+  <p class="small muted">Or <a href="/free-practice-test">take the free 24-question mock</a> first. One-off payment including VAT, no subscription.</p>
+</div>
+<nav class="card guides" aria-labelledby="more-h"><h2 id="more-h">More Life in the UK guides</h2><ul>
+  <li><a href="/free-practice-test">Free Life in the UK practice test (24 questions)</a></li>
+  <li><a href="/format-and-pass-mark">Life in the UK test format, pass mark and cost</a></li>
+  <li><a href="/how-to-pass">How to pass the Life in the UK test</a></li>
+  <li><a href="/key-dates">Key dates: history timeline</a></li>
+  <li><a href="/kings-and-queens">Kings and queens in order</a></li>
+  <li><a href="/sport">Sport: events and famous sportspeople</a></li>
+  <li><a href="/hardest-questions">Hardest practice questions</a></li>
+  <li><a href="/how-hard-is-it">How hard is the test?</a></li>
+  <li><a href="/booking-and-cancelling">Booking, cancelling and refunds</a></li>
+  <li><a href="/what-to-bring">What to bring: ID rules for test day</a></li>
+  <li><a href="/results">Results and your reference number</a></li>
+  <li><a href="/exemptions">Who does not need the test</a></li>
+  <li><a href="/ilr-absence-calculator">ILR absence calculator (180-day rule)</a></li>
+  <li><a href="/citizenship-calculator">Citizenship absence and eligibility calculator</a></li>
+  <li><a href="/questions">Life in the UK test questions by topic</a></li>
+  <li><a href="/english">English test for ILR and citizenship (B1 and B2)</a></li>
+  <li><a href="/values-and-principles">Values and principles of the UK: guide and free quiz</a></li>
+  <li><a href="/what-is-the-uk">What is the UK: guide and free quiz</a></li>
+  <li><a href="/history">A long and illustrious history: guide and free quiz</a></li>
+  <li><a href="/modern-society">A modern, thriving society: guide and free quiz</a></li>
+  <li><a href="/government-and-law">The UK government, the law and your role: guide and free quiz</a></li>
+  <li><a href="/how-we-write-questions">How we write our questions</a></li>
+  <li><a href="/why-life-in-uk-ready">Why Life in UK Ready: free vs paid</a></li>
+  <li><a href="/real-exam-questions">Are 'real' exam questions real?</a></li>
+</ul></nav>
+<section aria-labelledby="faq-h" class="faq"><h2 id="faq-h">Questions</h2>
+<details><summary>How many days can I be out of the UK before applying for citizenship?</summary><p>Usually no more than 450 days in the 5 years before your application and no more than 90 days in the last 12 months. If your spouse or civil partner is British, it is 270 days in 3 years and 90 days in the last 12 months.</p></details>
+<details><summary>Do I need to be in the UK exactly 5 years before I apply?</summary><p>Yes. GOV.UK says you must have been physically present in the UK exactly 5 years (or 3 years if your spouse is British) before the day the Home Office receives your application.</p></details>
+<details><summary>How long after ILR can I apply for citizenship?</summary><p>Usually 12 months after getting ILR or settled status. If you are married to or in a civil partnership with a British citizen, you can apply as soon as you have it.</p></details>
+<details><summary>Do you store my travel dates?</summary><p>No. The calculator runs in your browser and your dates are saved only on your device. Nothing is sent to us and you do not need an account.</p></details>
+</section>
+</article></main>
+
+<footer class="band"><div class="wrap">
+  <p class="disclaimer"><strong>Life in UK Ready is an independent practice resource by Bytespire Ltd. Not affiliated with or endorsed by the Home Office or the UK Government.</strong> Book the official test at <a href="https://www.gov.uk/life-in-the-uk-test">gov.uk/life-in-the-uk-test</a>. We do not give immigration advice.</p>
+  <div class="cols">
+    <div><a class="brand" href="/" style="color:var(--ink)">Life in UK Ready</a><p class="small" style="margin-top:6px">Online assessments and practice tests. One-off prices, no subscriptions, 100% ad-free.</p></div>
+    <div><strong style="color:var(--ink)">Life in the UK</strong><a href="/free-practice-test">Free practice test</a><a href="/format-and-pass-mark">Format and pass mark</a><a href="/how-to-pass">How to pass</a><a href="/questions">Questions by topic</a><a href="/english">English test (B1/B2)</a><a href="/how-we-write-questions">How we write questions</a></div>
+    <div><strong style="color:var(--ink)">Company</strong><a href="/about">About Bytespire</a><a href="/terms">Terms &amp; conditions</a><a href="/privacy">Privacy policy</a><a href="/refunds">Refund policy</a></div>
+  </div>
+  <p class="legal">Life in UK Ready is a trading name of Bytespire Ltd, registered in England and Wales, company number 17453521. Registered office: Office 21156, 182–184 High Street North, London E6 2JA. VAT number GB 532 2910 17. © 2026 Bytespire Ltd.</p>
+</div></footer>
+<script src="/liuk/absence.js" defer></script>
+<script src="/liuk/buy.js" defer></script>
+<script src="/track.js" defer></script>
+</body>
+</html>

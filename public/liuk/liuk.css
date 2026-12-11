@@ -138,3 +138,17 @@ input[type=radio],input[type=checkbox]{accent-color:var(--a)}
 ul.plain{list-style:none;padding:0}
 .tbl{overflow-x:auto}.tbl table{border-collapse:collapse;width:100%;font-size:15px}.tbl th,.tbl td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
 .lt-wrap{margin:10px 0}.lt-wrap>summary{cursor:pointer;font-weight:700;padding:10px 0}
+/* Absence calculators */
+.calc .trips{display:grid;gap:10px;margin:12px 0}
+.calc .trip{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.calc label{display:grid;gap:4px;font-weight:700;font-size:15px}
+.calc input[type=date],.calc select{font:inherit;min-height:46px;padding:0 12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.calc input[type=date]:focus,.calc select:focus{outline:3px solid var(--y);outline-offset:1px;border-color:var(--ink)}
+.calc .trip-days{min-width:150px;align-self:center}
+.calc .btn.ghost{min-height:40px;padding:0 14px}
+.calc .opts-row{display:flex;flex-wrap:wrap;gap:14px;margin:14px 0}
+.calc .calc-out{margin-top:18px;padding:16px;border-radius:12px;background:var(--soft,rgba(127,127,127,.08))}
+.calc .checks{list-style:none;padding:0;margin:10px 0;display:grid;gap:8px}
+.calc .checks li span{font-weight:800}
+.calc .checks li.ok span{color:#2e9e5b}
+.calc .checks li.bad span{color:#c8372d}
