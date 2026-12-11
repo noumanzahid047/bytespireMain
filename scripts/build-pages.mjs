@@ -128,7 +128,7 @@ ${faqs.length ? faqHtml(faqs) : ''}
   <p class="disclaimer"><strong>Bytespire is an independent practice resource. Not affiliated with or endorsed by the Home Office or the UK Government.</strong> Book the official test at ${GOVUK}. We do not give immigration advice.</p>
   <div class="cols">
     <div><a class="brand" href="/" style="color:var(--ink)">Bytespire</a><p class="small" style="margin-top:6px">Online assessments and practice tests. One-off prices, no subscriptions, 100% ad-free.</p></div>
-    <div><strong style="color:var(--ink)">Life in the UK</strong><a href="/life-in-the-uk-test/free-practice-test">Free practice test</a><a href="/life-in-the-uk-test/ilr-absence-calculator">ILR absence calculator</a><a href="/life-in-the-uk-test/citizenship-calculator">Citizenship calculator</a><a href="/life-in-the-uk-test/format-and-pass-mark">Format and pass mark</a><a href="/life-in-the-uk-test/how-to-pass">How to pass</a><a href="/life-in-the-uk-test/questions">Questions by topic</a><a href="/life-in-the-uk-test/english">English test (B1/B2)</a><a href="/life-in-the-uk-test/how-we-write-questions">How we write questions</a></div>
+    <div><strong style="color:var(--ink)">Life in the UK</strong><a href="/life-in-the-uk-test/free-practice-test">Free practice test</a><a href="/life-in-the-uk-test/ilr-absence-calculator">ILR absence calculator</a><a href="/life-in-the-uk-test/citizenship-calculator">Citizenship calculator</a><a href="/life-in-the-uk-test/seru-practice-test">SERU test (PHV drivers)</a><a href="/life-in-the-uk-test/format-and-pass-mark">Format and pass mark</a><a href="/life-in-the-uk-test/how-to-pass">How to pass</a><a href="/life-in-the-uk-test/questions">Questions by topic</a><a href="/life-in-the-uk-test/english">English test (B1/B2)</a><a href="/life-in-the-uk-test/how-we-write-questions">How we write questions</a></div>
     <div><strong style="color:var(--ink)">Company</strong><a href="/about">About Bytespire</a><a href="/terms">Terms &amp; conditions</a><a href="/privacy">Privacy policy</a><a href="/refunds">Refund policy</a></div>
   </div>
   <p class="legal">Bytespire is a trading name of Bytespire Ltd, registered in England and Wales, company number 17453521. Registered office: Office 21156, 182–184 High Street North, London E6 2JA. VAT number GB 532 2910 17. © 2026 Bytespire Ltd.</p>
@@ -1352,6 +1352,112 @@ ${guideLinks()}`,
 });
 
 // ---------- write ----------
+// ---------- SERU (London private hire drivers) ----------
+// Facts checked on 11 December 2026 against TfL's PHV Driver's Handbook (v1.0), TfL's driver
+// policy and TPH Notice 05/26 (fees). TfL's own SERU web page could not be read automatically,
+// so the question count and time are given as drivers report them, not as TfL figures.
+const SERU_PATH = '/life-in-the-uk-test/seru-practice-test';
+const SERU_PRICE = gbp(LIUK_PLANS.seru.amount);
+const SERU_HB = '<a href="https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf">TfL Private Hire Vehicle Driver’s Handbook</a>';
+const SERU_DESC = 'Free SERU practice test for London private hire (PCO) drivers: 36 questions, 45-minute timer, every answer explained. No sign-up, 100% ad-free.';
+const seruBuy = (id = '') => `<div class="card y"${id ? ` id="${id}"` : ''}>
+  <h2 style="margin-top:0">Full SERU practice – ${SERU_PRICE} once</h2>
+  <p>Unlimited timed SERU mock tests with new questions first, practice by topic, a review of your mistakes and an explanation for every answer. 12 months of access, no subscription.</p>
+  <div class="btns"><button type="button" class="btn pri" data-liuk-buy data-plan="seru">Get SERU practice – ${SERU_PRICE}</button></div>
+  <p class="err buy-err" role="alert"></p>
+  <p class="small muted">One-off payment including VAT. At checkout you agree to access starting immediately, which ends your 14-day right to cancel.</p>
+</div>`;
+const SERU_TOPICS = [
+  ['London PHV driver licensing', 'age and driving licence rules, medicals, your ID badge, what to report to TfL and how quickly'],
+  ['Licensing requirements for PHVs', 'vehicle licences, windscreen discs, hire and reward insurance, collisions'],
+  ['Carrying out private hire journeys', 'pre-booked journeys only, touting and plying for hire, airports, late-night venues, lost property'],
+  ['Staying safe', 'abusive passengers, hate crime, warning signs of aggression, what to do if attacked'],
+  ['Driver behaviour', 'complaints, professional conduct and sexual misconduct'],
+  ['Driving and parking in London', 'bus lanes, taxi ranks, red and yellow lines, picking up and dropping off'],
+  ['Safer driving', 'mobile phones, seat belts and children, cyclists and pedestrians, daily vehicle checks'],
+  ['Equality and disability', 'the Equality Act 2010, wheelchair users, assistance dogs'],
+  ['Safeguarding children and adults at risk', 'county lines, warning signs and how to report concerns'],
+  ['Ridesharing', 'shared journeys booked through a licensed operator'],
+];
+const seruPage = () => page({
+  path: SERU_PATH,
+  title: 'Free SERU Practice Test 2026: London PHV Mock Test',
+  ogTitle: 'Free SERU practice test for London private hire drivers',
+  desc: SERU_DESC,
+  h1: 'Free SERU practice test for London private hire drivers',
+  js: ['/liuk/quiz.js', '/liuk/seru-free.js'],
+  isGuide: false,
+  ld: [{ '@type': 'Quiz', name: 'Free SERU practice test', url: publicUrl(SERU_PATH), description: SERU_DESC, educationalAlignment: { '@type': 'AlignmentObject', alignmentType: 'educationalSubject', targetName: 'TfL SERU assessment' }, isAccessibleForFree: true }],
+  body: `<section id="intro">
+  <p class="lead">Practise for TfL’s SERU assessment (Safety, Equality and Regulatory Understanding) with a free 36-question mock and a 45-minute timer. When you finish you see your score, your weakest topics and every answer explained, with the part of TfL’s handbook it comes from.</p>
+  <ul class="ticks">
+    <li>Multiple choice and complete-the-sentence questions, like the real assessment.</li>
+    <li>Questions on all 10 sections of the ${SERU_HB}.</li>
+    <li>No sign-up: no account or email needed. 100% ad-free.</li>
+  </ul>
+  <div class="btns"><button type="button" class="btn pri" id="start">Start the free SERU mock</button></div>
+  <p class="err" id="start-err" role="alert"></p>
+  <p class="small muted">Our questions are written by Life in UK Ready from TfL’s public guidance and the law behind it. They are not TfL’s own questions. Life in UK Ready is not affiliated with or endorsed by Transport for London.</p>
+</section>
+
+<section id="run" hidden aria-label="SERU practice test"></section>
+
+<section id="result" hidden aria-labelledby="res-title">
+  <h2 id="res-title" tabindex="-1">Your result</h2>
+  <div class="score"><span class="big" id="r-score"></span><div><p class="verdict" id="r-verdict"></p><p class="small muted" id="r-meta"></p></div></div>
+  <h3>Your score by topic</h3>
+  <div id="r-chaps"></div>
+  <p id="r-topics" class="small"></p>
+  ${seruBuy()}
+  <h3>Every answer explained</h3>
+  <div id="r-review"></div>
+  <div class="row" style="margin-top:14px"><button type="button" class="btn" id="share">Share your score</button><button type="button" class="btn" id="again">Back to the start</button></div>
+  <p class="small muted" id="share-msg" role="status"></p>
+</section>
+
+<h2>What is the SERU assessment?</h2>
+<p>SERU stands for Safety, Equality and Regulatory Understanding. Everyone applying for a London private hire (PHV, often called PCO) driver’s licence must pass it, and so must licensed drivers who had not passed it when they renewed. TfL’s driver policy says there are no exemptions, and a new licence is not issued until you pass.</p>
+<p>The assessment is based on the ${SERU_HB}. It checks that you understand the rules for London private hire work, how to keep yourself and your passengers safe, and your duties to disabled passengers under the Equality Act 2010.</p>
+
+<h2>SERU format, cost and attempts</h2>
+<div class="tbl"><table>
+  <tbody>
+    <tr><th scope="row">Where</th><td>In person, at a TfL driver assessment centre, under exam conditions. You book it in the TfL taxi and private hire (TPH) online portal.</td></tr>
+    <tr><th scope="row">Questions</th><td>Multiple choice and complete-the-sentence questions, plus a short reading part. Drivers report 36 to 37 questions in about 45 minutes; TfL can change the format, so check your booking details.</td></tr>
+    <tr><th scope="row">Cost</th><td>£40 for the first attempt and £30 for a resit (TfL fees from 9 March 2026).</td></tr>
+    <tr><th scope="row">Attempts</th><td>TfL’s driver policy allows two attempts. If you fail twice, a new application is refused and you have to apply again and pay the fees again.</td></tr>
+    <tr><th scope="row">Same day</th><td>TfL usually schedules SERU on the same day as its English speaking and listening test and the topographical (map skills) test.</td></tr>
+  </tbody>
+</table></div>
+<p>TfL’s pages that we could check do not state the PHV pass mark. Driver websites report 60%. Our mocks use a stricter target of 75% (27 out of 36), so a pass in our mock leaves you some margin.</p>
+
+<h2>Topics the SERU covers</h2>
+<p>Our questions follow the 10 sections of TfL’s handbook:</p>
+<ol>
+${SERU_TOPICS.map(([t, d]) => `  <li><strong>${t}:</strong> ${d}.</li>`).join('\n')}
+</ol>
+
+<h2>How to prepare for SERU</h2>
+<ul>
+  <li><strong>Read the handbook once from start to finish.</strong> Then go back to the sections you found hard. The assessment is based on the handbook text.</li>
+  <li><strong>Learn the exact rules, not general ideas.</strong> For example, where a PHV may stop to pick up but not wait, and that you must never use a taxi rank or a bus lane.</li>
+  <li><strong>Practise reading carefully.</strong> Complete-the-sentence questions often have two answers that look close. Read the whole sentence with each option.</li>
+  <li><strong>Take timed mocks until you pass comfortably.</strong> Aim for 75% or more more than once before your assessment.</li>
+  <li><strong>Do TfL’s free online safeguarding course.</strong> TfL’s handbook says it is important that you take this training.</li>
+</ul>
+${seruBuy('buy')}
+<p class="small muted">Checked against the ${SERU_HB} (version 1.0), TfL’s taxi and private hire driver policy and TfL’s licence fees notice on 11 December 2026. Rules can change: check <a href="https://tfl.gov.uk/info-for/taxis-and-private-hire/">tfl.gov.uk</a> before your assessment. We are not TfL and do not give legal advice.</p>`,
+  faqs: [
+    ['Is this the real SERU test?', 'No. These are practice questions we wrote from TfL’s public handbook and the law it is based on. TfL does not publish its real questions, so be careful with any site that says it has them.'],
+    ['How many questions are in the SERU assessment?', 'Drivers report 36 to 37 questions in about 45 minutes, made up of multiple choice and complete-the-sentence questions and a short reading part. Our mock has 36 questions and a 45-minute timer.'],
+    ['What is the SERU pass mark?', 'TfL’s pages that we could check do not state it for private hire drivers. Driver websites report 60%. We suggest aiming for 75% or more in practice.'],
+    ['How much does SERU cost?', 'From 9 March 2026 TfL charges £40 for the first attempt and £30 for a resit. The English test and the topographical test have the same fees.'],
+    ['What happens if I fail SERU twice?', 'Under TfL’s driver policy you get two attempts. If you fail both, your application is refused and you need to make a new application and pay the fees again.'],
+    ['Do I need SERU to renew my PHV licence?', 'Yes, if you have not passed it before. TfL’s policy applies to all drivers renewing since 1 October 2021, and there are no exemptions.'],
+    ['What does the full SERU practice include?', `Unlimited 36-question timed mocks with new questions first, practice by topic, a review of the questions you got wrong and an explanation for every answer, for 12 months. It costs ${SERU_PRICE} once, with no subscription.`],
+  ],
+});
+
 const out = [
   ['life-in-the-uk-test/format-and-pass-mark.html', formatPage()],
   ['life-in-the-uk-test/how-to-pass.html', howToPage()],
@@ -1377,6 +1483,7 @@ const out = [
   ['life-in-the-uk-test/hardest-questions.html', hardestPage()],
   ['life-in-the-uk-test/how-hard-is-it.html', difficultyPage()],
   ['life-in-the-uk-test/ilr-absence-calculator.html', ilrCalcPage()],
+  ['life-in-the-uk-test/seru-practice-test.html', seruPage()],
   ['life-in-the-uk-test/citizenship-calculator.html', citCalcPage()],
 ];
 for (const [file, html] of out) {
@@ -1411,6 +1518,7 @@ const PUBLIC = [
   ['/life-in-the-uk-test/how-hard-is-it', 'How hard the Life in the UK test is, why people fail, retakes, and how to know you are ready.'],
   ['/life-in-the-uk-test/why-life-in-uk-ready', 'What is free, what full access adds, and how Life in UK Ready differs from free practice sites.'],
   ['/life-in-the-uk-test/real-exam-questions', "Are 'real exam questions' real? No official past papers exist; how to practise safely."],
+  [SERU_PATH, 'Free SERU practice test for London private hire (PCO) drivers: 36 questions, 45-minute timer, answers explained.'],
   [ILR_CALC_PATH, 'Free ILR absence calculator: check the 180 days in any 12 months rule. Runs in your browser, no sign-up.'],
   [CIT_CALC_PATH, 'Free British citizenship calculator: 450-day and 90-day absence limits and the earliest date to apply.'],
   ['/fitness-age', 'Free fitness age test with an optional detailed report.'],

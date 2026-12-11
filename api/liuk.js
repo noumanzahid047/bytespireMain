@@ -8,7 +8,8 @@ import {
   categoryName,
 } from '../lib/liuk.js';
 import { db, enc, authUser, customerForUser, activeEntitlements, findCustomerByEmail, magicLink } from '../lib/supa.js';
-import { grantAccess, addPartner, accessEntitlement, englishEntitlement, AccessError } from '../lib/liuk-access.js';
+import { grantAccess, addPartner, accessEntitlement, englishEntitlement, seruEntitlement, nextFor, AccessError } from '../lib/liuk-access.js';
+import * as SERU from '../lib/seru.js';
 import { LISTENING, SPEAKING, speakingTask, listeningAudio, transcribe, speakingFeedback, SpeechError, MAX_AUDIO_BYTES, AUDIO_TYPES } from '../lib/english.js';
 import { sendAccessLink, sendStudySheet, sendReportNotice, sendResultAndPlan, sendAdminLink, sendFitnessPlan } from '../lib/liuk-email.js';
 import { classifySource, buildStats, isAdmin } from '../lib/liuk-stats.js';
@@ -49,6 +50,18 @@ async function requireEnglish(request) {
   if (!ent) return { error: json({ error: 'No English practice found for this email.', code: 'noaccess', liuk: Boolean(accessEntitlement(ents)) }, 403) };
   return { user, customer, ent, ents };
 }
+/** Signed-in customer with the SERU pack, or a Response explaining why not. */
+async function requireSeru(request) {
+  const user = await authUser(request);
+  if (!user) return { error: json({ error: 'Please sign in again.', code: 'signin' }, 401) };
+  const customer = await customerForUser(user);
+  const ents = customer ? await activeEntitlements(customer.id) : [];
+  const ent = seruEntitlement(ents);
+  if (!ent) return { error: json({ error: 'No SERU practice found for this email.', code: 'noaccess' }, 403) };
+  return { user, customer, ent, ents };
+}
+const seruAttemptsOf = (customerId) =>
+  db(`seru_attempts?customer_id=eq.${enc(customerId)}&order=created_at.desc&limit=200&select=mode,question_ids,answers,score,total,created_at`);
 const speakingOf = (customerId, since) =>
   db(`english_speaking_attempts?customer_id=eq.${enc(customerId)}&created_at=gte.${enc(since)}&order=created_at.desc&limit=200&select=id,task_id,transcript,feedback,created_at`);
 const noMocksLeft = () => json({ error: 'You have used all your mock tests. Add 10 more from your dashboard.', code: 'nomocks' }, 402);
@@ -111,6 +124,7 @@ const ACTIONS = {
     let returnUrl = `${origin}/liuk/welcome?session_id={CHECKOUT_SESSION_ID}`;
     let cancelUrl = `${origin}/life-in-the-uk-test?cancelled=1`;
     if (planKey === 'english') cancelUrl = `${origin}/english/listening-practice?cancelled=1`;
+    if (planKey === 'seru') cancelUrl = `${origin}/seru-practice-test?cancelled=1`;
     const metadata = { product: plan.id };
     // Campaign label (?ref=) so Stripe shows which channel or partner brought the sale.
     const src = String(source || '').toLowerCase().replace(/[^a-z0-9._-]/g, '').slice(0, 30);
@@ -151,7 +165,7 @@ const ACTIONS = {
       if (topup) return json({ paid: true, topup: true });
       let link = null;
       if (session.metadata?.instant !== '1' && Date.now() / 1000 - session.created < 3600) {
-        link = await magicLink(email, `${origin}/auth/callback${session.metadata?.product === LIUK_PLANS.english.id ? '?next=/liuk/english' : ''}`);
+        link = await magicLink(email, `${origin}/auth/callback${nextFor(session.metadata?.product)}`);
         await stripe().checkout.sessions.update(id, { metadata: { ...session.metadata, instant: '1' } });
       }
       return json({ paid: true, email, expiresAt, link });
@@ -172,11 +186,11 @@ const ACTIONS = {
     }
     const c = await findCustomerByEmail(clean);
     const ents = c ? await activeEntitlements(c.id) : [];
-    const ent = accessEntitlement(ents), eng = englishEntitlement(ents);
-    if (ent || eng) {
-      // English-only customers land in the English app; everyone else in the Life in the UK app.
-      const link = await magicLink(clean, `${originOf(req)}/auth/callback${ent ? '' : '?next=/liuk/english'}`);
-      await sendAccessLink({ to: clean, link, expiresAt: (ent || eng).expires_at, purchase: ent ? false : 'english' });
+    const ent = accessEntitlement(ents) || englishEntitlement(ents) || seruEntitlement(ents);
+    if (ent) {
+      // Customers with only the English or SERU pack land in that app; everyone else in the Life in the UK app.
+      const link = await magicLink(clean, `${originOf(req)}/auth/callback${nextFor(ent.product)}`);
+      await sendAccessLink({ to: clean, link, expiresAt: ent.expires_at, purchase: ent.product === LIUK_PLANS.english.id ? 'english' : ent.product === LIUK_PLANS.seru.id ? 'seru' : false });
     }
     return json({ ok: true });
   },
@@ -207,7 +221,7 @@ const ACTIONS = {
 
   async 'POST report'(req) {
     const { id, comment } = await readJson(req);
-    const q = getQuestion(String(id || ''));
+    const q = getQuestion(String(id || '')) || SERU.getQuestion(String(id || ''));
     const text = String(comment || '').trim().slice(0, 1000);
     if (!q) return json({ error: 'Unknown question.' }, 400);
     if (text.length < 3) return json({ error: 'Please tell us what looks wrong.' }, 400);
@@ -293,7 +307,7 @@ const ACTIONS = {
     }
     return json({
       email: a.customer.email, expiresAt: a.ent.expires_at, mistakesCount: mistakes.length, seenCount: seenInMocks.length,
-      mocksAllowed: a.mocksAllowed, mocksUsed: mocksUsed(attempts, a.since), topup: planInfo(LIUK_PLANS.mocks10), partner, english: Boolean(englishEntitlement(a.ents)), ...rest,
+      mocksAllowed: a.mocksAllowed, mocksUsed: mocksUsed(attempts, a.since), topup: planInfo(LIUK_PLANS.mocks10), partner, english: Boolean(englishEntitlement(a.ents)), seru: Boolean(seruEntitlement(a.ents)), ...rest,
     });
   },
 
@@ -366,12 +380,79 @@ const ACTIONS = {
     return json({ ok: true, email: a.customer.email });
   },
 
+  // ---------- SERU (London private hire drivers) ----------
+  async 'GET seru-free'() {
+    return json({ questions: SERU.freeMock(await hiddenIds()).map(SERU.publicQ), minutes: SERU.MOCK.minutes, pass: SERU.MOCK.pass });
+  },
+
+  // Free mock scoring: every answer comes back with its explanation, as with the Life in the UK free mock.
+  async 'POST seru-score'(req) {
+    const { answers, seconds } = await readJson(req, 20000);
+    const ids = SERU.freeMock(await hiddenIds()).map((q) => q.id);
+    const r = SERU.score(ids, cleanAnswers(ids, answers));
+    return json({
+      right: r.right, total: r.total, pass: r.right >= SERU.MOCK.pass,
+      seconds: Number.isFinite(seconds) ? Math.max(0, Math.round(seconds)) : null,
+      byChapter: r.byChapter, topicsToReview: [...new Set(r.items.filter((i) => !i.right).map((i) => SERU.categoryName(i.q)))].slice(0, 8),
+      items: r.items.map((i) => ({ ...SERU.answerQ(i.q), given: i.given, right: i.right })),
+    });
+  },
+
+  async 'GET seru-me'(req) {
+    const a = await requireSeru(req); if (a.error) return a.error;
+    const { pastMocks, mistakes, ...rest } = SERU.progress(await seruAttemptsOf(a.customer.id));
+    return json({
+      email: a.customer.email, expiresAt: a.ent.expires_at, liuk: Boolean(accessEntitlement(a.ents)), english: Boolean(englishEntitlement(a.ents)),
+      mistakesCount: mistakes.length, mock: SERU.MOCK,
+      categories: Object.entries(SERU.CATEGORIES).map(([id, c]) => ({ id, name: c.name })), ...rest,
+    });
+  },
+
+  async 'GET seru-mock'(req) {
+    const a = await requireSeru(req); if (a.error) return a.error;
+    const p = SERU.progress(await seruAttemptsOf(a.customer.id));
+    return json({ questions: SERU.paidMock(p.pastMocks, await hiddenIds()).map(SERU.publicQ), minutes: SERU.MOCK.minutes, pass: SERU.MOCK.pass });
+  },
+
+  async 'GET seru-practice'(req, url) {
+    const a = await requireSeru(req); if (a.error) return a.error;
+    let cat = url.searchParams.get('topic');
+    if (cat === 'weak') cat = SERU.progress(await seruAttemptsOf(a.customer.id)).weak[0] || Object.keys(SERU.CATEGORIES)[0];
+    if (!SERU.CATEGORIES[cat]) return json({ error: 'Unknown topic.' }, 400);
+    return json({ topic: cat, name: SERU.CATEGORIES[cat].name, questions: SERU.topicPractice(cat, 12, await hiddenIds()).map(SERU.publicQ) });
+  },
+
+  async 'GET seru-mistakes'(req) {
+    const a = await requireSeru(req); if (a.error) return a.error;
+    const hidden = await hiddenIds();
+    const ids = SERU.progress(await seruAttemptsOf(a.customer.id)).mistakes.filter((id) => !hidden.has(id)).slice(0, SERU.MOCK.size);
+    return json({ questions: ids.map(SERU.getQuestion).filter(Boolean).map(SERU.publicQ) });
+  },
+
+  async 'POST seru-submit'(req) {
+    const a = await requireSeru(req); if (a.error) return a.error;
+    const { mode, ids, answers, seconds } = await readJson(req, 20000);
+    if (!['mock', 'topic', 'mistakes'].includes(mode) || !Array.isArray(ids) || !ids.length || ids.length > SERU.MOCK.size) return json({ error: 'Invalid attempt.' }, 400);
+    const valid = [...new Set(ids.map(String))].filter((id) => SERU.getQuestion(id));
+    const given = cleanAnswers(valid, answers);
+    const r = SERU.score(valid, given);
+    await db('seru_attempts', {
+      method: 'POST', headers: { prefer: 'return=minimal' },
+      body: { customer_id: a.customer.id, mode, question_ids: valid, answers: given, score: r.right, total: r.total, duration_seconds: Number.isFinite(seconds) ? Math.round(seconds) : null },
+    });
+    return json({
+      right: r.right, total: r.total, pass: mode === 'mock' && r.total === SERU.MOCK.size ? r.right >= SERU.MOCK.pass : null,
+      byChapter: r.byChapter,
+      items: r.items.map((i) => ({ ...SERU.answerQ(i.q), given: i.given, right: i.right })),
+    });
+  },
+
   // ---------- English pack (buyers) ----------
   async 'GET english-me'(req) {
     const a = await requireEnglish(req); if (a.error) return a.error;
     const attempts = await speakingOf(a.customer.id, a.ent.created_at);
     return json({
-      email: a.customer.email, expiresAt: a.ent.expires_at, liuk: Boolean(accessEntitlement(a.ents)),
+      email: a.customer.email, expiresAt: a.ent.expires_at, liuk: Boolean(accessEntitlement(a.ents)), seru: Boolean(seruEntitlement(a.ents)),
       speakingAllowed: LIUK_PLANS.english.speaking, speakingUsed: attempts.length,
       listening: LISTENING.map(({ id, level, free, title, situation, speakers, lines, questions }) => ({ id, level, free, title, situation, multi: Object.keys(speakers).length > 1, lines, questions })),
       speaking: SPEAKING, attempts: attempts.slice(0, 30),

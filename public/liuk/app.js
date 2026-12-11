@@ -8,7 +8,8 @@
 
   function fail(e) {
     if (e.code === 'signin') { location.replace('/liuk/login'); return; }
-    if (e.code === 'noaccess' && !fail.tried) { fail.tried = true; S.api('english-me').then(() => location.replace('/liuk/english')).catch(() => fail(e)); return; }
+    // No Life in the UK access: customers with only the English or SERU pack go to that app.
+    if (e.code === 'noaccess' && !fail.tried) { fail.tried = true; S.api('english-me').then(() => location.replace('/liuk/english')).catch(() => S.api('seru-me').then(() => location.replace('/liuk/seru'))).catch(() => fail(e)); return; }
     $('loading').hidden = true;
     $('fatal').hidden = false;
     $('fatal').innerHTML = e.code === 'noaccess'
@@ -24,6 +25,7 @@
 
   async function dashboard() {
     const me = await S.api('me');
+    if (me.seru && !$('seru-card')) $('who').insertAdjacentHTML('afterend', '<p id="seru-card" class="card small"><strong>SERU test practice:</strong> <a href="/liuk/seru">open your SERU practice</a></p>');
     if (me.english && !$('eng-card')) $('who').insertAdjacentHTML('afterend', '<p id="eng-card" class="card small"><strong>English speaking and listening practice:</strong> <a href="/liuk/english">open your English pack</a></p>');
     const until = new Date(me.expiresAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
     $('who').textContent = `Signed in as ${me.email}. Access until ${until}.`;

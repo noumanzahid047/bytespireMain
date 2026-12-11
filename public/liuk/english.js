@@ -144,6 +144,7 @@
     me = m;
     $('who').textContent = `Signed in as ${me.email}. Access until ${new Date(me.expiresAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}.`;
     if (me.liuk) $('nav-liuk').hidden = false;
+    if (me.seru) $('nav-seru').hidden = false;
     $('lvl').value = lvl;
     $('lvl').addEventListener('change', () => { lvl = $('lvl').value; try { localStorage.setItem('liuk.englvl', lvl); } catch { /* private mode */ } home(); listening(); });
     home(); listening(); show('home');

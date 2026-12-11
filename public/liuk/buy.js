@@ -5,6 +5,7 @@ const LIUK_PLAN_TEXT = {
   solo: ['Life in the UK test practice', '£6.99 one-off · 12 months access · secure payment by Stripe'],
   duo: ['Life in the UK test practice for 2 people', '£9.99 one-off · two accounts · 12 months access · secure payment by Stripe'],
   english: ['English speaking and listening practice', '£5.99 one-off · 12 months access · secure payment by Stripe'],
+  seru: ['SERU test practice', '£7.99 one-off · 12 months access · secure payment by Stripe'],
   mocks10: ['10 extra mock tests', '£2.99 one-off · added to your account · secure payment by Stripe'],
 };
 (() => {

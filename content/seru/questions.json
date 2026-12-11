@@ -1,0 +1,5277 @@
+[
+  {
+    "id": "seru-lic01",
+    "category": "licensing",
+    "style": "single",
+    "question": "What is the minimum age to apply for a London PHV driver's licence?",
+    "options": [
+      "18",
+      "21",
+      "23",
+      "25"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "You must be 21 or older when you apply. There is no upper age limit.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "You must be aged 21 or older when you apply for your licence; there is no upper age limit",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic02",
+    "category": "licensing",
+    "style": "single",
+    "question": "Your full driving licence must be at least _____ old when you apply for a PHV driver's licence.",
+    "options": [
+      "one year",
+      "two years",
+      "three years",
+      "five years"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "You need a full DVLA, Northern Ireland, EU or EEA driving licence that you have held for at least three years.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "driving licence that is at least three years old",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic03",
+    "category": "licensing",
+    "style": "single",
+    "question": "Which criminal records check must you have to get a PHV driver's licence?",
+    "options": [
+      "A basic check from your local police",
+      "A standard check from the DVLA",
+      "A check done by your PHV operator",
+      "An enhanced check from the DBS"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "TfL needs an enhanced criminal records check from the Disclosure and Barring Service (DBS) to decide if you are 'fit and proper'.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "You will need to have an enhanced criminal records check done by the Disclosure and Barring Service (DBS)",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic04",
+    "category": "licensing",
+    "style": "single",
+    "question": "Which medical standards must London PHV drivers meet?",
+    "options": [
+      "DVLA Group 1 medical standards",
+      "Standards set by your PHV operator",
+      "Standards chosen by your own doctor",
+      "DVLA Group 2 medical standards"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "PHV drivers must meet the DVLA Group 2 medical standards. These are higher than the standards for ordinary car drivers.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "The standards you must meet are the DVLA Group 2 medical standards.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic05",
+    "category": "licensing",
+    "style": "single",
+    "question": "What does the Topographical Skills Assessment test?",
+    "options": [
+      "Your ability to plan a route, read a map and identify locations",
+      "Your knowledge of road signs and the Highway Code",
+      "Your English speaking and listening skills",
+      "Your ability to drive safely in heavy traffic"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The topographical test checks route planning, map reading and finding locations. It is separate from the driving and English tests.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "a separate test to check your ability to select and plan a route, read a map and identify locations",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic06",
+    "category": "licensing",
+    "style": "single",
+    "question": "Where will TfL explain any conditions added to your PHV driver's licence?",
+    "options": [
+      "On the back of your badge",
+      "In the letter sent with your licence",
+      "In an email to your operator",
+      "Only on the TfL website"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Any conditions on your licence are explained in the letter that comes with it. Keep this letter safe.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "Any conditions added to your licence will be explained in the letter sent to you with your licence.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic07",
+    "category": "licensing",
+    "style": "truefalse",
+    "question": "If you do not comply with the conditions on your licence, your licence may be revoked.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "True. You must follow any conditions that come with your licence. If you do not, TfL may take your licence away.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "comply with any conditions that come with your licence. If you do not, then your licence may be revoked.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic08",
+    "category": "licensing",
+    "style": "single",
+    "question": "A London PHV driver's licence normally lasts for _____.",
+    "options": [
+      "three years",
+      "one year",
+      "two years",
+      "five years"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A PHV driver's licence normally lasts three years. If it is shorter, the letter with the licence explains why.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "Your London PHV driver’s licence normally lasts for three years.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic09",
+    "category": "licensing",
+    "style": "single",
+    "question": "If a police officer asks to see your PHV driver's licence, you must show it there and then or within a maximum of _____.",
+    "options": [
+      "24 hours",
+      "72 hours",
+      "seven days",
+      "21 days"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "You must let a police officer or TfL Authorised Officer see your licence straight away or within seven days at most.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "you must let them see it there and then or within a maximum of seven days",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic10",
+    "category": "licensing",
+    "style": "multi2",
+    "question": "Which TWO documents must your PHV operator keep copies of?",
+    "options": [
+      "Your passport",
+      "Your PHV driver's licence",
+      "Your bank statements",
+      "Your DVLA, NI, EU or EEA driving licence"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "Operators must keep copies of both your PHV driver's licence and your ordinary driving licence.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "The PHV operator(s) you work with must keep copies of your PHV driver’s licence and your DVLA/NI/EU/EEA driving licence.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic11",
+    "category": "licensing",
+    "style": "single",
+    "question": "You must wear your PHV driver's badge _____ when you are working as a PHV driver.",
+    "options": [
+      "only at night",
+      "at all times",
+      "only with passengers on board",
+      "only at pick-up points"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The badge is your photographic ID. You must wear it at all times while working, unless TfL gives you an exemption.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "You must wear this badge at all times when you are working as a PHV driver.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic12",
+    "category": "licensing",
+    "style": "multi2",
+    "question": "Which TWO things are shown on your PHV driver's badge?",
+    "options": [
+      "Your photograph",
+      "Your home address",
+      "The date your licence period ends",
+      "Your vehicle registration number"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "The badge shows your name, photograph, licence number and the date your licence ends. It does not show your address or vehicle.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "Your PHV driver’s badge displays your name, photograph, licence number and the date your licence period ends.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic13",
+    "category": "licensing",
+    "style": "truefalse",
+    "question": "You do not need to wear your badge while you are driving to pick up a passenger.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "False. Working includes waiting for a booking and travelling to pick up a passenger, so you must wear your badge then too.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "including when you are waiting to receive a booking or travelling to pick up a passenger",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic14",
+    "category": "licensing",
+    "style": "single",
+    "question": "TfL has given you an exemption from wearing your badge. What must you do?",
+    "options": [
+      "Carry the exemption notice at all times when working",
+      "Show the exemption notice in the rear window",
+      "Give the exemption notice to your operator",
+      "Keep the exemption notice safe at home"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "If TfL says you do not have to wear your badge, you must carry the exemption notice with you whenever you work.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "You must carry that notice with you at all times when working as a PHV driver.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic15",
+    "category": "licensing",
+    "style": "single",
+    "question": "A passenger asks for your licence number. What should you do?",
+    "options": [
+      "Tell them to phone TfL for it",
+      "Ask your operator to send it later",
+      "Let them see your badge to write it down",
+      "Refuse, because it is private information"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Your licence number is on your badge. Let the passenger see the badge so they can write the number down.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "If a passenger asks for your licence number, you should let them see your badge so that they can write the number down.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic16",
+    "category": "licensing",
+    "style": "truefalse",
+    "question": "Without your badge, you cannot continue working as a PHV driver.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "True. If your badge is lost or stolen, you must stop working until you have a replacement from TfL.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "Without your badge you cannot continue working as a PHV driver.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic17",
+    "category": "licensing",
+    "style": "single",
+    "question": "Your PHV driver's badge has been stolen. What should you do?",
+    "options": [
+      "Report it to TfL immediately, and to the police for a crime reference number",
+      "Report it to TfL within 21 days and keep working",
+      "Tell your operator and carry on working",
+      "Wait seven days in case it is found"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Report a lost or stolen badge to TfL straight away. If it was stolen, also tell the police and get a crime reference number.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "If you lose your PHV driver’s badge or licence, or somebody steals it, report it immediately to TfL.",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "If your badge has been stolen you should also report it to the police and get a crime reference number from them.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic18",
+    "category": "licensing",
+    "style": "single",
+    "question": "Your badge and licence are the property of _____ at all times.",
+    "options": [
+      "you, the driver",
+      "your PHV operator",
+      "the DVLA",
+      "TfL"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The badge and licence always belong to TfL, even after they expire. You must return them when they expire or you are no longer licensed.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "Your badge and licence are the property of TfL at all times, including when they have passed their expiry date.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic19",
+    "category": "licensing",
+    "style": "multi2",
+    "question": "Which TWO of these may mean you do not need to supply a medical form?",
+    "options": [
+      "You have held a car driving licence for ten years",
+      "You have a current London taxi driver's licence",
+      "You have a valid, current pilot's licence from the Joint Aviation Authorities",
+      "Your PHV operator writes a letter about your health"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "You may not need a medical form if you hold a DVLA Group 2 licence, a current London taxi driver's licence or a valid JAA pilot's licence.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "Have a current London taxi driver’s licence or",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "Have a valid, current pilot’s licence issued by the Joint Aviation Authorities",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic20",
+    "category": "licensing",
+    "style": "single",
+    "question": "Who is responsible for making sure the TfL medical form is completed and returned?",
+    "options": [
+      "Your doctor",
+      "Your PHV operator",
+      "You, the driver",
+      "The DVLA"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "TfL sends you the form, but you must make sure a doctor fills it in fully and that it is returned to TfL.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "You are responsible for making sure that a doctor completes the form with all the required information about your health",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic21",
+    "category": "licensing",
+    "style": "single",
+    "question": "From the age of 65, PHV drivers must have a medical assessment _____.",
+    "options": [
+      "every year",
+      "every two years",
+      "every three years",
+      "only when they renew"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Drivers aged 65 or over need a medical assessment every year. From 45, a medical is needed at each renewal.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "From the age of 65, PHV drivers must have a medical assessment every year.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic22",
+    "category": "licensing",
+    "style": "single",
+    "question": "Between medical examinations, you develop epilepsy. When should you tell TfL?",
+    "options": [
+      "At your next licence renewal",
+      "Within 21 days",
+      "Immediately",
+      "Only if your doctor tells you to"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "You should tell TfL straight away about any new medical condition that may affect your driving. Epilepsy is one example.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "You should tell TfL immediately if, between medical examinations, you develop a new medical condition that may affect your ability to drive.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic23",
+    "category": "licensing",
+    "style": "single",
+    "question": "If you change your home address, you should tell TfL within _____.",
+    "options": [
+      "72 hours",
+      "7 days",
+      "14 days",
+      "21 days"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Tell TfL about a new home address within 21 days. You should also tell them about changes to your email or phone number.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "If you change your home address, you should tell TfL within 21 days.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic24",
+    "category": "licensing",
+    "style": "truefalse",
+    "question": "The address on your PHV driver's licence should be the same as the address on your DVLA licence.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "True. When you move, tell both TfL and the DVLA so that both licences show the same address.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "The address on your PHV driver’s licence should be the same as the address on your DVLA licence.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic25",
+    "category": "licensing",
+    "style": "single",
+    "question": "You have been disqualified from driving. What must you do?",
+    "options": [
+      "Tell TfL at your next licence renewal",
+      "Tell your PHV operator only",
+      "Stop working but keep your badge",
+      "Tell TfL immediately and return your licence and badge"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A driving disqualification is a change you must report to TfL straight away. You must also return your PHV licence and badge.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "you must tell TfL immediately if your personal circumstances change.",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "you will also have to return your London PHV driver’s licence and badge to TfL",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic26",
+    "category": "licensing",
+    "style": "single",
+    "question": "You are arrested for a crime. Who is responsible for telling TfL?",
+    "options": [
+      "The police",
+      "Your PHV operator",
+      "The court",
+      "You, the driver"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "You must tell TfL yourself, straight away, if you are arrested, charged, convicted or cautioned. Do not expect the police to do it.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "You must tell TfL immediately if you are arrested, charged with, convicted or cautioned for any crime.",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "You are responsible for telling TfL about any offences you have committed. Do not rely on the police informing TfL.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic27",
+    "category": "licensing",
+    "style": "truefalse",
+    "question": "You must tell TfL about every parking ticket you get, even if it gives you no penalty points.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "False. You do not need to report PCNs or parking tickets without penalty points. But TfL may act if you get them often.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "You do not need to tell TfL about any other penalty charge notices (PCNs) or parking tickets that do not result in penalty points",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic28",
+    "category": "licensing",
+    "style": "single",
+    "question": "If your PHV driver's licence is revoked, you must return it to TfL within _____.",
+    "options": [
+      "24 hours",
+      "seven days",
+      "14 days",
+      "21 days"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A revoked licence must go back to TfL within seven days. If it does not, TfL may send an Authorised Officer to collect it.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "If for any reason your licence is revoked you must return your licence to TfL within seven days.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic29",
+    "category": "licensing",
+    "style": "single",
+    "question": "You are in the UK on a student visa. Which rule applies to your work as a PHV driver?",
+    "options": [
+      "You can work limited hours each week and cannot be self-employed",
+      "You can work unlimited hours but only for one operator",
+      "You can work only at weekends and during holidays",
+      "You can work full-time if you are self-employed"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Student visa holders may only work a limited number of hours each week. They are not allowed to be self-employed.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "you will only be allowed to work for a limited number of hours each week and you will not be allowed to be self-employed",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-lic30",
+    "category": "licensing",
+    "style": "single",
+    "question": "Your PHV driver's licence is revoked and you own a licensed PHV. What may TfL also do?",
+    "options": [
+      "Transfer the vehicle licence to your operator",
+      "Nothing, because the vehicle licence is separate",
+      "Revoke the vehicle licence if there is a risk to public safety",
+      "Ask you to sell the vehicle within seven days"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "TfL may also revoke your vehicle licence if there is a public safety risk, for example if an unlicensed person might drive it as a PHV.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 1: London PHV Driver Licensing",
+        "quote": "TfL may make the decision to revoke the vehicle licence as well. TfL will consider doing this if there is any risk to public safety.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-veh01",
+    "category": "vehicle",
+    "style": "single",
+    "question": "When a vehicle is licensed as a PHV, where are the licence discs fixed?",
+    "options": [
+      "On the dashboard, facing out",
+      "On the driver's side window only",
+      "To the front and rear windscreens",
+      "Next to the rear number plate"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A licensed PHV has licence discs on both the front and rear windscreens.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 2: Licensing Requirements for PHVs",
+        "quote": "licence discs will be fixed to the front and rear windscreens of the vehicle",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-veh02",
+    "category": "vehicle",
+    "style": "single",
+    "question": "A PHV licence lasts for _____.",
+    "options": [
+      "six months",
+      "one year",
+      "three years",
+      "five years"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A vehicle licence lasts one year. The vehicle must pass another licensing inspection before a new licence is issued.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 2: Licensing Requirements for PHVs",
+        "quote": "PHV licences last for one year and the vehicle must have another licensing inspection before a new licence can be issued.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-veh03",
+    "category": "vehicle",
+    "style": "truefalse",
+    "question": "You may remove the licence discs when you are using the vehicle for private purposes.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "False. The discs must stay on the vehicle, even when you use it privately.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 2: Licensing Requirements for PHVs",
+        "quote": "You should not remove the discs, even if you are using the vehicle for private purposes.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-veh04",
+    "category": "vehicle",
+    "style": "single",
+    "question": "What happens if you try to remove the PHV licence discs?",
+    "options": [
+      "An alert is sent to TfL",
+      "They can be stuck back on with tape",
+      "They can be moved to another vehicle",
+      "They will be permanently damaged"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The discs have security features. Trying to remove them damages them for good.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 2: Licensing Requirements for PHVs",
+        "quote": "The licence discs contain security features which mean that the discs will be permanently damaged if you try to remove them.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-veh05",
+    "category": "vehicle",
+    "style": "single",
+    "question": "The licence discs on a PHV are stolen. Who should contact TfL, and when?",
+    "options": [
+      "The vehicle owner, immediately",
+      "The driver, within 21 days",
+      "The operator, within seven days",
+      "The police, at the next inspection"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The vehicle owner should contact TfL straight away so that new discs can be issued.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 2: Licensing Requirements for PHVs",
+        "quote": "the vehicle owner should contact TfL immediately so that replacement discs can be issued",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-veh06",
+    "category": "vehicle",
+    "style": "truefalse",
+    "question": "You cannot use a vehicle for private hire if its licence discs are missing or badly damaged.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "True. A PHV must not be used for private hire work if its discs are missing, badly damaged or spoilt.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 2: Licensing Requirements for PHVs",
+        "quote": "you cannot use a vehicle for private hire purposes if the licence discs are missing, have been badly damaged",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-veh07",
+    "category": "vehicle",
+    "style": "single",
+    "question": "A PHV has an exemption, so its licence discs do not have to be displayed. What must the driver do?",
+    "options": [
+      "Display the notice in the rear windscreen",
+      "Carry the notice whenever the vehicle is working as a PHV",
+      "Give the notice to the PHV operator to keep",
+      "Keep the notice at home in a safe place"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "In rare cases a vehicle does not need to show discs. The driver must then carry the exemption notice whenever the vehicle is used as a PHV.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 2: Licensing Requirements for PHVs",
+        "quote": "you will receive an exemption notice which you (the driver) must carry at all times when the vehicle is being used as a PHV",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-veh08",
+    "category": "vehicle",
+    "style": "single",
+    "question": "Every PHV must have _____ insurance.",
+    "options": [
+      "social and domestic",
+      "third party only",
+      "business use",
+      "hire or reward"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A PHV carries paying passengers, so it must have hire or reward insurance.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 2: Licensing Requirements for PHVs",
+        "quote": "Every PHV must have hire or reward insurance.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-veh09",
+    "category": "vehicle",
+    "style": "multi2",
+    "question": "At which TWO times must a PHV's hire or reward insurance be valid?",
+    "options": [
+      "When the vehicle is licensed",
+      "Only when a passenger is in the car",
+      "At all times when the vehicle is being used as a PHV",
+      "Only during the vehicle inspection"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "The insurance must be valid when the vehicle is licensed and at all times while it is used as a PHV, not only with passengers on board.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 2: Licensing Requirements for PHVs",
+        "quote": "The insurance policy must be valid when the vehicle is licensed, and at all times when the vehicle is being used as a PHV.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-veh10",
+    "category": "vehicle",
+    "style": "multi2",
+    "question": "In which TWO situations must you provide details of the vehicle's insurance?",
+    "options": [
+      "When a customer asks to book a journey",
+      "When the police ask for them",
+      "When a traffic warden gives you a parking ticket",
+      "When a member of the public asks after a collision with your vehicle"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "You must give insurance details to the police when asked. You must also give them to a passenger or member of the public after a collision.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 2: Licensing Requirements for PHVs",
+        "quote": "You must make details of the insurance available to the police when you are asked for them.",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 2: Licensing Requirements for PHVs",
+        "quote": "You must also provide insurance details to a passenger or member of the public if the vehicle you are driving is involved in a collision.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-veh11",
+    "category": "vehicle",
+    "style": "single",
+    "question": "What does TfL say about keeping the insurance details with you when you are working?",
+    "options": [
+      "You can carry them or display them within the vehicle",
+      "You must give a copy to every passenger",
+      "You must leave them with your operator",
+      "You must stick them on the rear window"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "TfL encourages you to have the insurance details with you. You can carry them or display them inside the vehicle.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 2: Licensing Requirements for PHVs",
+        "quote": "You can carry the insurance details or display them within the vehicle.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-veh12",
+    "category": "vehicle",
+    "style": "single",
+    "question": "If you own your PHV, you must tell TfL within _____ of any collision that affects the safety of the vehicle.",
+    "options": [
+      "24 hours",
+      "48 hours",
+      "72 hours",
+      "seven days"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Owners must report a collision to TfL within 72 hours if it affects the vehicle's safety, performance, appearance or comfort.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 2: Licensing Requirements for PHVs",
+        "quote": "you must tell TfL within 72 hours of any collision that affects the safety, performance, appearance or comfort of the vehicle.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-veh13",
+    "category": "vehicle",
+    "style": "single",
+    "question": "After a collision, what may need to happen before the vehicle can be used as a PHV again?",
+    "options": [
+      "It must get new licence discs",
+      "It may need to be re-examined",
+      "It must have a new insurance policy",
+      "It must be registered again with the DVLA"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "After a collision, TfL may need to examine the vehicle again before it goes back into service as a PHV.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 2: Licensing Requirements for PHVs",
+        "quote": "The vehicle may need to be re-examined before it can continue to be used as a PHV.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-veh14",
+    "category": "vehicle",
+    "style": "single",
+    "question": "The manufacturer has found a fault with your PHV. As the registered keeper, you get a letter about it. What should you do?",
+    "options": [
+      "Wait for the next licence inspection",
+      "Ignore it unless the fault causes problems",
+      "Follow the instructions in the letter",
+      "Send the letter on to your operator"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "TfL or the manufacturer may write to the registered keeper about a fault. Read the letter carefully and always follow its instructions.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 2: Licensing Requirements for PHVs",
+        "quote": "You should always follow the instructions in the letter.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-veh15",
+    "category": "vehicle",
+    "style": "single",
+    "question": "A letter from TfL about a vehicle fault may say the vehicle cannot be used for private hire _____.",
+    "options": [
+      "until it has been fixed",
+      "until its next licence inspection",
+      "for more than 72 hours",
+      "outside Greater London"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "If a vehicle has a serious fault, TfL may say it must not be used for private hire work until the fault is fixed.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 2: Licensing Requirements for PHVs",
+        "quote": "A letter from TfL may also explain that the vehicle cannot be used for private hire purposes until it has been fixed.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour01",
+    "category": "journeys",
+    "style": "single",
+    "question": "As a London PHV driver, you can only carry out bookings that you have received from _____.",
+    "options": [
+      "a licensed London PHV operator",
+      "any passenger who calls you directly",
+      "a taxi rank marshal",
+      "a hotel or restaurant receptionist"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "You may only do bookings that come from a licensed London PHV operator. Passengers, venues or marshals cannot give you bookings directly.",
+    "difficulty": 1,
+    "fact": "b:bookings-only-licensed-operator",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "you can only carry out bookings that you have received from a licensed London PHV operator",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour02",
+    "category": "journeys",
+    "style": "single",
+    "question": "You are not sure if an operator is licensed. What should you do?",
+    "options": [
+      "Accept one booking first to see if it is genuine",
+      "Ask a passenger if they have used the operator before",
+      "Ask for their operator licence number and check it on TfL's licence checker",
+      "Ask another driver if the operator is well known"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Never accept bookings from an unlicensed operator. Ask for the operator licence number and check it with TfL's online licence checker.",
+    "difficulty": 2,
+    "fact": "b:check-operator-licence",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "you should ask the operator for their operator licence number and check their details using the online licence checker tool",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour03",
+    "category": "journeys",
+    "style": "truefalse",
+    "question": "TfL's online licence checker is a public register that anyone can use.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The licence checker lists licensed drivers, vehicles and operators. It is public, so drivers and members of the public can use it.",
+    "difficulty": 1,
+    "fact": "b:licence-checker-public",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "This is a public register which you and anyone else can use.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour04",
+    "category": "journeys",
+    "style": "single",
+    "question": "A person waves at you in the street outside your operator's office and asks for a ride. They have not booked. What is the rule?",
+    "options": [
+      "You can take them because you are next to your operator's office",
+      "You must not pick them up unless they book through a licensed operator",
+      "You can take them if the journey is short",
+      "You can take them if you write down their name"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A PHV is not a taxi. You cannot pick up people without a booking, even on the street outside your operator's office.",
+    "difficulty": 2,
+    "fact": "b:no-street-pickups",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "unless they have booked you through a licensed operator. This includes the street outside your operator’s centre",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour05",
+    "category": "journeys",
+    "style": "single",
+    "question": "You must not allow any passenger to enter your vehicle before _____.",
+    "options": [
+      "they have paid the fare",
+      "you have checked their bags",
+      "you have received the booking from your operator",
+      "you have switched on the meter"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A passenger must not get into your PHV until your operator has given you the booking.",
+    "difficulty": 1,
+    "fact": "b:no-entry-before-booking",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "You must not allow any passenger to enter your vehicle before you have received the booking from your operator",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour06",
+    "category": "journeys",
+    "style": "single",
+    "question": "A member of the public comes up to you and asks if you are free. They have no booking. What are you allowed to do?",
+    "options": [
+      "Give them a business card with your operator's number on it",
+      "Agree a cash price and drive them",
+      "Tell them to sit in the car while you call your operator",
+      "Take them if they are going the same way as your next booking"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "You cannot take them without a booking, but you may give them a business card with your operator's number or other contact details.",
+    "difficulty": 2,
+    "fact": "b:business-card-allowed",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "you are allowed to hand out a business card with the number of your operator on it",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour07",
+    "category": "journeys",
+    "style": "truefalse",
+    "question": "If you have no booking, you may tell people in the street that you are free to take them.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "This is false. You must not say or show anything that suggests you are available for hire without a booking.",
+    "difficulty": 1,
+    "fact": "b:no-signs-available",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "You must not give any sign or say anything to a member of the public that suggests that you are available for hire",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour08",
+    "category": "journeys",
+    "style": "single",
+    "question": "Who is required to record the booking details before each journey starts?",
+    "options": [
+      "The driver",
+      "The passenger",
+      "Transport for London",
+      "The operator"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The operator must record the booking details. You are not personally responsible for this, but you should tell the operator about any changes.",
+    "difficulty": 2,
+    "fact": "b:operator-records-booking",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "your operator is required to record certain information about the booking",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour09",
+    "category": "journeys",
+    "style": "multi2",
+    "question": "Which TWO details must your operator record for a booking?",
+    "options": [
+      "The passenger's date of birth",
+      "The name of the person the booking is for",
+      "The main destination",
+      "The passenger's nationality"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Operators must record details such as the name of the person the booking is for and the main destination. Date of birth and nationality are not on the list.",
+    "difficulty": 2,
+    "fact": "b:booking-record-contents",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "The name of the person the booking is for",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "The main destination",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour10",
+    "category": "journeys",
+    "style": "single",
+    "question": "During a journey, your passenger changes their final destination. What should you do?",
+    "options": [
+      "Nothing, because only the passenger needs to know",
+      "Tell your operator about the change",
+      "Ask the passenger to make a new booking online",
+      "Ask TfL for permission"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Your operator keeps the booking record, so tell them about changes such as a new final destination.",
+    "difficulty": 1,
+    "fact": "b:tell-operator-destination-change",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "For example, tell your operator if the final destination changes.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour11",
+    "category": "journeys",
+    "style": "single",
+    "question": "It is an offence to tout, which means asking people in a public place to hire a vehicle. What is the maximum fine?",
+    "options": [
+      "Level 2 on the standard scale",
+      "Level 3 on the standard scale (up to £1,000)",
+      "Level 5 on the standard scale (unlimited)",
+      "Level 4 on the standard scale (up to £2,500)"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Touting for hire car services is a criminal offence. The maximum fine is level 4 on the standard scale, which is up to £2,500.",
+    "difficulty": 3,
+    "fact": "b:touting-fine",
+    "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1994/33/section/167",
+        "title": "Criminal Justice and Public Order Act 1994, section 167",
+        "quote": "to a fine not exceeding level 4 on the standard scale.",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/1994/33/section/167",
+        "title": "Criminal Justice and Public Order Act 1994, section 167",
+        "quote": "it is an offence, in a public place, to solicit persons to hire vehicles",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour12",
+    "category": "journeys",
+    "style": "single",
+    "question": "If your operator is licensed to operate from a late-night venue, it can only take bookings _____.",
+    "options": [
+      "inside the venue at the booking location on its licence",
+      "on the pavement outside the venue",
+      "from drivers waiting in the street",
+      "anywhere within 100 metres of the venue"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "An operator at a late-night venue such as a pub or club can only take bookings inside the venue, at the place named on its licence.",
+    "difficulty": 2,
+    "fact": "b:late-night-venue-booking-location",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "the operator can only take bookings inside the venue at the booking location specified on their licence",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour13",
+    "category": "journeys",
+    "style": "single",
+    "question": "You are waiting outside a nightclub. A customer comes up and asks you for a ride home. What should you do?",
+    "options": [
+      "Take them if the club staff agree",
+      "Take them and tell your operator afterwards",
+      "Tell them to contact a licensed private hire operator to make a booking",
+      "Ask them to wait in your car while they book"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "You can only accept a fare booked through a licensed London operator. Tell the customer to contact a licensed operator to book.",
+    "difficulty": 2,
+    "fact": "b:late-night-customer-approaches",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "If a customer approaches you, then you should tell them to contact a licensed private hire operator to make a booking.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour14",
+    "category": "journeys",
+    "style": "truefalse",
+    "question": "While you wait near an operating centre at night, it is fine to leave your engine running.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "This is false. You should respect the area and the people who live there. Do not leave your engine running.",
+    "difficulty": 1,
+    "fact": "b:engine-running-operating-centre",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "do not go to the toilet in a public place, and do not leave your engine running",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour15",
+    "category": "journeys",
+    "style": "single",
+    "question": "A booking has been accepted, but you decide not to carry it out for a good reason. How should you speak to the passenger?",
+    "options": [
+      "Drive away without saying anything",
+      "Be polite and explain why",
+      "Tell them to call TfL",
+      "Ask them to pay a cancellation fee to you"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "If you refuse a booking, be polite and explain the reason. This can help to avoid a complaint.",
+    "difficulty": 2,
+    "fact": "b:refuse-politely",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "If you do refuse to carry out a booking, be polite and explain why. This could help avoid a complaint.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour16",
+    "category": "journeys",
+    "style": "single",
+    "question": "Who makes the rules (byelaws) about taxis and PHVs at an airport?",
+    "options": [
+      "The airport, because it is private property",
+      "Each PHV operator",
+      "The passengers' airline",
+      "The local taxi drivers' association"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Airports are private property. They can make their own byelaws about taxis and PHVs, so you should know them.",
+    "difficulty": 2,
+    "fact": "b:airports-byelaws",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "Airports are private property and can make their own rules (byelaws) about taxis and PHVs.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour17",
+    "category": "journeys",
+    "style": "single",
+    "question": "When can you enter Heathrow Airport to pick up passengers?",
+    "options": [
+      "Whenever there are passengers waiting at the taxi rank",
+      "Only between midnight and 6am",
+      "When an airport worker waves you in",
+      "When you have a booking, or to wait in an official car park or the PHV Authorised Vehicle Area"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "You need a booking from your operator to pick up at Heathrow. You may also wait for a booking in an official car park or the PHV Authorised Vehicle Area.",
+    "difficulty": 3,
+    "fact": "b:heathrow-entry",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "unless you have a booking from your operator or you are parking in an official car park or the PHV Authorised Vehicle Area",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour18",
+    "category": "journeys",
+    "style": "single",
+    "question": "When picking up passengers at Heathrow, you must always use _____.",
+    "options": [
+      "the taxi rank",
+      "an official car park",
+      "a nearby residential street",
+      "the drop-off lane"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "At Heathrow you must always use an official car park to pick up passengers.",
+    "difficulty": 1,
+    "fact": "b:heathrow-official-car-park",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "When picking up passengers you must always use an official car park.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour19",
+    "category": "journeys",
+    "style": "multi2",
+    "question": "Which TWO places should a PHV driver NOT use to wait or pick up at an airport?",
+    "options": [
+      "The airport taxi ranks",
+      "An official car park",
+      "Local residential streets",
+      "The PHV Authorised Vehicle Area"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Airport taxi ranks are for black cabs only, and you should not wait in local car parks or residential streets. Official car parks and the PHV Authorised Vehicle Area are allowed.",
+    "difficulty": 2,
+    "fact": "b:airport-where-not-to-wait",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "You should not wait in local car parks or residential streets.",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "You must not stop, wait, pick up or drop off passengers at the airport taxi ranks.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour20",
+    "category": "journeys",
+    "style": "truefalse",
+    "question": "A London PHV driver may carry out a booking that starts or ends outside Greater London, if a licensed London PHV operator accepted the booking.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "This is true. Journeys to or from places outside Greater London are allowed when a licensed London PHV operator accepted the booking.",
+    "difficulty": 2,
+    "fact": "b:journeys-outside-london",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "where the pick-up point and/or the destination for the journey is outside Greater London",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour21",
+    "category": "journeys",
+    "style": "single",
+    "question": "Who is responsible for agreeing the fare with the passenger, or giving an accurate estimate, before the journey starts?",
+    "options": [
+      "The operator",
+      "The driver",
+      "TfL",
+      "The passenger's employer"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The operator agrees the fare or gives an accurate estimate before the journey. Tell the operator about changes so they can update it.",
+    "difficulty": 2,
+    "fact": "b:operator-sets-fare",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "Your operator is responsible for either agreeing a fare for the journey with the passenger or giving them an accurate estimate",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour22",
+    "category": "journeys",
+    "style": "single",
+    "question": "TfL has _____ to set or control the fares charged by PHV operators.",
+    "options": [
+      "full power",
+      "power only at night",
+      "no power",
+      "power only for airport journeys"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "TfL does not set or control PHV fares. Fares are a matter for the operator, but customers must understand what they will pay.",
+    "difficulty": 2,
+    "fact": "b:tfl-no-fare-power",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "TfL has no power to set or control the fares charged by PHV operators.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour23",
+    "category": "journeys",
+    "style": "single",
+    "question": "During a journey, your passenger asks you to pick up two friends. What should you do?",
+    "options": [
+      "Agree a new price with the passenger in cash",
+      "Refuse, because the booking cannot change",
+      "Tell your operator as soon as it is safe to do so",
+      "Wait until the end of the journey and then tell TfL"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Extra passengers, extra luggage or a new destination can change the fare. Tell your operator when it is safe, so they can update the fare.",
+    "difficulty": 2,
+    "fact": "b:extra-passengers-tell-operator",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "you should tell your operator as soon as it is safe for you to do so",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour24",
+    "category": "journeys",
+    "style": "single",
+    "question": "If you find lost property in your vehicle, you should take it back to _____.",
+    "options": [
+      "your home until the passenger calls",
+      "the nearest shop",
+      "TfL's head office",
+      "your operator"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Lost property should go back to your operator, who will keep it and record it. Tell them quickly in case the passenger has already called.",
+    "difficulty": 1,
+    "fact": "b:lost-property-to-operator",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "If you find any lost property you should take it back to your operator.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour25",
+    "category": "journeys",
+    "style": "single",
+    "question": "By law, your operator must keep a _____ of any items of lost property they hold.",
+    "options": [
+      "photo",
+      "record",
+      "price list",
+      "police report"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The law says the operator must keep a record of lost property items they hold.",
+    "difficulty": 2,
+    "fact": "b:lost-property-record",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "By law your operator must keep a record of any items of lost property they hold.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour26",
+    "category": "journeys",
+    "style": "single",
+    "question": "If you are suspicious of an unattended item in your vehicle, you should _____.",
+    "options": [
+      "open it to see what is inside",
+      "take it to your operator at the end of your shift",
+      "call the police on 999 immediately and follow their instructions",
+      "throw it in the nearest bin"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Most items are simply left behind, but if an item makes you suspicious, call 999 at once and do what the police tell you.",
+    "difficulty": 2,
+    "fact": "b:suspicious-item-999",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "if you are suspicious of an unattended item, call the police immediately on 999 and follow their instructions",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour27",
+    "category": "journeys",
+    "style": "single",
+    "question": "You refused to carry out a booking. Who is responsible for arranging another driver or telling the passenger it is cancelled?",
+    "options": [
+      "You, the driver",
+      "The passenger",
+      "The operator",
+      "TfL"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The operator accepted the booking, so the operator must find another driver or make it clear to the passenger that it is cancelled. Tell the operator your full reasons.",
+    "difficulty": 3,
+    "fact": "b:operator-rearranges-refused-booking",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "the operator is also responsible for either arranging for another driver to carry out the booking",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-jour28",
+    "category": "journeys",
+    "style": "multi2",
+    "question": "Which TWO are examples from the handbook of times you may not feel safe to take passengers?",
+    "options": [
+      "They are carrying open cans of alcohol",
+      "They are travelling with an assistance dog",
+      "They are acting in a violent or offensive way",
+      "They are using a wheelchair"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Open alcohol and violent or offensive behaviour are examples where you may feel unsafe. You must not refuse passengers because they are disabled or have an assistance dog.",
+    "difficulty": 2,
+    "fact": "b:reasons-to-refuse",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "if they are carrying open bottles or cans of alcohol",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 3: Carrying out Private Hire Journeys",
+        "quote": "or if they are acting in a violent or offensive way",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe01",
+    "category": "safety",
+    "style": "single",
+    "question": "Offensive or violent behaviour towards you because of your faith is _____.",
+    "options": [
+      "a parking offence",
+      "only a civil dispute",
+      "a licensing offence",
+      "a hate crime"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Offensive or violent behaviour because of race, faith, sexual orientation, disability or gender identity is a hate crime. Report it to the police.",
+    "difficulty": 1,
+    "fact": "b:hate-crime-definition",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "Any offensive or violent behaviour towards you because of your race, faith, sexual orientation, disability or gender identity is a hate crime.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe02",
+    "category": "safety",
+    "style": "single",
+    "question": "TfL advises you to report an incident to the police as soon as possible. Which number should you call when it is NOT an emergency?",
+    "options": [
+      "999",
+      "111",
+      "101",
+      "112"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Call 101 to report to the police when it is not an emergency. Call 999 in an emergency.",
+    "difficulty": 1,
+    "fact": "police-101",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "report incidents as soon as possible to the police on 101, or 999 in an emergency",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe03",
+    "category": "safety",
+    "style": "single",
+    "question": "If a passenger becomes angry or violent and telling them you will not accept it does not work, you can, when it is safe, _____.",
+    "options": [
+      "ask them to leave",
+      "drive faster to finish the journey",
+      "shout back at them",
+      "lock them in the vehicle"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "You can say you will not accept the behaviour. If that fails, and it is safe, you have the right to ask them to leave.",
+    "difficulty": 2,
+    "fact": "b:ask-violent-passenger-leave",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "if that fails, and it is safe to do so, to ask them to leave",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe04",
+    "category": "safety",
+    "style": "single",
+    "question": "Why should you check the passenger's name and destination before they get into your vehicle?",
+    "options": [
+      "To decide which route is cheapest",
+      "To work out a tip",
+      "Because TfL needs it for its records",
+      "To make sure the passenger does not get into the wrong vehicle"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Checking the name and destination first helps make sure the right passenger gets into the right vehicle.",
+    "difficulty": 1,
+    "fact": "b:check-name-destination",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "this will help make sure the passenger doesn’t get into the wrong vehicle",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe05",
+    "category": "safety",
+    "style": "truefalse",
+    "question": "Before the journey starts, you should be clear with the passenger about where you are going, the route, how long it may take and the fare.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "This is true. Being clear about these things at the start helps to reduce disagreements.",
+    "difficulty": 1,
+    "fact": "b:clear-route-fare",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "Being clear with the passenger about exactly where you are taking them, the route there, how long it is likely to take",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe06",
+    "category": "safety",
+    "style": "single",
+    "question": "To help protect yourself, you could carry a _____ device or ask your operator to provide one.",
+    "options": [
+      "lone worker",
+      "speed camera",
+      "parking sensor",
+      "fare meter"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A lone worker device lets you contact your employer or, in serious cases, the emergency services.",
+    "difficulty": 1,
+    "fact": "b:lone-worker-device",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "Carrying a lone worker device or asking your operator to provide you with one",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe07",
+    "category": "safety",
+    "style": "single",
+    "question": "A passenger is aggressive towards you. What should you tell your operator?",
+    "options": [
+      "Nothing until your weekly meeting",
+      "Only the time of the journey",
+      "Tell them immediately and give the passenger's full name and address if you know it",
+      "Only the colour of the passenger's clothes"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Tell your operator straight away and give the passenger's full name and address if you know it.",
+    "difficulty": 2,
+    "fact": "b:aggressive-tell-operator",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "If a passenger is aggressive or violent, tell your operator immediately and give them the passenger’s full name and address if you know it.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe08",
+    "category": "safety",
+    "style": "multi2",
+    "question": "Which TWO of these can be warning signs that someone might become aggressive?",
+    "options": [
+      "Crossed arms",
+      "Speaking slowly and calmly",
+      "Looking out of the window",
+      "A raised voice"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "Crossed arms and a raised voice are on the list of warning signs. Others include clenched fists, staring and a sudden change in behaviour.",
+    "difficulty": 1,
+    "fact": "b:warning-signs",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "Crossed arms",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "A raised voice",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe09",
+    "category": "safety",
+    "style": "single",
+    "question": "You notice signs that a passenger may become aggressive. When should you act?",
+    "options": [
+      "Only after they touch you",
+      "At the end of the journey",
+      "Only if another person is in the car",
+      "Immediately, because noticing early gives you more choices"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Trust your feelings and act at once. The earlier you notice a problem, the more choices you have to avoid it.",
+    "difficulty": 2,
+    "fact": "b:act-early",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "If you feel concerned, act immediately. Remember, the earlier you notice a possible problem, the more choices you have to avoid it.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe10",
+    "category": "safety",
+    "style": "truefalse",
+    "question": "You should ignore warning signs of aggression if the passenger has not said anything rude yet.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "This is false. Trust your own feelings and never try to ignore warning signs.",
+    "difficulty": 1,
+    "fact": "b:dont-ignore-signs",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "Trust your own feelings and never try to ignore these signs.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe11",
+    "category": "safety",
+    "style": "single",
+    "question": "A passenger is too drunk to tell you their destination clearly. What right do you have?",
+    "options": [
+      "You must take them anywhere they point to",
+      "You have the right to refuse to take them",
+      "You must call the police before refusing",
+      "You can only refuse if your operator agrees"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "If a passenger cannot clearly confirm the destination, or cannot walk, because of drink or drugs, you can refuse. You cannot be sure of the address or that they can get out safely.",
+    "difficulty": 2,
+    "fact": "b:refuse-drunk-passenger",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "If the passenger cannot communicate clearly to confirm their destination",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "you have the right to refuse to take them in your vehicle",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe12",
+    "category": "safety",
+    "style": "single",
+    "question": "A drunk passenger cannot confirm their destination. What does the handbook suggest you try?",
+    "options": [
+      "Drive around until they remember",
+      "Ask a friend to come with them, or speak to a friend by phone to confirm the destination",
+      "Take them to the nearest police station",
+      "Leave them at the nearest bus stop"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "If possible, insist that a friend travels with them, or phone a friend of the customer to confirm the address.",
+    "difficulty": 2,
+    "fact": "b:drunk-friend-confirm",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "if possible, insist that a friend comes with them in your vehicle, or ask to speak to a friend of the customer by telephone",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe13",
+    "category": "safety",
+    "style": "single",
+    "question": "How can having a CCTV camera in your PHV help with insurance?",
+    "options": [
+      "It may reduce insurance premiums because video can be evidence in a dispute",
+      "It means you no longer need insurance",
+      "It makes insurance free for one year",
+      "It allows you to drive without a badge"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A video recording can be useful evidence in a dispute with a passenger, so CCTV may reduce insurance premiums.",
+    "difficulty": 2,
+    "fact": "b:cctv-insurance",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "having a CCTV camera may reduce insurance premiums",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "a video recording can be useful evidence when there is a dispute with a passenger",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe14",
+    "category": "safety",
+    "style": "single",
+    "question": "If your passenger is unconscious and there is no one else to help, call 999 and _____.",
+    "options": [
+      "drive them home straight away",
+      "leave them somewhere warm",
+      "wait in your car with the doors locked",
+      "stay with them until the emergency services arrive"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Call the emergency services on 999 and stay with the passenger until help arrives.",
+    "difficulty": 1,
+    "fact": "b:unconscious-passenger",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "call the emergency services on 999 and stay with them until the services arrive",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe15",
+    "category": "safety",
+    "style": "single",
+    "question": "You have called 999 for a passenger who is now being aggressive. Where should you wait?",
+    "options": [
+      "Inside the car with the doors locked and the passenger inside",
+      "Somewhere safe for you, where you can still see the person",
+      "At home, after driving away",
+      "Very close to the passenger, holding their arm"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Keep yourself safe first. Move somewhere safe but where you can still see the person until help arrives.",
+    "difficulty": 3,
+    "fact": "b:wait-safe-but-see",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "move somewhere that is safe for you but where you can still see the person until the emergency services arrive",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe16",
+    "category": "safety",
+    "style": "single",
+    "question": "To reduce the chance of violence in a difficult situation, talk calmly and _____.",
+    "options": [
+      "argue your point firmly",
+      "speak louder than the other person",
+      "do not raise your voice",
+      "stop answering questions"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Talking calmly and not raising your voice helps to calm a situation.",
+    "difficulty": 1,
+    "fact": "b:talk-calmly",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "Talking calmly and not raising your voice",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe17",
+    "category": "safety",
+    "style": "multi2",
+    "question": "Which TWO actions can reduce the risk of someone becoming violent?",
+    "options": [
+      "Listening without interrupting",
+      "Arguing until they agree with you",
+      "Explaining things instead of arguing",
+      "Ignoring their concerns"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Listen without interrupting and explain things rather than arguing. Respond to their concerns instead of ignoring them.",
+    "difficulty": 2,
+    "fact": "b:de-escalation-actions",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "Listening to what someone is saying and not interrupting them",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "Explaining things to them, not arguing",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe18",
+    "category": "safety",
+    "style": "single",
+    "question": "You cannot calm an aggressive passenger. If necessary, what does the handbook suggest?",
+    "options": [
+      "Stop somewhere safe, turn off the engine, take the keys and get out",
+      "Keep driving faster to reach the destination",
+      "Stop in the middle of the road and leave the keys in the car",
+      "Physically remove the passenger yourself"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Find a safe place to stop, turn off the engine, take the keys and get out. If the passenger also gets out, you may be able to get back in, lock the doors and drive away if safe.",
+    "difficulty": 3,
+    "fact": "b:exit-situation",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "find somewhere safe to stop the vehicle, turn off the engine, take the keys then get out of the vehicle",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe19",
+    "category": "safety",
+    "style": "single",
+    "question": "After a difficult incident, which of these does the handbook advise?",
+    "options": [
+      "Keep it to yourself so no one worries",
+      "Talk about it with a friend, colleague or your operator",
+      "Stop working as a driver",
+      "Post the details on social media"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Talking about what happened can help. You should also look for support and report the incident.",
+    "difficulty": 1,
+    "fact": "b:after-incident-talk",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "Try to talk about what happened with a friend, a colleague or your operator",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe20",
+    "category": "safety",
+    "style": "truefalse",
+    "question": "You should record and report incidents that almost happened, as well as ones that actually happened.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "This is true. Reporting near misses helps to stop incidents happening in future.",
+    "difficulty": 2,
+    "fact": "b:report-near-misses",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "It is important to record and report incidents that almost happened, as well as ones that actually did happen.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe21",
+    "category": "safety",
+    "style": "single",
+    "question": "When you record an incident, which of these details should you try to include?",
+    "options": [
+      "The name of your insurance company",
+      "Details of any witnesses",
+      "The weather forecast for the next day",
+      "Your own date of birth"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "An incident record should include things like when and where it happened, the attacker, any injuries and details of any witnesses.",
+    "difficulty": 2,
+    "fact": "b:incident-record-contents",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "Details of any witnesses",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-safe22",
+    "category": "safety",
+    "style": "single",
+    "question": "Your PHV has a CCTV system. What does TfL require?",
+    "options": [
+      "You must switch it off when passengers are in the car",
+      "You must display the TfL CCTV sign where passengers can easily see it",
+      "You must send all recordings to TfL every week",
+      "You must ask each passenger to sign a form"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "TfL requires PHVs with CCTV to show the TfL CCTV sign somewhere easy for passengers to see, without blocking the driver's view.",
+    "difficulty": 2,
+    "fact": "b:cctv-sign",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 4: Staying Safe",
+        "quote": "TfL requires all PHVs fitted with a CCTV system to display the sign shown below somewhere that is easy for passengers to see.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-ride01",
+    "category": "ridesharing",
+    "style": "single",
+    "question": "What is ridesharing?",
+    "options": [
+      "When one passenger pays for a group of friends",
+      "When people who do not know each other pay separate fares and travel together",
+      "When two drivers share one vehicle",
+      "When a passenger drives part of the journey"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Ridesharing means strangers pay separate fares and travel in the same vehicle.",
+    "difficulty": 1,
+    "fact": "b:rideshare-definition",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 10: Ridesharing",
+        "quote": "Ridesharing is when people who do not know each other pay separate fares and travel together in the same vehicle.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-ride02",
+    "category": "ridesharing",
+    "style": "truefalse",
+    "question": "You may take a ridesharing passenger who asks you in the street, as long as you have a free seat.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "This is false. All ridesharing journeys must be booked with a licensed London PHV operator.",
+    "difficulty": 1,
+    "fact": "b:rideshare-booked-via-operator",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 10: Ridesharing",
+        "quote": "All ridesharing journeys must be booked with a licensed London PHV operator.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-ride03",
+    "category": "ridesharing",
+    "style": "single",
+    "question": "If your operator offers ridesharing, _____ should provide ridesharing training for you.",
+    "options": [
+      "TfL",
+      "the passengers",
+      "your insurance company",
+      "your operator"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "If your operator offers ridesharing, talk to them about training. The operator should provide it.",
+    "difficulty": 2,
+    "fact": "b:rideshare-training",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 10: Ridesharing",
+        "quote": "you should talk to them about ridesharing training for PHV drivers, as the operator should provide this",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-ride04",
+    "category": "ridesharing",
+    "style": "single",
+    "question": "Why can ridesharing create a safety risk for passengers?",
+    "options": [
+      "The vehicle must drive faster",
+      "Passengers cannot wear seat belts",
+      "The driver cannot see the road",
+      "A stranger may learn things like their home address or daily routine"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Another passenger could learn where someone lives or works, or their routines. This could make them vulnerable to crime.",
+    "difficulty": 2,
+    "fact": "b:rideshare-risk-personal-info",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 10: Ridesharing",
+        "quote": "A stranger knowing information like this may make a passenger vulnerable to crime.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-ride05",
+    "category": "ridesharing",
+    "style": "single",
+    "question": "As soon as you pick up each rideshare passenger, you should confirm that they have _____.",
+    "options": [
+      "paid a tip",
+      "booked a ride-share",
+      "met the other passengers before",
+      "sat in the front seat"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Some passengers book a ride-share by mistake. Confirming at pick-up helps avoid arguments when you stop for another passenger.",
+    "difficulty": 2,
+    "fact": "b:rideshare-confirm-booking",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 10: Ridesharing",
+        "quote": "Confirm with each separate passenger that they have booked a ride-share as soon as you pick them up",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-ride06",
+    "category": "ridesharing",
+    "style": "multi2",
+    "question": "Which TWO things should you tell a rideshare passenger?",
+    "options": [
+      "How many other people you will pick up",
+      "The other passengers' home addresses",
+      "How long it is likely to take to reach their destination",
+      "The other passengers' phone numbers"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Tell passengers how many others you will collect and how long the journey may take. Never share one passenger's personal details with another.",
+    "difficulty": 2,
+    "fact": "b:rideshare-what-to-tell",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 10: Ridesharing",
+        "quote": "Explain how many other people you will pick up and the predicted route",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 10: Ridesharing",
+        "quote": "Tell the passenger how long it is likely to take to get to their destination",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-beh01",
+    "category": "behaviour",
+    "style": "single",
+    "question": "Who must keep details of all complaints made about PHV journeys?",
+    "options": [
+      "The driver",
+      "The operator",
+      "The local council",
+      "The police"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Complaints are normally made to the operator, and operators must keep a record of every complaint they receive.",
+    "difficulty": 1,
+    "fact": "c:operator-keeps-complaints",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 5: Driver Behaviour",
+        "quote": "Operators must keep details of all complaints made to them.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-beh02",
+    "category": "behaviour",
+    "style": "single",
+    "question": "Operators must report complaints that involve possible crimes to _____.",
+    "options": [
+      "the police",
+      "the driver's insurer",
+      "the local council",
+      "the passenger's bank"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "If a complaint may involve a crime, the operator must pass it to the police so it can be investigated.",
+    "difficulty": 1,
+    "fact": "c:operator-reports-crimes",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 5: Driver Behaviour",
+        "quote": "Operators must report to the police any complaints that involve possible crimes, so that they can be investigated.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-beh03",
+    "category": "behaviour",
+    "style": "truefalse",
+    "question": "If TfL investigates a complaint about you, TfL will give you the details of the complaint and ask for your comments.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "TfL tells you what the complaint is about and gives you the chance to respond before it reaches a decision.",
+    "difficulty": 1,
+    "fact": "c:tfl-asks-driver-comments",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 5: Driver Behaviour",
+        "quote": "we will provide you with the details of the complaint and ask for your comments.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-beh04",
+    "category": "behaviour",
+    "style": "single",
+    "question": "Why is it important to reply to all TfL requests for information about a complaint?",
+    "options": [
+      "The passenger must then drop the complaint",
+      "Your operator will be fined if you do not",
+      "TfL can only decide using the information it receives",
+      "TfL will close the case without looking at it"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "TfL makes its decision on the information it has. If you do not reply, your side of the story will not be considered.",
+    "difficulty": 2,
+    "fact": "c:respond-to-tfl",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 5: Driver Behaviour",
+        "quote": "TfL can only make a decision based on the information we receive, so it is important you respond to all our requests for information.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-beh05",
+    "category": "behaviour",
+    "style": "multi2",
+    "question": "Which TWO situations could lead TfL to suspend or revoke your licence?",
+    "options": [
+      "A passenger forgets to rate your trip",
+      "A serious complaint is made against you",
+      "You arrive five minutes early for a booking",
+      "A pattern of poor behaviour continues after attempts to improve it"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "A serious complaint, many complaints, or a pattern of poor behaviour that does not improve can lead TfL to suspend or revoke a licence.",
+    "difficulty": 2,
+    "fact": "c:complaints-suspend-revoke",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 5: Driver Behaviour",
+        "quote": "If a serious complaint is made against you, or if there are a number of complaints",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 5: Driver Behaviour",
+        "quote": "TfL may have to suspend or revoke your licence.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-beh06",
+    "category": "behaviour",
+    "style": "single",
+    "question": "After a journey, you want to message a passenger to invite them for a coffee. You have their number from the booking. What is correct?",
+    "options": [
+      "You may send one polite message",
+      "You may contact them only through social media",
+      "You may contact them if the trip was very long",
+      "You must not, as it misuses their personal information"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A passenger's contact details are only for the booked journey. Using them for personal or social reasons is not acceptable.",
+    "difficulty": 1,
+    "fact": "c:passenger-contact-details",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 5: Driver Behaviour",
+        "quote": "Contacting a passenger for personal or social reasons is unacceptable and a misuse of the passenger’s personal information.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-beh07",
+    "category": "behaviour",
+    "style": "single",
+    "question": "You should never make comments or jokes about someone's _____.",
+    "options": [
+      "route or pickup time",
+      "age, race or religion",
+      "luggage or shopping",
+      "choice of music"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Jokes or comments about age, race, religion, disability, sexual orientation or gender identity are never acceptable.",
+    "difficulty": 1,
+    "fact": "c:no-jokes-protected",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 5: Driver Behaviour",
+        "quote": "You should never make comments or jokes about someone’s age, race, religion, disability, sexual orientation or gender identity.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-beh08",
+    "category": "behaviour",
+    "style": "single",
+    "question": "Who can take action against a driver who behaves in an unacceptable way?",
+    "options": [
+      "TfL and/or the police",
+      "Only the passenger",
+      "Only the operator",
+      "Only another driver"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Unacceptable behaviour can lead to action by TfL, the police, or both.",
+    "difficulty": 1,
+    "fact": "c:action-tfl-police",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 5: Driver Behaviour",
+        "quote": "Drivers who behave in an unacceptable way will have action taken against them by TfL and/or the police.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-beh09",
+    "category": "behaviour",
+    "style": "truefalse",
+    "question": "Other than in an emergency, you must not get into the back seat of your vehicle while you have passengers on board.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Getting into the back seat can make passengers uncomfortable and may be misunderstood, so only do it in an emergency.",
+    "difficulty": 1,
+    "fact": "c:back-seat",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 5: Driver Behaviour",
+        "quote": "Other than in an emergency, you must not get into the back seat of your vehicle while you have passengers on board.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-beh10",
+    "category": "behaviour",
+    "style": "single",
+    "question": "Your passenger becomes seriously ill during a journey. What should you do?",
+    "options": [
+      "Drive them to your operator's office",
+      "Give first aid even if you have no training",
+      "Call the emergency services on 999 immediately",
+      "Ask people in the street to check them"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "If a passenger is seriously ill, call 999 straight away. Do not try to treat them yourself unless you are trained or told how.",
+    "difficulty": 1,
+    "fact": "c:ill-passenger-999",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 5: Driver Behaviour",
+        "quote": "If your passenger is seriously ill, you should call the emergency services on 999 immediately.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-beh11",
+    "category": "behaviour",
+    "style": "single",
+    "question": "You should not give first aid to a passenger yourself unless the emergency services tell you how, or you have had _____.",
+    "options": [
+      "permission from your operator",
+      "appropriate first aid or medical training",
+      "the passenger's written consent",
+      "a driving lesson in the last year"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Only give first aid if you are following instructions from the emergency services or a medical professional, or you are properly trained.",
+    "difficulty": 2,
+    "fact": "c:first-aid-training",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 5: Driver Behaviour",
+        "quote": "or you have had appropriate first aid or medical training.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-beh12",
+    "category": "behaviour",
+    "style": "single",
+    "question": "A passenger with a disability asks you to help them get out of your vehicle. What should you do?",
+    "options": [
+      "Lift them out without asking how",
+      "Refuse, because touching is never allowed",
+      "Ask another passenger to do it for you",
+      "Check exactly what help they want and keep contact to a minimum"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Ask what help the passenger needs, for example holding your arm, and keep physical contact only to what is needed.",
+    "difficulty": 2,
+    "fact": "c:physical-help-minimum",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 5: Driver Behaviour",
+        "quote": "Keep any physical contact to the minimum required to give the help your passenger asks for.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-beh13",
+    "category": "behaviour",
+    "style": "truefalse",
+    "question": "Sexual behaviour between a driver and a passenger is acceptable if both of them agree to it.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "No type of sexual behaviour with a passenger is ever acceptable, even if both people agree.",
+    "difficulty": 1,
+    "fact": "c:no-sexual-behaviour",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 5: Driver Behaviour",
+        "quote": "No type of sexual behaviour between you and a passenger is ever acceptable, even if both of you agree to it.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-beh14",
+    "category": "behaviour",
+    "style": "single",
+    "question": "You will _____ if you are found to have acted in an unsuitable way towards a passenger.",
+    "options": [
+      "get a written warning only",
+      "pay a small fine to TfL",
+      "lose your licence",
+      "have to change operator"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "TfL takes this very seriously. A driver found to have acted unsuitably towards a passenger will lose their licence.",
+    "difficulty": 2,
+    "fact": "c:unsuitable-lose-licence",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 5: Driver Behaviour",
+        "quote": "You will lose your licence if you are found to have acted in an unsuitable way towards a passenger.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-beh15",
+    "category": "behaviour",
+    "style": "multi2",
+    "question": "Which TWO of these are listed as unacceptable sexual behaviour by a driver?",
+    "options": [
+      "Offering or accepting sex in place of a fare",
+      "Asking if the temperature is comfortable",
+      "Making sexual remarks about a passenger's clothing",
+      "Helping a passenger put luggage in the boot"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Making sexual remarks about appearance or clothing, and offering or accepting sex instead of a fare, are both never allowed.",
+    "difficulty": 1,
+    "fact": "c:sexual-behaviour-list",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 5: Driver Behaviour",
+        "quote": "Offer or accept sex or sexual activity in place of a fare",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 5: Driver Behaviour",
+        "quote": "Make any sexual remarks or comments about a passenger’s appearance or clothing",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-beh16",
+    "category": "behaviour",
+    "style": "single",
+    "question": "Touching a passenger without their permission could be _____.",
+    "options": [
+      "acceptable if you are being friendly",
+      "a minor matter for your operator only",
+      "acceptable if the journey is short",
+      "a sexual assault investigated by the police"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Avoid physical contact unless it is really needed. Touching someone without permission could be a sexual assault, and the police will investigate.",
+    "difficulty": 2,
+    "fact": "c:touching-assault",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 5: Driver Behaviour",
+        "quote": "Touching someone without their permission could be a sexual assault and will be investigated by the police",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park01",
+    "category": "parking",
+    "style": "single",
+    "question": "Are PHVs allowed to drive in bus lanes in London?",
+    "options": [
+      "Yes, at any time",
+      "No, PHVs are not allowed to drive in bus lanes",
+      "Yes, but only with passengers on board",
+      "Yes, but only outside rush hours"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Only licensed taxis can drive in bus lanes. A PHV is not a taxi, so you must not drive in them.",
+    "difficulty": 1,
+    "fact": "c:no-bus-lanes",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "PHVs are not allowed to drive in bus lanes",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park02",
+    "category": "parking",
+    "style": "single",
+    "question": "PHVs are not allowed to park, wait, drop off or collect passengers on a _____.",
+    "options": [
+      "single yellow line",
+      "parking bay",
+      "taxi rank",
+      "double red line"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Taxi ranks are only for licensed London taxis. A PHV must not use a rank for any reason, even a quick drop-off.",
+    "difficulty": 1,
+    "fact": "c:no-taxi-ranks",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "PHVs are not allowed to park, wait, drop off or collect passengers on a taxi rank",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park03",
+    "category": "parking",
+    "style": "single",
+    "question": "A road sign shows that access is for taxis. Can you drive there in your PHV?",
+    "options": [
+      "No, because a PHV is not a taxi",
+      "Yes, because a PHV is a type of taxi",
+      "Yes, if you have a booking",
+      "Yes, but only at night"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A PHV is not a taxi. Where a sign gives access only to taxis, PHVs are not allowed.",
+    "difficulty": 1,
+    "fact": "c:phv-not-taxi-signs",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "A PHV is not a taxi. If a road sign shows that access is for a taxi you are not allowed access.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park04",
+    "category": "parking",
+    "style": "truefalse",
+    "question": "You may charge your electric PHV at an electric taxi charging point if no taxi is using it.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Electric taxi charging points are only for electric taxis. PHVs must never use or park on them.",
+    "difficulty": 1,
+    "fact": "c:taxi-charge-points",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "Electric taxi charging points can only be used for charging electric taxis. They cannot be used for charging PHVs.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park05",
+    "category": "parking",
+    "style": "single",
+    "question": "What could happen if you park or wait on a taxi rank?",
+    "options": [
+      "Nothing, if you stay in the vehicle",
+      "A verbal warning from a taxi driver only",
+      "Your operator pays a small charge",
+      "A fine and licensing action by TfL"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "You may be fined, and TfL may also take licensing action, which could include suspending or revoking your licence.",
+    "difficulty": 2,
+    "fact": "c:rank-penalty",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "If you park or wait on a taxi rank you may be fined and TfL may also take licensing action against you.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park06",
+    "category": "parking",
+    "style": "single",
+    "question": "PHV drivers must not stop on _____, for example by pedestrian crossings or outside schools.",
+    "options": [
+      "single yellow lines",
+      "zig-zag lines",
+      "parking bays",
+      "double red lines"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Zig-zag lines are found near pedestrian crossings and schools. You must never stop on them, even to pick up or drop off.",
+    "difficulty": 1,
+    "fact": "c:zig-zag",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "PHV drivers must not stop on zig-zag lines (for example, by pedestrian crossings, outside schools)",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park07",
+    "category": "parking",
+    "style": "multi2",
+    "question": "Which TWO places can you normally use to pick up or drop off passengers?",
+    "options": [
+      "A working taxi rank",
+      "Single and double yellow lines",
+      "Most parking bays",
+      "Zig-zag lines outside a school"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "You can pick up or drop off on yellow lines and in most parking bays. Taxi ranks and zig-zag lines are never allowed.",
+    "difficulty": 2,
+    "fact": "c:pickup-allowed-places",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "On single and double yellow lines",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "In most parking bays",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park08",
+    "category": "parking",
+    "style": "single",
+    "question": "On single or double red lines, PHV drivers can pick up or drop off passengers, but they must not _____ for a passenger where restrictions apply.",
+    "options": [
+      "indicate",
+      "slow down",
+      "wait",
+      "look out"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Red routes allow a quick pick-up or drop-off, but not waiting, even if you are early or the passenger is late.",
+    "difficulty": 2,
+    "fact": "c:red-lines-no-waiting",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "PHV drivers must not wait for a passenger where restrictions apply",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park09",
+    "category": "parking",
+    "style": "truefalse",
+    "question": "You may pick up a passenger on a single yellow line, but you cannot wait there for a passenger.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Yellow lines allow you to stop only while passengers get in or out. Waiting for a passenger there is not allowed.",
+    "difficulty": 2,
+    "fact": "c:yellow-lines-no-waiting",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "But remember you cannot wait for passengers in these areas.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park10",
+    "category": "parking",
+    "style": "single",
+    "question": "Where waiting is restricted, how long can you stop to pick up or drop off?",
+    "options": [
+      "Up to 10 minutes",
+      "Up to 20 minutes",
+      "Only long enough for passengers to get in or out",
+      "As long as the hazard lights are on"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "There is no fixed time. You may stop only for as long as it takes passengers to get in or out, including any help they need.",
+    "difficulty": 2,
+    "fact": "c:stop-only-long-enough",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "You can stop in the above locations only long enough for the passengers to get in or out of your vehicle.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park11",
+    "category": "parking",
+    "style": "truefalse",
+    "question": "When picking up a wheelchair user where stopping is restricted, the time you may stop includes the time needed to secure the wheelchair safely.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "The allowed stopping time includes helping passengers who need assistance, such as positioning and securing a wheelchair.",
+    "difficulty": 2,
+    "fact": "c:wheelchair-time",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "including the time needed to make sure the wheelchair is in the right position and safely secured",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park12",
+    "category": "parking",
+    "style": "single",
+    "question": "You have to leave your vehicle where waiting is restricted to help a passenger into a building. What should you do?",
+    "options": [
+      "Leave a note on the windscreen saying you are a PHV",
+      "Be away only a short time and note the passenger's booking details",
+      "Leave the engine running so you can return quickly",
+      "Ask the passenger to pay any PCN you get"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "There is no general permission to leave your vehicle. Keep it short and record the booking details, in case you get a PCN.",
+    "difficulty": 2,
+    "fact": "c:helping-into-building",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "you should spend only a short time away from your vehicle, if possible, and make a note of the passenger’s details/booking",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park13",
+    "category": "parking",
+    "style": "single",
+    "question": "If you get a PCN while helping a passenger to a building, it is up to _____ to decide whether to cancel it.",
+    "options": [
+      "your operator",
+      "TfL",
+      "the passenger",
+      "the council that issued it"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The council that gave you the PCN decides whether to accept your evidence and cancel it.",
+    "difficulty": 3,
+    "fact": "c:council-decides-pcn",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "It will be down to the council who issued the PCN to decide whether to accept this evidence and cancel the PCN",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park14",
+    "category": "parking",
+    "style": "single",
+    "question": "You arrive early for a booking and wait on a road where waiting is restricted. What may happen?",
+    "options": [
+      "You may get a PCN",
+      "Nothing, because you have a booking",
+      "Nothing, if you wait less than 15 minutes",
+      "You will only get a warning from your operator"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Having a booking does not let you wait where there are restrictions. You may get a PCN even if you are early or the passenger is late.",
+    "difficulty": 2,
+    "fact": "c:early-arrival-pcn",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "This can happen even if you have arrived early for a booking or the passenger is late",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park15",
+    "category": "parking",
+    "style": "single",
+    "question": "At 23:30 a passenger asks you to wait on a red route while they use a cashpoint. What is the longest you may wait?",
+    "options": [
+      "2 minutes",
+      "5 minutes",
+      "10 minutes",
+      "15 minutes"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "At night, PHVs may wait on a red route for a passenger using a cashpoint, but for no more than 5 minutes.",
+    "difficulty": 2,
+    "fact": "c:cashpoint-5-minutes",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "between the hours of 22:00 and 06:00 only but for no longer than 5 minutes.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park16",
+    "category": "parking",
+    "style": "single",
+    "question": "PHVs may stop on a red route to wait for a passenger using a cashpoint only between _____.",
+    "options": [
+      "06:00 and 22:00",
+      "20:00 and 08:00",
+      "22:00 and 06:00",
+      "00:00 and 05:00"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The cashpoint exception applies only at night, from 22:00 to 06:00. At other times you must not wait on a red route.",
+    "difficulty": 3,
+    "fact": "c:cashpoint-hours",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "between the hours of 22:00 and 06:00 only",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park17",
+    "category": "parking",
+    "style": "single",
+    "question": "Why should you switch off your engine while you are parked or waiting?",
+    "options": [
+      "It pollutes the air and can be illegal on a public road",
+      "It stops the battery from charging",
+      "It is only needed in the Congestion Charge zone",
+      "Passengers do not like the noise"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Leaving your engine running while parked or waiting pollutes the environment and can be against the law on a public road.",
+    "difficulty": 1,
+    "fact": "c:idling",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "If your engine is running while you are parked or waiting you are polluting the environment, and this can be illegal on a public road",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park18",
+    "category": "parking",
+    "style": "single",
+    "question": "You are stuck in traffic in the middle of the road. Your passenger asks to get out now. What should you do?",
+    "options": [
+      "Let them out, as the car is not moving",
+      "Unlock the doors so they can choose",
+      "Move close to the kerb before they get out",
+      "Switch on hazard lights and let them out"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Never drop passengers off in the middle of the road, even if traffic has stopped. Always get close to the kerb first.",
+    "difficulty": 1,
+    "fact": "c:no-middle-of-road",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "Never drop passengers off in the middle of the road, even if your vehicle is stopped due to traffic.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park19",
+    "category": "parking",
+    "style": "single",
+    "question": "You must not stop at bus stop clearways, which are marked with a wide _____ line by the kerb.",
+    "options": [
+      "white",
+      "green",
+      "blue",
+      "yellow"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A wide yellow line by the kerb at a bus stop shows a bus stop clearway. PHVs must not stop there.",
+    "difficulty": 2,
+    "fact": "c:bus-stop-clearway",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "Not stop at 'bus stop clearways' marked with a wide yellow line by the kerb.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park20",
+    "category": "parking",
+    "style": "single",
+    "question": "On a red route, which bus stops can you never stop at?",
+    "options": [
+      "Bus stops marked with a wide red line by the kerb",
+      "Bus stops with a shelter",
+      "Bus stops served by night buses only",
+      "Bus stops with a timetable sign"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "On red routes, a wide red line by the kerb at a bus stop means you must not stop there. Try to avoid other red route bus stops too.",
+    "difficulty": 2,
+    "fact": "c:red-route-bus-stop",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "On red routes, you cannot stop at bus stops marked with a wide red line by the kerb.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park21",
+    "category": "parking",
+    "style": "single",
+    "question": "You use a bus lane to drop off a passenger. How must you enter and leave it?",
+    "options": [
+      "Slowly, driving along it to find the best spot",
+      "In the most direct and safe way",
+      "Only behind a bus",
+      "Only after sounding your horn"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Enter and leave the bus lane in the most direct and safe way, and watch for cyclists, motorcyclists, pedestrians and bus passengers.",
+    "difficulty": 2,
+    "fact": "c:bus-lane-enter-leave",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "Enter and leave the bus lane in the most direct and safe way.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park22",
+    "category": "parking",
+    "style": "multi2",
+    "question": "Which TWO of these are moving traffic offences that can lead to a PCN?",
+    "options": [
+      "Driving in a bus lane",
+      "Dropping off a passenger in a parking bay",
+      "Picking up a passenger on a single yellow line",
+      "Blocking a yellow box junction"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "PCNs are given for moving traffic offences such as driving in a bus lane, banned turns and blocking a yellow box junction. Quick pick-ups and drop-offs on yellow lines or in parking bays are normally allowed.",
+    "difficulty": 2,
+    "fact": "c:pcn-moving-offences",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "other moving traffic offences such as driving in a bus lane, banned turns or movements (e.g. an illegal U-turn) or blocking a yellow box junction.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park23",
+    "category": "parking",
+    "style": "truefalse",
+    "question": "A PCN is only valid if it is attached to the windscreen of your vehicle.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "A PCN can be sent by post after a camera records an offence. It does not need to be on your windscreen to be valid.",
+    "difficulty": 2,
+    "fact": "c:pcn-windscreen",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "the PCN does not have to be attached to the windscreen of your vehicle to be valid.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park24",
+    "category": "parking",
+    "style": "single",
+    "question": "A camera records your vehicle breaking a traffic rule. Who can the PCN be sent to?",
+    "options": [
+      "Your operator only",
+      "The passenger who booked",
+      "The registered keeper of the vehicle",
+      "The nearest police station"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "When a camera catches an offence, the PCN can be sent to the vehicle's registered keeper.",
+    "difficulty": 2,
+    "fact": "c:pcn-registered-keeper",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "can be sent to the registered keeper of the vehicle if the vehicle was caught on camera breaking the law.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park25",
+    "category": "parking",
+    "style": "single",
+    "question": "Should you pick up or drop off passengers at bus stops?",
+    "options": [
+      "Yes, bus stops are the safest place",
+      "Yes, but only at night",
+      "Avoid it, as it can delay buses and may not be allowed",
+      "Yes, if the bus stop is empty"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Stopping at bus stops can delay buses and is not allowed at some stops, so you should avoid it.",
+    "difficulty": 1,
+    "fact": "c:avoid-bus-stops",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "You should avoid picking up or dropping off passengers at bus stops as this can delay buses",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park26",
+    "category": "parking",
+    "style": "single",
+    "question": "Parking bays on red routes can be identified by _____ on the signs.",
+    "options": [
+      "a 'P'",
+      "a red cross",
+      "the word 'Taxi'",
+      "a blue circle"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Red route parking bays have a 'P' on their signs. The signs also show when and for how long you can park.",
+    "difficulty": 2,
+    "fact": "c:red-route-p-bays",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "Parking bays can be identified by a 'P' on the signs that accompany them.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-park28",
+    "category": "parking",
+    "style": "multi2",
+    "question": "Which TWO things must you never do, for any reason, on a red route?",
+    "options": [
+      "Drop off a passenger on a double red line",
+      "Stop within a pedestrian clearway",
+      "Park in a 'P' bay within the time shown",
+      "Stop where your vehicle would cause danger to other road users"
+    ],
+    "correct": [
+      1,
+      3
+    ],
+    "explanation": "You must never stop in a pedestrian clearway, or anywhere your vehicle would cause an obstruction or danger. Drop-offs on red lines and parking in 'P' bays within the limits are allowed.",
+    "difficulty": 3,
+    "fact": "c:red-route-never-stop",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "you must never, for any reason, stop within pedestrian clearways",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 6: Driving and Parking in London",
+        "quote": "or any place where your vehicle would cause an obstruction or any danger to other road users.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv01",
+    "category": "driving",
+    "style": "single",
+    "question": "According to the handbook, what causes most collisions in London?",
+    "options": [
+      "Bad weather and poor road surfaces",
+      "A small number of easy-to-avoid behaviours",
+      "Faults with vehicle brakes and tyres",
+      "Broken traffic lights and road signs"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Most London collisions come from a few behaviours that drivers can easily avoid, such as speeding, dangerous manoeuvres and distraction.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "Most collisions in London are caused by a small number of easy-to-avoid behaviours.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv02",
+    "category": "driving",
+    "style": "single",
+    "question": "If you need to answer or make a phone call, you must stop safely, park your vehicle and _____.",
+    "options": [
+      "put your hazard lights on",
+      "open your window",
+      "turn the engine off",
+      "tell your passenger first"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "To take a call you should stop safely, park and switch the engine off. Do not take calls while driving.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "If you do need to answer or make a call you will need to stop safely, park your vehicle and turn the engine off.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv03",
+    "category": "driving",
+    "style": "truefalse",
+    "question": "It is legal to use a hand-held phone while you are stopped in a queue of traffic at traffic lights.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The ban on hand-held phones also applies when you are stopped in traffic, for example at traffic lights.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "This includes when you are stopped in a queue of traffic e.g. at traffic lights, delays, etc.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv04",
+    "category": "driving",
+    "style": "single",
+    "question": "When may you use a hand-held phone while driving?",
+    "options": [
+      "To call your operator about a new booking",
+      "When the traffic is moving very slowly",
+      "For a short call using the loudspeaker",
+      "To call 999 in an emergency when it is unsafe to stop"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The only exception is calling the emergency services in an emergency when it is unsafe or impractical to stop.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "unless you are calling the emergency services in an emergency and it is unsafe or impractical to stop",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv05",
+    "category": "driving",
+    "style": "single",
+    "question": "What penalty can you get for holding and using a phone while driving?",
+    "options": [
+      "6 penalty points and a £200 fine",
+      "3 penalty points and a £100 fine",
+      "6 penalty points and a £100 fine",
+      "3 penalty points and a £200 fine"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Holding and using a phone while driving can give you 6 penalty points and a £200 fine.",
+    "difficulty": 2,
+    "fact": "d:phone penalty",
+    "sources": [
+      {
+        "url": "https://www.gov.uk/using-mobile-phones-when-driving-the-law",
+        "title": "GOV.UK: Using a phone while driving: the law",
+        "quote": "You can get 6 penalty points and a £200 fine if you hold and use a phone",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv06",
+    "category": "driving",
+    "style": "truefalse",
+    "question": "If you passed your driving test in the last 2 years, you can lose your licence for holding and using a phone while driving.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "New drivers (test passed in the last 2 years) lose their licence if they get 6 points for using a phone.",
+    "difficulty": 3,
+    "fact": "d:phone penalty",
+    "sources": [
+      {
+        "url": "https://www.gov.uk/using-mobile-phones-when-driving-the-law",
+        "title": "GOV.UK: Using a phone while driving: the law",
+        "quote": "You’ll also lose your licence if you passed your driving test in the last 2 years.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv07",
+    "category": "driving",
+    "style": "single",
+    "question": "If you are taking prescription medicine, you must check with your _____ that it is safe for you to drive.",
+    "options": [
+      "operator",
+      "doctor",
+      "insurance company",
+      "TfL licensing office"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Some medicines can affect your driving. Your doctor must confirm it is safe for you to drive.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "If you are taking prescription medicine you must check with your doctor that it is safe for you to drive.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv08",
+    "category": "driving",
+    "style": "single",
+    "question": "Who is responsible for making sure that children under 14 wear a seat belt or sit in an approved child car seat in a PHV?",
+    "options": [
+      "The child's parent only",
+      "The PHV operator",
+      "The driver",
+      "The child"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "In a PHV, the driver must make sure children under 14 are correctly restrained.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "Drivers are responsible for making sure that all children under 14 years of age wear seatbelts or sit in an approved child car seat.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv09",
+    "category": "driving",
+    "style": "single",
+    "question": "The correct child car seat is not available. How can a 5-year-old child travel in your PHV?",
+    "options": [
+      "On a rear seat, wearing an adult seat belt",
+      "In the front seat, wearing an adult seat belt",
+      "On a rear seat, without a seat belt",
+      "On an adult's lap in the front seat"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Without the correct child seat, a child aged 3 or older must sit in the back and wear an adult seat belt.",
+    "difficulty": 2,
+    "fact": "d:child without car seat",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "If the correct child car seat is not available, children can travel without one - but only if they travel on a rear seat:",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "And wear an adult seat belt if they are 3 or older",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv10",
+    "category": "driving",
+    "style": "truefalse",
+    "question": "If the correct child car seat is not available, a child under 3 may travel on a rear seat without a seat belt.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "This is true. Children under 3 can travel without a seat belt, but only on a rear seat.",
+    "difficulty": 3,
+    "fact": "d:child without car seat",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "Without a seat belt if they are under 3",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv11",
+    "category": "driving",
+    "style": "multi2",
+    "question": "You break a law such as the seat belt rules or driving a faulty vehicle. Which TWO things can happen?",
+    "options": [
+      "You may get a fixed penalty notice",
+      "Your operator must pay your fine",
+      "You only get a warning the first time",
+      "You could lose your PHV driver's licence"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "Breaking these laws can mean a fixed penalty notice or prosecution, with fines and points. You could also lose your PHV licence.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "If you fail to obey any of the above rules, you may get a fixed penalty notice (FPN) or be prosecuted",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "You could also lose your PHV driver’s licence.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv12",
+    "category": "driving",
+    "style": "single",
+    "question": "Before your passengers open their door into the road, what should you ask them to do?",
+    "options": [
+      "Pay the fare first",
+      "Wait until you switch the engine off",
+      "Take off their seat belt slowly",
+      "Check that no cyclist is coming"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A door opened into the road can hit a cyclist. Ask passengers to check first, and check yourself too.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "Please ask your passengers to check before they open their door into the road to make sure there isn’t a cyclist coming.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv13",
+    "category": "driving",
+    "style": "single",
+    "question": "Drivers should not enter the advanced stop line box when the traffic light is _____.",
+    "options": [
+      "green",
+      "red",
+      "changing to green",
+      "flashing amber"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The advanced stop line box is for cyclists. Do not enter it when the light is red, or you may be fined and get points.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "Drivers should not enter the advanced stop line box when the light is red. This space is for cyclists",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv14",
+    "category": "driving",
+    "style": "single",
+    "question": "How do the police catch drivers who drive after using drugs or alcohol?",
+    "options": [
+      "They only check hospital records",
+      "They only check drivers after a collision",
+      "They test drivers at the roadside",
+      "They ask PHV operators for reports"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "You must never drive under the influence of drink or drugs. The police carry out roadside tests.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "The police test for drug and alcohol use at the roadside to catch those who break the law.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv15",
+    "category": "driving",
+    "style": "single",
+    "question": "How much space should you give a cyclist when you overtake them?",
+    "options": [
+      "As much space as you would give a car",
+      "At least half a metre",
+      "Just enough to pass without touching",
+      "The same space as a parked car"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Treat a cyclist like another car when overtaking. If there is not enough space, do not overtake.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "Give as much space as you would for another car.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv16",
+    "category": "driving",
+    "style": "truefalse",
+    "question": "If a cyclist is riding in the middle of the lane, you should overtake them quickly.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "You should wait patiently until you can pass safely. Do not try to overtake without enough space.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "If a cyclist is using the middle of the lane, wait patiently until you can pass safely",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv17",
+    "category": "driving",
+    "style": "single",
+    "question": "PHV drivers are almost _____ as likely as private car drivers to be in a collision that kills or seriously injures a cyclist.",
+    "options": [
+      "half",
+      "three times",
+      "ten times",
+      "twice"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Because PHV drivers spend so much time on the road, they are almost twice as likely to be in such a collision.",
+    "difficulty": 3,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "almost twice as likely as private car drivers to be involved in a collision that results in the death or serious injury of a cyclist",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv18",
+    "category": "driving",
+    "style": "single",
+    "question": "What is the 'swept area' of a windscreen?",
+    "options": [
+      "The tinted strip at the top",
+      "The area covered by the wipers",
+      "The area behind the mirror",
+      "The edge above the dashboard"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The swept area is the part of the windscreen that the wipers clean. Putting a cradled device there is an offence.",
+    "difficulty": 2,
+    "fact": "d:swept area",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "on the area on your windscreen that is covered by your windscreen wipers (known as the ‘swept area’)",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv19",
+    "category": "driving",
+    "style": "truefalse",
+    "question": "You may put a phone cradle in the swept area of your windscreen if it is fixed securely.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Putting a cradled phone or sat nav in the swept area is an offence, however well it is fixed. You can be fined and get points.",
+    "difficulty": 2,
+    "fact": "d:swept area",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "If you put a cradled device (such as a mobile phone or sat nav) on the area on your windscreen",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "you are committing an offence.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv20",
+    "category": "driving",
+    "style": "single",
+    "question": "Tiredness can have a similar effect on a driver as _____.",
+    "options": [
+      "drinking coffee",
+      "listening to music",
+      "drinking alcohol",
+      "driving in the rain"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Being tired can affect you like alcohol does. Take regular breaks and do not start a journey if you are already tired.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "Tiredness can have a similar effect on a driver as drinking alcohol and can result in death or serious injury.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv21",
+    "category": "driving",
+    "style": "single",
+    "question": "It suddenly starts to rain heavily. What should you do?",
+    "options": [
+      "Reduce your speed",
+      "Turn on your hazard lights and continue",
+      "Drive closer to the car in front",
+      "Speed up to finish the journey sooner"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Change your driving when the weather changes. In heavy rain or thick fog, slow down.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "If it suddenly starts to rain heavily or there is thick fog, reduce your speed.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv22",
+    "category": "driving",
+    "style": "single",
+    "question": "Why should you pay particular attention when driving at night?",
+    "options": [
+      "Speed limits are lower at night",
+      "Passengers complain more at night",
+      "Some traffic lights are switched off",
+      "Pedestrians and cyclists may be harder to see"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "At night, pedestrians, cyclists and motorcyclists can be more difficult to see.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "pedestrians, cyclists and motorcyclists may be more difficult to see then",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv23",
+    "category": "driving",
+    "style": "multi2",
+    "question": "Which TWO things should you check in the driver's compartment of your vehicle?",
+    "options": [
+      "The radio works",
+      "The horn works",
+      "The clutch and brake pedals have anti-slip covers",
+      "A phone holder is fixed to the windscreen"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Your checks include the horn and anti-slip covers on the pedals. A radio is not a safety check, and devices should not block your view.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "The horn works",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "The clutch and brake pedals have anti-slip covers",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-drv24",
+    "category": "driving",
+    "style": "single",
+    "question": "If the tyre tread has worn down to the level of the tyre wear bar indicators, you must _____.",
+    "options": [
+      "add more air to the tyre",
+      "replace the tyre",
+      "drive more slowly",
+      "move the tyre to another wheel"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The wear bars show when the tread is too low. When the tread reaches them, the tyre must be replaced.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 7: Safer Driving",
+        "quote": "If the tread pattern has worn down to the level of the indicators, then you must replace the tyre.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq01",
+    "category": "equality",
+    "style": "single",
+    "question": "A vision-impaired passenger asks you to guide them to your vehicle. What should you do?",
+    "options": [
+      "Hold their hand and walk in front",
+      "Gently push their back to guide them",
+      "Stand by their side and let them hold your arm",
+      "Walk behind them and call out directions"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Let the passenger hold your arm or elbow while you stand beside them. Never pull or push them.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "stand by the person’s side and allow them to take hold of your arm/elbow so you can guide the customer along",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq02",
+    "category": "equality",
+    "style": "single",
+    "question": "Always ask your passengers if they need any help and _____.",
+    "options": [
+      "wait for your offer to be accepted",
+      "help them straight away without waiting",
+      "ask their companion to decide",
+      "tell them about any extra charge"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Offer help, then wait for the passenger to accept. Everyone is different, so listen to what they ask for.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "Always ask your passengers if they need any help and wait for your offer to be accepted.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq03",
+    "category": "equality",
+    "style": "single",
+    "question": "A disabled passenger is travelling with a friend. Who should you talk to?",
+    "options": [
+      "Only the friend",
+      "The friend first, then the passenger",
+      "Whoever is paying the fare",
+      "The disabled passenger directly"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Speak directly to the disabled or older person, not to the person travelling with them.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "Talk directly to the older or disabled person rather than to the person with them",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq04",
+    "category": "equality",
+    "style": "single",
+    "question": "When you give change to a vision-impaired passenger, you should count the coins and notes _____.",
+    "options": [
+      "onto the seat",
+      "into their hand",
+      "into a small bag",
+      "on the dashboard"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Counting the money into the passenger's hand helps them know they have the right change.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "it is important to count out the coins and notes into their hand",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq05",
+    "category": "equality",
+    "style": "single",
+    "question": "If there is enough evidence that a driver broke the Equality Act, and it is in the public interest, TfL will _____ the driver.",
+    "options": [
+      "always prosecute",
+      "give a warning to",
+      "ask the operator to fine",
+      "send a letter to"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "TfL investigates complaints and will always prosecute when there is enough evidence and it is in the public interest.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "it is in the public interest to do so, we will always prosecute the driver.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq06",
+    "category": "equality",
+    "style": "single",
+    "question": "Where should you avoid picking up or dropping off a wheelchair user?",
+    "options": [
+      "Near a bus stop",
+      "Outside a shop",
+      "Where the pavement is on a slope",
+      "In a quiet side street"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A sloping pavement can make it unsafe for a wheelchair user to get in or out.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "Be careful of where you pick up and drop off wheelchair users. Avoid places where the pavement is on a slope",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq07",
+    "category": "equality",
+    "style": "truefalse",
+    "question": "All disabilities are easy to see, so you only need to offer help to passengers who clearly have a disability.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Many disabilities cannot be seen. Be ready to offer help to any passenger.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "Not all disabilities are easy to see, so offer, or be prepared to help any passenger",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq08",
+    "category": "equality",
+    "style": "truefalse",
+    "question": "Before you start the journey, you should make sure a disabled or older passenger is comfortable and has their seat belt fastened.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Be patient and check the passenger is comfortable and wearing their seat belt before you drive off.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "make sure they are comfortable and have their seatbelt fastened before you start the journey",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq09",
+    "category": "equality",
+    "style": "multi2",
+    "question": "Which TWO of these are protected characteristics under the Equality Act 2010?",
+    "options": [
+      "Pregnancy and maternity",
+      "Level of income",
+      "Place of work",
+      "Religion or belief"
+    ],
+    "correct": [
+      0,
+      3
+    ],
+    "explanation": "The Equality Act lists nine protected characteristics, including pregnancy and maternity, and religion or belief. Income and place of work are not on the list.",
+    "difficulty": 2,
+    "fact": "d:protected characteristics",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "Religion or belief",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "Pregnancy and maternity",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq10",
+    "category": "equality",
+    "style": "single",
+    "question": "How many protected characteristics are listed under the Equality Act 2010?",
+    "options": [
+      "Five",
+      "Seven",
+      "Nine",
+      "Twelve"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "There are nine: age, disability, gender reassignment, marriage and civil partnership, race, religion or belief, sex, sexual orientation, and pregnancy and maternity.",
+    "difficulty": 3,
+    "fact": "d:protected characteristics",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "The following characteristics are protected under the Equality Act:",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq11",
+    "category": "equality",
+    "style": "single",
+    "question": "It is _____ to treat anyone unfairly because of a protected characteristic.",
+    "options": [
+      "allowed if they are rude",
+      "a matter only for your operator",
+      "acceptable on private bookings",
+      "illegal"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Treating someone unfairly because of a protected characteristic is against the law.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "It is illegal to treat anyone unfairly based on any of the characteristics listed above.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq12",
+    "category": "equality",
+    "style": "single",
+    "question": "You drive a designated wheelchair accessible PHV. The passenger wants to stay in their wheelchair. What must you do?",
+    "options": [
+      "Ask them to move to a passenger seat",
+      "Carry them in the wheelchair with safety belts attached to it",
+      "Refuse unless your operator agrees",
+      "Carry them without securing the wheelchair"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "You must carry the passenger in their wheelchair and attach the safety belts to keep the wheelchair in a safe position.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "Carry the passenger while they remain in the wheelchair and make sure the safety belts are attached to the wheelchair",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq13",
+    "category": "equality",
+    "style": "truefalse",
+    "question": "The driver of a designated wheelchair accessible PHV may charge extra because a passenger uses a wheelchair.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "This is false. You must not charge more because a passenger uses a wheelchair.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "Not charge extra because a passenger uses a wheelchair",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq14",
+    "category": "equality",
+    "style": "single",
+    "question": "A PHV driver refuses to carry out a booking because the passenger has an assistance dog. What is the maximum fine?",
+    "options": [
+      "Level 1 (up to £200)",
+      "Level 3 (up to £1,000)",
+      "Level 4 (up to £2,500)",
+      "Level 2 (up to £500)"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Under section 170 of the Equality Act, this offence carries a fine of up to level 3 on the standard scale, which is £1,000.",
+    "difficulty": 3,
+    "fact": "d:s170 fine",
+    "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/170",
+        "title": "Equality Act 2010, section 170 (legislation.gov.uk)",
+        "quote": "A person guilty of an offence under this section is liable on summary conviction to a fine not exceeding level 3 on the standard scale.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq15",
+    "category": "equality",
+    "style": "single",
+    "question": "A driver can only get permission not to carry wheelchairs for _____ reasons.",
+    "options": [
+      "religious",
+      "financial",
+      "personal",
+      "medical"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "An exemption from carrying wheelchairs is only given for medical reasons, when poor health or fitness makes the duties impossible or unreasonable.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "A driver can only get permission to not carry wheelchairs for medical reasons.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq16",
+    "category": "equality",
+    "style": "single",
+    "question": "You have been given an exemption certificate. What must you do?",
+    "options": [
+      "Keep the certificate at home",
+      "Tell each passenger by text message",
+      "Display an Exemption Notice in the windscreen",
+      "Renew it with your operator every month"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "If an exemption is granted, you must show an Exemption Notice in your vehicle's windscreen.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "if granted, you will need to display an Exemption Notice in the windscreen of your vehicle",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq17",
+    "category": "equality",
+    "style": "single",
+    "question": "Who do you contact to apply for an exemption certificate?",
+    "options": [
+      "Your operator",
+      "TfL",
+      "Your local council",
+      "The police"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Exemption certificates are applied for through TfL.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "You will need to contact TfL to apply for an exemption certificate",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq18",
+    "category": "equality",
+    "style": "single",
+    "question": "A driver of a designated wheelchair accessible PHV fails to carry out their duties under section 165 of the Equality Act. What is the maximum fine?",
+    "options": [
+      "Level 3 (up to £1,000)",
+      "Level 1 (up to £200)",
+      "Level 4 (up to £2,500)",
+      "Level 2 (up to £500)"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Failing the section 165 duties is an offence with a fine of up to level 3 on the standard scale, which is £1,000.",
+    "difficulty": 3,
+    "fact": "d:s165 fine",
+    "sources": [
+      {
+        "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/165",
+        "title": "Equality Act 2010, section 165 (legislation.gov.uk)",
+        "quote": "A person guilty of an offence under subsection (7) is liable on summary conviction to a fine not exceeding level 3 on the standard scale.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq19",
+    "category": "equality",
+    "style": "single",
+    "question": "PHV drivers must accept passengers with assistance dogs and allow the dog to sit _____.",
+    "options": [
+      "in the boot",
+      "on the back seat alone",
+      "in the footwell, with the passenger",
+      "in the front passenger seat"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The law says the assistance dog travels in the footwell with its owner.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "must allow the assistance dog to sit in the footwell, with the passenger",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq20",
+    "category": "equality",
+    "style": "multi2",
+    "question": "Which TWO statements about assistance dogs are correct?",
+    "options": [
+      "It is fine to give the dog a small treat",
+      "You must not charge extra for an assistance dog",
+      "An assistance dog may not always wear a jacket",
+      "You may ask the dog to travel in the boot"
+    ],
+    "correct": [
+      1,
+      2
+    ],
+    "explanation": "Drivers cannot refuse or charge extra for an assistance dog, and some assistance dogs have no jacket. Do not feed or distract a working dog.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "PHV drivers and operators cannot refuse or charge a passenger extra because they have an assistance dog.",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "Remember, though, that an assistance dog may not always wear a jacket.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq21",
+    "category": "equality",
+    "style": "single",
+    "question": "In 2002, what did the Shariat Council confirm?",
+    "options": [
+      "Muslim drivers may refuse all dogs",
+      "Assistance dogs must travel in the boot",
+      "Muslim drivers need an exemption to carry dogs",
+      "Assistance dogs may travel in PHVs driven by Muslims"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "The Shariat Council confirmed that trained assistance dogs may travel with disabled people in PHVs driven by Muslims.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "In 2002, the Shariat Council confirmed that trained assistance dogs may accompany disabled people in PHVs managed or driven by Muslims.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-eq22",
+    "category": "equality",
+    "style": "single",
+    "question": "Which of these could allow a driver to get an exemption from carrying assistance dogs?",
+    "options": [
+      "Asthma that gets worse near dogs",
+      "Not wanting dog hair in the car",
+      "Religious belief",
+      "Being in a hurry"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Exemptions are only for medical reasons, such as asthma made worse by dogs, an allergy or a phobia of dogs.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "A PHV driver can only get an exemption from carrying assistance dogs for medical reasons.",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 8: Being Aware of Equality and Disability",
+        "quote": "If a driver has a medical condition, such as asthma which gets worst when near dogs",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-sg01",
+    "category": "safeguarding",
+    "style": "single",
+    "question": "According to the law, a child is a person under the age of _____.",
+    "options": [
+      "16",
+      "18",
+      "14",
+      "21"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "In law, anyone under 18 is a child.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 9: Safeguarding Children and Adults at Risk",
+        "quote": "According to the law, a child is a person under the age of 18.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-sg02",
+    "category": "safeguarding",
+    "style": "single",
+    "question": "Who is an 'adult at risk'?",
+    "options": [
+      "Any passenger over 65",
+      "Any adult travelling alone at night",
+      "Any adult who does not speak English",
+      "Anyone over 18 who needs extra care and support"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "An adult at risk is over 18 and needs extra care and support, for example because of age, disability or mental illness.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 9: Safeguarding Children and Adults at Risk",
+        "quote": "An adult at risk is anyone over the age of 18 who is in need of extra care and support.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-sg03",
+    "category": "safeguarding",
+    "style": "single",
+    "question": "You are carrying an unaccompanied child. What should you know before the journey?",
+    "options": [
+      "The name of the adult meeting the child at the end",
+      "The name of the child's school",
+      "The child's home phone number",
+      "The name of the child's doctor"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "You should know who will meet the child at the destination. Your operator should give you this name.",
+    "difficulty": 2,
+    "fact": "d:unaccompanied child",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 9: Safeguarding Children and Adults at Risk",
+        "quote": "you know the name of the adult who will be meeting the child at the end of the journey",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-sg04",
+    "category": "safeguarding",
+    "style": "truefalse",
+    "question": "If your passenger is an unaccompanied child, you should make sure your operator knows.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "This is true. Your operator must know you are carrying an unaccompanied child.",
+    "difficulty": 1,
+    "fact": "d:unaccompanied child",
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 9: Safeguarding Children and Adults at Risk",
+        "quote": "If your passenger is an unaccompanied child, make sure your operator knows",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-sg05",
+    "category": "safeguarding",
+    "style": "single",
+    "question": "Keeping children and adults at risk safe from harm and abuse is _____ responsibility.",
+    "options": [
+      "only the police's",
+      "only social workers'",
+      "everybody's",
+      "only the parents'"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Everyone, including PHV drivers, has a part to play in keeping people safe.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 9: Safeguarding Children and Adults at Risk",
+        "quote": "Keeping children and adults at risk safe from harm and abuse is everybody’s responsibility",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-sg06",
+    "category": "safeguarding",
+    "style": "single",
+    "question": "What is 'county lines'?",
+    "options": [
+      "A scheme for PHVs to cross county borders",
+      "Gangs using children and young adults to sell drugs",
+      "Special bus lanes outside London",
+      "A phone helpline for drivers"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "County lines is criminal exploitation where gangs use children and young adults to sell drugs, often making them travel.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 9: Safeguarding Children and Adults at Risk",
+        "quote": "This is when gangs and organised crime groups use children and young adults to sell drugs.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-sg07",
+    "category": "safeguarding",
+    "style": "multi2",
+    "question": "Which TWO could be signs that a passenger is at risk?",
+    "options": [
+      "A young person travelling to meet someone they met online",
+      "A child travelling on a school trip with a teacher",
+      "An adult whose money seems to be controlled by someone else",
+      "An adult paying the fare by card"
+    ],
+    "correct": [
+      0,
+      2
+    ],
+    "explanation": "Meeting a stranger from online and having money controlled by someone else are both warning signs in the handbook.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 9: Safeguarding Children and Adults at Risk",
+        "quote": "A young person travelling to meet someone they don’t know, perhaps who they have met online",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 9: Safeguarding Children and Adults at Risk",
+        "quote": "An adult who seems to have their money controlled by someone else",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-sg08",
+    "category": "safeguarding",
+    "style": "single",
+    "question": "You think a passenger may be a child at risk who needs help. Who must you report it to?",
+    "options": [
+      "Only the child's school",
+      "Only TfL",
+      "Your operator and the police",
+      "Nobody, unless the child asks"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "If you think a child or adult at risk needs help, you must report it to your operator and the police.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 9: Safeguarding Children and Adults at Risk",
+        "quote": "you must report it to your operator and the police",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-sg09",
+    "category": "safeguarding",
+    "style": "single",
+    "question": "If someone is in danger and it is an emergency, you should call _____.",
+    "options": [
+      "101",
+      "111",
+      "your operator first",
+      "999"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "In an emergency always call 999. Use 101 for non-emergencies.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 9: Safeguarding Children and Adults at Risk",
+        "quote": "In an emergency, call 999",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-sg10",
+    "category": "safeguarding",
+    "style": "single",
+    "question": "Which number should you call to report a safeguarding concern to the police when it is NOT an emergency?",
+    "options": [
+      "101",
+      "999",
+      "111",
+      "112"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Non-emergency concerns go to your operator or to the police on 101.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 9: Safeguarding Children and Adults at Risk",
+        "quote": "Report concerns to your PHV operator or the police using 101.",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "fact": "police-101"
+  },
+  {
+    "id": "seru-sg11",
+    "category": "safeguarding",
+    "style": "truefalse",
+    "question": "It is helpful to keep a written or recorded note of an incident you are worried about, including dates and times.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A note with dates, times, what happened and descriptions of people can help the police.",
+    "difficulty": 1,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 9: Safeguarding Children and Adults at Risk",
+        "quote": "It is helpful to keep a note (written or recorded) of the incident or situation that you are worried about.",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "seru-sg12",
+    "category": "safeguarding",
+    "style": "single",
+    "question": "You do not feel it is right to report a concern to the police. Which service lets you report anonymously?",
+    "options": [
+      "The DVLA",
+      "Crimestoppers",
+      "Your vehicle insurer",
+      "Your local council"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Crimestoppers is an anonymous service. You do not have to give your details.",
+    "difficulty": 2,
+    "sources": [
+      {
+        "url": "https://content.tfl.gov.uk/phv-driver-handbook-v1.pdf",
+        "title": "TfL PHV Driver's Handbook, Section 9: Safeguarding Children and Adults at Risk",
+        "quote": "Crimestoppers (an anonymous service)",
+        "accessed": "2026-12-11"
+      }
+    ]
+  }
+]

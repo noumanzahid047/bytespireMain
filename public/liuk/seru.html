@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-theme="light"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Your SERU practice | Life in UK Ready</title>
+<link rel="icon" href="/liuk/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/liuk/apple-touch-icon.png"><link rel="manifest" href="/liuk/site.webmanifest"><meta name="theme-color" content="#1d4ed8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script><script src="/theme.js" defer></script>
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/test.css">
+<link rel="stylesheet" href="/liuk/liuk.css">
+</head><body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="Life in UK Ready home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#ffd84a"/><path d="M9 16.5l4.6 4.6L23.5 11" fill="none" stroke="#0b1f4d" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Life in UK Ready</a>
+  <nav aria-label="Account"><a href="/liuk/app" id="nav-liuk" hidden>Life in the UK practice</a><a href="/liuk/english" id="nav-eng" hidden>English practice</a><a href="/liuk/seru" id="nav-dash">SERU practice</a><button type="button" class="linkbtn" id="signout">Sign out</button></nav>
+</div></header>
+
+<main class="band"><div class="wrap" style="max-width:980px">
+  <p id="loading" class="muted">Loading your SERU practice…</p>
+  <p id="fatal" class="err" role="alert" hidden></p>
+
+  <section id="dash" hidden aria-labelledby="dash-h">
+    <p class="eyebrow">SERU test practice</p>
+    <h1 id="dash-h" tabindex="-1">Your SERU practice</h1>
+    <p class="muted small" id="who"></p>
+    <div class="dash">
+      <div class="stat"><b id="s-ready">–</b><span>Readiness: share of your last 3 mocks you passed</span></div>
+      <div class="stat"><b id="s-mocks">0</b><span>Mock tests taken</span></div>
+      <div class="stat"><b id="s-seen">0</b><span id="s-seen-l">Questions seen in mocks</span></div>
+    </div>
+    <div class="card"><h2 style="font-size:20px">Your mock scores</h2><div id="chart"></div></div>
+    <div class="modes">
+      <div class="card y"><h2 style="font-size:20px">Start a mock test</h2><p class="small" id="mock-l"></p><button type="button" class="btn pri" id="go-mock">Start mock</button></div>
+      <div class="card"><h2 style="font-size:20px">Practise a topic</h2><label class="small" for="topic">Topic</label><select id="topic" class="btn"></select><button type="button" class="btn" id="go-topic">Practise</button></div>
+      <div class="card"><h2 style="font-size:20px">Review mistakes</h2><p class="small" id="mist-l">Questions you got wrong last time you saw them.</p><button type="button" class="btn" id="go-mist">Review mistakes</button></div>
+    </div>
+    <div class="card" style="margin-top:14px"><h2 style="font-size:20px">Your score by topic</h2><div id="chaps"></div></div>
+    <p class="small muted">Questions are written by Life in UK Ready from TfL's public SERU guidance and the law it is based on. They are not TfL's own questions. Always check the latest guidance on <a href="https://tfl.gov.uk/info-for/taxis-and-private-hire/" target="_blank" rel="noopener">tfl.gov.uk</a>.</p>
+  </section>
+
+  <section id="run" hidden aria-label="Practice"></section>
+
+  <section id="res" hidden aria-labelledby="res-h">
+    <h1 id="res-h" tabindex="-1">Your result</h1>
+    <div class="score"><span class="big" id="r-score"></span><div><p class="verdict" id="r-verdict"></p><p class="small muted" id="r-meta"></p></div></div>
+    <div id="r-chaps"></div>
+    <h2>Every answer explained</h2>
+    <div id="r-review"></div>
+    <p style="margin-top:18px"><button type="button" class="btn pri" id="back">Back to dashboard</button></p>
+  </section>
+</div></main>
+<footer class="band"><div class="wrap"><p class="disclaimer"><strong>Life in UK Ready is an independent practice resource by Bytespire Ltd. Not affiliated with or endorsed by Transport for London (TfL).</strong> Book the official SERU assessment through <a href="https://tfl.gov.uk/info-for/taxis-and-private-hire/">tfl.gov.uk</a>.</p><p class="legal">Bytespire Ltd, company number 17453521. <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a> · <a href="/refunds">Refunds</a> · <a href="mailto:hello@lifeinukready.co.uk">hello@lifeinukready.co.uk</a></p></div></footer>
+<script src="/liuk/session.js"></script>
+<script src="/liuk/quiz.js"></script>
+<script src="/liuk/seru.js"></script>
+</body></html>

@@ -48,7 +48,7 @@
   // so the next person on a shared computer sees nothing of theirs.
   function forgetLocal() {
     window.liukSignedOut = true; // stop an open test saving itself again as the page closes
-    try { for (const k of Object.keys(sessionStorage)) if (k.startsWith('bytespire.liuk.')) sessionStorage.removeItem(k); } catch {}
+    try { for (const k of Object.keys(sessionStorage)) if (k.startsWith('bytespire.liuk.') || k.startsWith('bytespire.seru.')) sessionStorage.removeItem(k); } catch {}
   }
 
   async function signOut() {
